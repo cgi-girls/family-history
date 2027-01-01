@@ -180,3 +180,8 @@ New people get their final id at that point: your `ref` with `n_` in front
 on the Nesenoff & Weiss side (ref `cypra` becomes id `n_cypra`). Use the id
 from `people-index.md` from then on.
 The people index is rebuilt at the same time, so your next read is current.
+
+## Seeing what the site shows
+
+The live sites sit behind a PIN and are drawn in the browser, so you cannot fetch them. Read the snapshot instead: https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/README.md
+It is rebuilt on every publish and lists, page by page, what a visitor sees: every person's card and profile, every picture with its caption and credit, the towns, stories, timeline and research pages, plus a page of automatic checks.
