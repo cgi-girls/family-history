@@ -1,4 +1,4 @@
-# Album: every picture, paper and gravestone (156)
+# Album: every picture, paper and gravestone (161)
 
 In the order the album shows them. The image links open the actual files.
 
@@ -1249,3 +1249,43 @@ In the order the album shows them. The image links open the actual files.
 - **Caption:** 1924.
 - **Credit:** NYC Municipal Archives, D-M-1924-0009501
 - **On the profiles of:** Louis Levitsky (`n_louislevitsky`)
+
+## 157. Norman’s 1960 patent, sheet 1
+
+- **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1960-sheet1.png
+- **Kind:** document · **Side:** Nesenoff & Weiss
+- **Caption:** The first drawing sheet of United States Patent 2,939,082, Electronic Function Generator. The heading reads “May 31, 1960, N. Nesenoff”, filed June 10, 1958, and the corner is signed “Inventor, Norman Nesenoff” above his attorney’s signature.
+- **Credit:** United States Patent Office, via Google Patents
+- **On the profiles of:** Norman Nesenoff (`n_norman`)
+
+## 158. Norman’s 1960 patent, sheet 2
+
+- **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1960-sheet2.png
+- **Kind:** document · **Side:** Nesenoff & Weiss
+- **Caption:** The second drawing sheet of United States Patent 2,939,082, Electronic Function Generator.
+- **Credit:** United States Patent Office, via Google Patents
+- **On the profiles of:** Norman Nesenoff (`n_norman`)
+
+## 159. The 1967 patent, sheet 1
+
+- **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1967-sheet1.png
+- **Kind:** document · **Side:** Nesenoff & Weiss
+- **Caption:** The first drawing sheet of United States Patent 3,350,641, a transistor testing apparatus, granted October 31, 1967 and filed April 10, 1963. The inventors are listed in the corner: Samuel Lubkin, Norman Nesenoff and Saul Walker.
+- **Credit:** United States Patent Office, via Google Patents
+- **On the profiles of:** Norman Nesenoff (`n_norman`)
+
+## 160. The 1967 patent, sheet 2
+
+- **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1967-sheet2.png
+- **Kind:** document · **Side:** Nesenoff & Weiss
+- **Caption:** The second drawing sheet of United States Patent 3,350,641, a transistor testing apparatus.
+- **Credit:** United States Patent Office, via Google Patents
+- **On the profiles of:** Norman Nesenoff (`n_norman`)
+
+## 161. The 1967 patent, sheet 3
+
+- **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1967-sheet3.png
+- **Kind:** document · **Side:** Nesenoff & Weiss
+- **Caption:** The third drawing sheet of United States Patent 3,350,641, a transistor testing apparatus.
+- **Credit:** United States Patent Office, via Google Patents
+- **On the profiles of:** Norman Nesenoff (`n_norman`)

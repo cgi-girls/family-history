@@ -58,15 +58,33 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 - **Card on the tree:** name "Norman Nesenoff"; 1932–2001; initials only, no portrait
 - **Profile heading:** tags: Levi
-- **Facts:** Born 3 Aug 1932; Died 29 Jul 2001; Places New York; Family line Nesenoff
+- **Facts:** Born 3 Aug 1932; Died 29 Jul 2001; Places New York, then Syosset, Long Island; Family line Nesenoff
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Parents:** Chaim “Herman” Nesenoff (`n_herman`), Milly Nesenoff (`n_milly`)
 - **Married:** Goldie Nesenoff (`n_goldie`)
-- **Children:** Mitchell Nesenoff (`n_mitchell`), Linda Nesenoff (`n_linda`), Perry Nesenoff (`n_perry`), David Nesenoff (`n_david`)
+- **Children:** Mitchell Nesenoff (`n_mitchell`), Linda Lawrence (`n_linda`), Perry Nesenoff (`n_perry`), David Nesenoff (`n_david`)
 - **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/chart-nesenoff-line.jpg · title "The Nesenoff branch on the chart" · caption "A panel of Meyer Reshotko's handwritten Kalisky chart: Goldie and Norman Nesenoff with their four children — Mitchell, David, Linda and Perry — and David and Nancy's two below. Drawn in pen on paper; the handwriting has been enhanced to read it." · credit "From the charts compiled by Meyer Reshotko, sent by David Nesenoff"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1960-sheet1.png · title "Norman’s 1960 patent, sheet 1" · caption "The first drawing sheet of United States Patent 2,939,082, Electronic Function Generator. The heading reads “May 31, 1960, N. Nesenoff”, filed June 10, 1958, and the corner is signed “Inventor, Norman Nesenoff” above his attorney’s signature." · credit "United States Patent Office, via Google Patents"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1960-sheet2.png · title "Norman’s 1960 patent, sheet 2" · caption "The second drawing sheet of United States Patent 2,939,082, Electronic Function Generator." · credit "United States Patent Office, via Google Patents"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1967-sheet1.png · title "The 1967 patent, sheet 1" · caption "The first drawing sheet of United States Patent 3,350,641, a transistor testing apparatus, granted October 31, 1967 and filed April 10, 1963. The inventors are listed in the corner: Samuel Lubkin, Norman Nesenoff and Saul Walker." · credit "United States Patent Office, via Google Patents"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1967-sheet2.png · title "The 1967 patent, sheet 2" · caption "The second drawing sheet of United States Patent 3,350,641, a transistor testing apparatus." · credit "United States Patent Office, via Google Patents"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/doc-norman-patent-1967-sheet3.png · title "The 1967 patent, sheet 3" · caption "The third drawing sheet of United States Patent 3,350,641, a transistor testing apparatus." · credit "United States Patent Office, via Google Patents"
+- **Sources:** Newsday obituary, 2001, as transcribed on GenealogyBuff <https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4083>; U.S. Patent 2,939,082, Electronic Function Generator, 1960 <https://patents.google.com/patent/US2939082A/en>; U.S. Patent 3,350,641, Transistor Testing Apparatus, 1967 <https://patents.google.com/patent/US3350641A/en>; Institute of Radio Engineers directory, 1960, printed page 312 <https://w140.com/tekwiki/images/e/ec/IRE-Directory-1960-Members.pdf#page=323>; The Spokesman, November 1983, page 11 <https://dspace.sunyconnect.suny.edu/server/api/core/bitstreams/ccf1b0da-68d1-4fb6-8d48-39a1a6b71250/content#page=6>; Technology Educator, Fall 1989, page 28 <https://dspace.sunyconnect.suny.edu/server/api/core/bitstreams/feeb4bf8-ff89-447c-9f1d-6ff641d7a060/content#page=16>; Classical Mandolin Society convention program, 1988 <https://classicalmandolinsociety.org/wp-content/uploads/1988-01-Official-Program-Of-The-Second-Annual-Convention.pdf#page=8>; CES Trainers, company history <https://cestrainers.com/about-us/>; 1950 United States census; New Montefiore Cemetery burial record
 
 **Story:**
 
+> An electrical engineer and inventor, and the founder of CES Industries, a Long Island company that built hands-on electronics and computer trainers for schools.
+>
+> His obituary says he graduated first in his class, with a bachelor’s and a master’s degree from City College and Columbia University. It does not say which degree came from which school. The engineers’ directory for 1960 shows him as a student member from 1953 and lists him as Principal Engineer at Ford Instrument Company in Long Island City.
+>
+> Two United States patents carry his name. The first, number 2,939,082, is an electronic function generator, filed June 10, 1958 and granted May 31, 1960, with Norman as the only inventor. The second, number 3,350,641, is a transistor testing apparatus, filed April 10, 1963 and granted October 31, 1967, with Samuel Lubkin and Saul Walker. The drawings from both are on this page.
+>
+> In the 1970s he founded CES Industries. A New York teachers’ magazine of November 1983 calls him President of C.E.S. Industries and describes his robotics demonstration, with a robot and students taking part, as a highlight of that year’s state conference. A 1989 advertisement for the company, by then at Farmingdale, lists three names along the bottom: Norman Nesenoff, Mitchell B. Nesenoff and Perry Nesenoff. His son Mitchell ran the company after him. In 2016 it was bought by Azimuth Aerospace Solutions, which still sells the trainers under the name CES Trainers.
+>
+> His obituary lists what he loved: dancing, magic, boating, traveling, telling jokes and, above all, his family. He was a Commodore of the Englewood Yacht Club. He and Goldie belonged to the Long Island Mandolin and Guitar Orchestra, and a 1988 convention program of the Classical Mandolin Society carries greetings from “Goldie & Norman Nesenoff and Family”.
+>
+> He died on July 29, 2001, aged 68. His home was at Syosset. The funeral was at the I.J. Morris chapel in Dix Hills. The obituary names Goldie, their four children, his brother Bernie and sister Debbie, and seven grandchildren: Rachel, Naomi, Adam, Ashley, Clyde, Gracie and Nico.
+>
 > Almost certainly named for his grandfather Noach.
 >
 > Aged 17 in the 1950 census.
@@ -80,24 +98,27 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born c.1938; Places New York; Family line Nesenoff
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Parents:** Chaim “Herman” Nesenoff (`n_herman`), Milly Nesenoff (`n_milly`)
+- **Sources:** Newsday obituary of Norman Nesenoff, 2001, as transcribed on GenealogyBuff <https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4083>; 1950 United States census
 
 **Story:**
 
 > Almost certainly named for his grandfather Zalman Ber.
 >
 > First seen aged 12 in the 1950 census.
+>
+> Norman’s 2001 obituary lists him as “Bernie and Judy”.
 
 ## Debbie Nesenoff  ·  `n_debbie`
 
-- **Card on the tree:** name "Debbie Nesenoff"; no dates; initials only, no portrait; marker "Open question"
-- **Profile heading:** tags: Open question
+- **Card on the tree:** name "Debbie Nesenoff"; no dates; initials only, no portrait
 - **Facts:** Family line Nesenoff
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Parents:** Chaim “Herman” Nesenoff (`n_herman`), Milly Nesenoff (`n_milly`)
+- **Sources:** Newsday obituary of Norman Nesenoff, 2001, as transcribed on GenealogyBuff <https://www.genealogybuff.com/ucd/webbbs_config.pl/noframes/read/4083>
 
 **Story:**
 
-> Known from family memory only.
+> Norman’s 2001 obituary names her among his brother and sister, as “Debbie and Arnie”. Before that she was known from family memory only. Her dates and her married name are not recorded here.
 
 ## Dvosya Gilburg  ·  `n_dvosya`
 

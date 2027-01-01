@@ -414,6 +414,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `lealn` | Lea Langleben, née Nozik | card: Lea Langleben | dates unknown | Łomża | side w | has story
 - `brakhal` | Brakha Laska, née Danziger | card: Brakha Laska | dates unknown | Łomża | side w | married: Yosef Laska | has story
 - `yosefl` | Yosef Laska | d. 1942, murdered in the Holocaust | Łomża | side w | married: Brakha Laska | has story
+- `n_linda` | Linda Lawrence, née Nesenoff | card: Linda Lawrence | living | New York | side n | parents: Norman Nesenoff, Goldie Nesenoff | aka: David's sister | has story
 - `mayal` | Maya Lee, née Blau | card: Maya Lee | living | Melbourne | side w | parents: Bela Blau, Magda Blau | has story
 - `n_charley` | Charley Levitsky | b. 2 Mar 1897 | Russia | side n | parents: George Levitsky, Zena Levitsky | aka: Estelle's brother | has story
 - `n_george` | George Levitsky | b. c.1858 | Russia | side n | married: Zena Levitsky | aka: also recorded as Harry | has story
@@ -464,14 +465,13 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `n_gavines` | Gavi Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
 - `n_goldanes` | Golda Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
 - `n_goldie` | Goldie Nesenoff, née Gotlib | card: Goldie Nesenoff | b. 1 Jan 1934, d. 23 Nov 2023 | the Bronx | side n | parents: Nathan Ikhiel Gotlibowski, Ruth Gotlib | married: Norman Nesenoff | has story | portrait | 1 pictures/papers
-- `n_linda` | Linda Nesenoff | living | New York | side n | parents: Norman Nesenoff, Goldie Nesenoff | aka: David's sister | has story
 - `n_mendelnes` | Mendel Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
 - `n_milly` | Milly Nesenoff, née Gilburg | card: Milly Nesenoff | b. 1900, d. 22 Dec 1988 | Horodnitsa, Ukraine | side n | parents: Zalman Ber Gilburg, Dvosya Gilburg | married: Chaim “Herman” Nesenoff | has story
 - `n_mitchell` | Mitchell Nesenoff | living | New York | side n | parents: Norman Nesenoff, Goldie Nesenoff | aka: David's brother | has story | portrait
 - `n_mussianes` | Mussia Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
 - `n_nancy` | Nancy Nesenoff, née Weiss | card: Nancy Nesenoff | living | Wantagh, Long Island | side n | parents: Ben “Barney” Weiss, Gloria Weiss | married: David Nesenoff | portrait | 1 pictures/papers
 - `n_noach` | Noach Nesenoff | dates unknown | Ukraine | side n | aka: Herman's father | has story
-- `n_norman` | Norman Nesenoff | b. 3 Aug 1932, d. 29 Jul 2001 | New York | side n | parents: Chaim “Herman” Nesenoff, Milly Nesenoff | married: Goldie Nesenoff | has story | 1 pictures/papers
+- `n_norman` | Norman Nesenoff | b. 3 Aug 1932, d. 29 Jul 2001 | New York, then Syosset, Long Island | side n | parents: Chaim “Herman” Nesenoff, Milly Nesenoff | married: Goldie Nesenoff | has story | 6 pictures/papers
 - `n_perry` | Perry Edwards Nesenoff | card: Perry Nesenoff | living | New York | side n | parents: Norman Nesenoff, Goldie Nesenoff | aka: David's brother | has story | portrait
 - `n_phyllis` | Phyllis Nesenoff | d. 18 Jul 1967 | New York | side n | parents: Chaim “Herman” Nesenoff, Milly Nesenoff | has story
 - `n_shainanes` | Shaina Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff

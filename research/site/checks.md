@@ -55,11 +55,11 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Barbara Picker (`barbarap`)
 - Gloria Weiss (`n_gloria`)
 - Mitchell Nesenoff (`n_mitchell`)
-- Linda Nesenoff (`n_linda`)
+- Linda Lawrence (`n_linda`)
 - Perry Nesenoff (`n_perry`)
 - David Nesenoff (`n_david`)
 
-## People whose card name differs from their full name: 281
+## People whose card name differs from their full name: 282
 
 - Shira Wajsbort (`shira`) — full: Shira Wajsbort, née Nesenoff
 - Berri Wajsbort (`berri`) — full: Dovber (Berri) Wajsbort
@@ -330,6 +330,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Bessie / Jennie Markoff (`n_bessie`) — full: Bessie / Jennie Markoff, née Schneider
 - Esther “Estelle” Markoff (`n_estelle`) — full: Esther “Estelle” Markoff, née Levitt
 - Gloria Weiss (`n_gloria`) — full: Gloria (Gevurah) Weiss, née Markoff
+- Linda Lawrence (`n_linda`) — full: Linda Lawrence, née Nesenoff
 - Perry Nesenoff (`n_perry`) — full: Perry Edwards Nesenoff
 - David Nesenoff (`n_david`) — full: Rabbi David Floyd Nesenoff
 - Nancy Nesenoff (`n_nancy`) — full: Nancy Nesenoff, née Weiss
@@ -343,7 +344,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Sarah Raisel Flusberg (`n_sark`) — full: Sarah Raisel Flusberg, née Kalisky
 - Devorah Golda Twerski (`n_devf`) — full: Devorah Golda Twerski, née Flusberg
 
-## People marked as uncertain: 90
+## People marked as uncertain: 89
 
 - Meir Laneil (`meirlaneil`) — Probable link
 - Fraida Friedlander (`fraidafr`) — Probable link
@@ -402,7 +403,6 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Noach Nesenoff (`n_noach`) — Probable link
 - Zalman Ber Gilburg (`n_zalmanber`) — Probable link
 - Fanny Nesenoff (`n_fanny`) — Open question
-- Debbie Nesenoff (`n_debbie`) — Open question
 - Hersh Kalisky (`n_hershkal`) — Probable link
 - Sara Reisel Kalisky (`n_sarareisel`) — Probable link
 - Shaya Mordecai Kalisky (`n_shayamordecai`) — Probable link

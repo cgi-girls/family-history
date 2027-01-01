@@ -47,6 +47,13 @@ The site's research section as a visitor reads it.
 - **Estera, Chana and Brana Kaliski** (Deportation list, —, Nesenoff & Weiss) — Malines (Mechelen) transit camp, Belgium. The three sisters again, with birth years 1908, 1910 and 1919.
 - **Max and Sarah Reshotko** (Gravestone, —, Nesenoff & Weiss) — Cedar Park Cemetery, Paramus, NJ. Sarah’s Hebrew names her father as Menakhem Mendel — the stone that proves the chart. Max’s names his as Meir HaLevi.
 - **Eight graves in the Drobiner society plot** (Burial records, —, Nesenoff & Weiss) — United Hebrew Cemetery, Staten Island. Harry and Esther Kalisky; Miriam and Morris Sarna; Elias and Hinda Weichenberg; Minnie Kalisky Pfeffer; Harry and Shoshana Sarna.
+- **U.S. Patent 2,939,082, Electronic Function Generator** (Patent, 31 May 1960, Nesenoff & Weiss) — United States Patent Office. Norman Nesenoff, sole inventor. Filed June 10, 1958. Two sheets of drawings, both on his page.
+- **U.S. Patent 3,350,641, Transistor Testing Apparatus** (Patent, 31 Oct 1967, Nesenoff & Weiss) — United States Patent Office. Samuel Lubkin, Norman Nesenoff and Saul Walker. Filed April 10, 1963. Three sheets of drawings, all on his page.
+- **Institute of Radio Engineers directory, page 312** (Directory, 1960, Nesenoff & Weiss) — Scan hosted by TekWiki. Lists Norman as a student member from 1953, an associate from 1954, and Principal Engineer at Ford Instrument Company, Long Island City.
+- **The Spokesman, page 11** (Magazine, Nov 1983, Nesenoff & Weiss) — SUNY digital archive. Calls Norman President of C.E.S. Industries and describes his robotics demonstration at the state student conference. The company is also in the list of sponsors.
+- **Technology Educator, page 28** (Magazine, Fall 1989, Nesenoff & Weiss) — SUNY digital archive. A full-page CES Industries advertisement from Farmingdale, naming Norman Nesenoff, Mitchell B. Nesenoff and Perry Nesenoff.
+- **Classical Mandolin Society, second annual convention** (Program, 1988, Nesenoff & Weiss) — Classical Mandolin Society. A greeting from “Goldie & Norman Nesenoff and Family”, Long Island Mandolin and Guitar Orchestra.
+- **Norman Nesenoff, Newsday** (Obituary, Jul 2001, Nesenoff & Weiss) — Read in a transcription on GenealogyBuff, not in the newspaper itself. His death date, Syosset, his degrees, CES Industries, the yacht club, his wife, four children, brother and sister, and seven grandchildren.
 
 # Corrections made
 
@@ -112,6 +119,8 @@ The site's research section as a visitor reads it.
 - **Eugene Hellinger: 1917 or 1918?** (Wajsbort & Newman) — The site has him born 13 October 1918. His gravestone at Springvale reads 13 Oct. 1917. The day and month agree; the year does not.
 - **Why was Ester Sarne in Lithuania?** (Nesenoff & Weiss) — She lived in Drobin, in central Poland, and her Page of Testimony has her murdered at Naumiestis in the Šakiai district of Lithuania, several hundred kilometres away. Her father died in the same period at Piotrków, in another direction entirely. Nothing in either Page explains how the family came to be scattered.
 - **Was Mendel’s mother Ester, or Sara Reisel?** (Nesenoff & Weiss) — Menakhem Mendel’s Page of Testimony, filed by his son, names his mother as Ester. Meyer Reshotko’s chart names Hersh Kalisky’s wife as Sara Reisel. She may have carried both names, Hersh may have married twice, or one source is mistaken.
+- **Which degree from which school?** (Nesenoff & Weiss) — Norman’s obituary gives a bachelor’s and a master’s degree from City College and Columbia University and says he was first in his class, but not which degree came from where, or in which years. A 1953 engineers’ journal is said to list him in the City College student branch; that page has not been read yet.
+- **What year did CES Industries begin?** (Nesenoff & Weiss) — The company’s own history says only “the 1970s”. A 1981 experiment manual credits Norman, so it was running by then. Mitchell or Perry would know the year.
 
 # Still to do
 
@@ -129,3 +138,4 @@ The site's research section as a visitor reads it.
 - **File Pages of Testimony** (Nesenoff & Weiss) — **Mendel and Dvora Kalisky, Ruth's two brothers, and the Gotlibowskis of Sierpc are all absent from Yad Vashem.** Nathan was the sole survivor and appears never to have filed. Descendants still can.
 - **Visit Block 104** (Nesenoff & Weiss) — United Hebrew Cemetery, Staten Island. About 240 Drobin names in stone, including Mendel and Dvora Kalisky. An hour from Long Island.
 - **Ask the family** (Nesenoff & Weiss) — Does the name **Drobin** mean anything? Does **Shapiro** connect to Goldie's side? Who were Haiam's parents? Does anyone hold Feffer's book?
+- **Find a photograph of Norman** (Nesenoff & Weiss) — There is none on the site and none was found in any published source. The family’s albums are the place to look.

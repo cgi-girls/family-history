@@ -1,4 +1,4 @@
-# Stories (16) and timeline (60 moments)
+# Stories (17) and timeline (65 moments)
 
 The long-form stories, then every dated moment on the timeline.
 
@@ -273,6 +273,36 @@ This record keeps its mistakes on purpose. Knowing what was wrong is part of kno
 
 The corrections are listed in full under Records.
 
+## The engineer and his trainers
+
+*Norman Nesenoff, two patents, and the Long Island company that put electronics on classroom desks.* · side Nesenoff & Weiss · line Nesenoff
+
+### First in his class
+
+Norman Nesenoff was born in New York on August 3, 1932, the son of Herman, who had come from Zvhil, and Milly. His obituary says he graduated first in his class with a bachelor’s and a master’s degree from City College and Columbia University. By 1960 the directory of the Institute of Radio Engineers lists him as Principal Engineer at Ford Instrument Company in Long Island City, a division of Sperry Rand.
+
+### Two patents
+
+On June 10, 1958 he filed for a patent on an electronic function generator, a circuit that produces a mathematical function of time. It was granted on May 31, 1960 as United States Patent 2,939,082, with Norman as the only inventor. A second patent followed: number 3,350,641, a transistor testing apparatus, filed April 10, 1963 and granted October 31, 1967 to Samuel Lubkin, Norman Nesenoff and Saul Walker.
+
+### CES Industries
+
+In the 1970s he founded CES Industries, Inc. on Long Island. The company made trainers: desktop laboratories on which students wired circuits, took computers apart and programmed robot arms. The ED-Lab digital systems trainers were among them, and one is kept today at the System Source Computer Museum in Maryland.
+
+Norman demonstrated the equipment himself. The November 1983 issue of The Spokesman, the magazine of New York’s industrial arts teachers, reports on the student association’s state conference at Syracuse that June:
+
+One of the conference highlights was a super demonstration by Norman Nesenoff, President of C.E.S. Industries, Long Island featuring “robotics”, complete with a robot.
+
+A 1989 advertisement, headed “Towering Technology in Your Classroom”, gives the company’s home as 130 Central Avenue, Farmingdale, and prints three names along the bottom: Norman Nesenoff, Mitchell B. Nesenoff and Perry Nesenoff.
+
+### After Norman
+
+Norman died on July 29, 2001. His son Mitchell ran the company into the early 2010s. In 2016 Azimuth Aerospace Solutions bought CES Industries and the rights to its trainers and moved the work to Michigan, and in 2023 it set up a division called CES Trainers to carry the name on.
+
+### The rest of him
+
+His obituary lists dancing, magic, boating, traveling, telling jokes and, above all, his family. He was a Commodore of the Englewood Yacht Club, and he and Goldie belonged to the Long Island Mandolin and Guitar Orchestra. No photograph of Norman has been found yet. If you have one, please send it.
+
 # Timeline
 
 - **1577** (Wajsbort & Newman): A gravestone is cut in Krasnobród. The Elbaums’ town is already old.
@@ -300,6 +330,7 @@ The corrections are listed in full under Records.
 - **26 Aug 1923** (Nesenoff & Weiss): Hermin crosses with her son — On the Albert Ballin from Hamburg, lines 19 and 20, going to her husband at 229 East 21st Street.
 - **6 May 1927** (Nesenoff & Weiss): Herman becomes a citizen — Certificate 254114. By then he had married Millie.
 - **12 Mar 1928** (Nesenoff & Weiss): Miklós petitions — Witnessed by Rudolf Bloomfield, toolmaker, and Thomas H. Regan, sign painter.
+- **3 Aug 1932** (Nesenoff & Weiss): Norman Nesenoff is born — In New York, to Herman and Milly.
 - **1935** (Wajsbort & Newman): Ginette is born in Paris.
 - **1936** (Wajsbort & Newman): Avrum Elbaum, brother of Mala Mindel’s mother, reaches Palestine in December.
 - **1939** (Wajsbort & Newman): Sinai Klipstein leaves for the United States. War begins in September.
@@ -321,17 +352,21 @@ The corrections are listed in full under Records.
 - **May 1947** (Wajsbort & Newman): Moshe Yehuda and Mala Mindel are married in Linz, Austria.
 - **May 1956** (Wajsbort & Newman): Ernie and Ginette are married in New York.
 - **15 Apr 1960** (Nesenoff & Weiss): Minnie Kalisky Pfeffer dies — The chart's “Mindel, married a Faffer”. Buried in the Drobiner plot.
+- **31 May 1960** (Nesenoff & Weiss): Norman’s first patent is granted — United States Patent 2,939,082, an electronic function generator, filed two years earlier while he was at Ford Instrument Company.
 - **1 Nov 1964** (Nesenoff & Weiss): Elias Weichenberg dies — He got out. Buried beside Hinda at United Hebrew Cemetery.
 - **Mar 1965** (Nesenoff & Weiss): Nicholaus Weiss dies — In Brooklyn. No grave has been found for him.
+- **31 Oct 1967** (Nesenoff & Weiss): A second patent — Number 3,350,641, a transistor testing apparatus, with Samuel Lubkin and Saul Walker.
 - **24 Mar 1968** (Nesenoff & Weiss): Ruth Kalisky Gotlib dies — Her stone reads Rivka daughter of Menakhem Mendel — the line that cracked this case open.
 - **6 Oct 1969** (Nesenoff & Weiss): Nathan Gotlib dies — Buried at Cedar Park, Paramus.
 - **1972** (Wajsbort & Newman): Ernie and Ginette move to Australia.
 - **11 Apr 1974** (Nesenoff & Weiss): Harry Kalisky dies — Ruth's brother. Drobiner plot, grave 6.
 - **Jan 1975** (Nesenoff & Weiss): Hermine Weiss dies — At Miami Beach. She never did take citizenship.
+- **1970s** (Nesenoff & Weiss): Norman founds CES Industries — Electronics and computer trainers for schools, built on Long Island. The exact year is not recorded.
 - **1987** (Wajsbort & Newman): Yankel Wajsbort and Devorah Newman are married in Melbourne. The four families become one.
 - **5 Feb 1987** (Nesenoff & Weiss): Sarah Reshotko dies — Buried at Cedar Park, Paramus — the same ground as her sister Ruth.
 - **23 Feb 1991** (Nesenoff & Weiss): Max Reshotko dies — Laid beside Sarah under a double stone.
 - **Apr 1998** (Nesenoff & Weiss): Meyer Reshotko draws the charts — The Weichenberg Dynasty and the Kalisky Dynasty, written out by hand from memory and family talk.
+- **29 Jul 2001** (Nesenoff & Weiss): Norman Nesenoff dies — Aged 68, of Syosset. Buried at New Montefiore.
 - **28 Aug 2008** (Nesenoff & Weiss): Miriam Kalisky Sarna dies — The last of Mendel and Dvora's children.
 - **11 Nov 2018** (Nesenoff & Weiss): Meyer Reshotko dies — What he left on three sheets of paper is what there is.
 - **2026** (Nesenoff & Weiss): This history is compiled — Seventy-five people, and the names on the charts tested one by one against stone and paper.

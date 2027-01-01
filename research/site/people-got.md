@@ -204,7 +204,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Parents:** Nathan Ikhiel Gotlibowski (`n_nathan`), Ruth Gotlib (`n_ruth`)
 - **Married:** Norman Nesenoff (`n_norman`)
-- **Children:** Mitchell Nesenoff (`n_mitchell`), Linda Nesenoff (`n_linda`), Perry Nesenoff (`n_perry`), David Nesenoff (`n_david`)
+- **Children:** Mitchell Nesenoff (`n_mitchell`), Linda Lawrence (`n_linda`), Perry Nesenoff (`n_perry`), David Nesenoff (`n_david`)
 - **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/photo-goldie-nesenoff.jpg · title "Goldie Nesenoff" · caption "Seated at a gathering, in a black jacket with a leopard-print scarf and a string of pearls. Where and when it was taken is not recorded." · credit "Photo: COLlive"
 
 **Story:**
@@ -214,6 +214,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > Born in the Bronx, died in Florida. Buried at New Montefiore in Midway Jewish Center, Section 4, Block 17, Row 15, Grave 17, beside Norman.
 >
 > The cemetery records her maiden name as Gotlib — the short form of Gotlibowski.
+>
+> She and Norman belonged to the Long Island Mandolin and Guitar Orchestra; a 1988 Classical Mandolin Society program carries greetings from the two of them and their family.
 
 ## Helene Gotlib  ·  `n_helene`
 

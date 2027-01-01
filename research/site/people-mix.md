@@ -68,10 +68,10 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Adam Nesenoff (`n_adam`), Chana Nesenoff (`n_chanaengel`)
 - **Story:** none
 
-## Linda Nesenoff  ·  `n_linda`
+## Linda Lawrence  ·  `n_linda`
 
-- **Card on the tree:** name "Linda Nesenoff"; living (no dates shown); initials only, no portrait
-- **Profile heading:** second line "David's sister"
+- **Card on the tree:** name "Linda Lawrence"; living (no dates shown); initials only, no portrait
+- **Profile heading:** full name line "Linda Lawrence, née Nesenoff"; second line "David's sister"
 - **Facts:** Places New York; Family line Family today
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Parents:** Norman Nesenoff (`n_norman`), Goldie Nesenoff (`n_goldie`)

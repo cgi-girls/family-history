@@ -19,16 +19,16 @@ The sites sit behind a PIN screen and are drawn by a script in the browser, so f
 - [People: Klipstein line (172)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-k.md) — 131 KB
 - [People: Markoff line (15)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-mark.md) — 11 KB
 - [People: Newman line (193)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-n.md) — 142 KB
-- [People: Nesenoff line (11)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-nes.md) — 12 KB
+- [People: Nesenoff line (11)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-nes.md) — 17 KB
 - [People: Drobin cousins line (3)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-rel.md) — 2 KB
 - [People: Wajsbort line (75)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-w.md) — 92 KB
 - [People: Weiss line (9)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-weiss.md) — 16 KB
 - [People: Family today line (13)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-mix.md) — 7 KB
 - [People: Family today line (51)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/people-x.md) — 25 KB
-- [Album: every picture, paper and gravestone (156)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/album.md) — 69 KB
-- [Stories (16) and timeline (60 moments)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/stories-and-timeline.md) — 26 KB
+- [Album: every picture, paper and gravestone (161)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/album.md) — 72 KB
+- [Stories (17) and timeline (65 moments)](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/stories-and-timeline.md) — 29 KB
 - [Places: 36 towns, where the family is now, and 7 guided journeys](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/places.md) — 84 KB
-- [Research pages: records, corrections, open questions, to-do](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/research-pages.md) — 31 KB
+- [Research pages: records, corrections, open questions, to-do](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/research-pages.md) — 33 KB
 - [Automatic checks](https://raw.githubusercontent.com/cgi-girls/family-history/main/research/site/checks.md) — 37 KB
 
 ## The raw data
