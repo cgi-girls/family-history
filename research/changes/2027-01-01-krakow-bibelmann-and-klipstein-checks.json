@@ -1,0 +1,102 @@
+{
+  "from": "Overnight research run, Wajsbort & Newman side (sd 'w'). Thread: the Kraków–Bochnia Klipstein and Bibelmann households, worked through the Hirschberg family of Kraków database, the Kraków expanded vital records on KehilaLinks, the JRI-Poland town surname lists and the Bochnia memorial book.",
+  "date": "2027-01-01",
+  "summary": "Adds two daughters of Noe Bibelmann and Eidel Hirschberg who died in infancy and are not yet on the site, and gives Daniela Klipstein the exact birth date the Kraków register carries. The rest of the batch is checking: it tests and closes a parentage doubt about Rosa Klipstein and her sister Eidel, it shows that the Mojzesz Klipstein found in the Kraków registers with a Korngold wife is a different man from Lazar's father and must not be merged with him, and it records a set of clean negatives on Bochnia, Tarnów and the Holocaust records so that no later run repeats them.",
+
+  "add_people": [
+    {
+      "ref": "chajadoba",
+      "n": "Chaja Doba Bibelmann",
+      "s": "Chaja Doba Bibelmann",
+      "f": "Chaja Doba",
+      "x": "f",
+      "sd": ["w"],
+      "par": ["noe", "eidel"],
+      "bt": "July 11, 1892",
+      "by": 1892,
+      "dt": "March 9, 1893",
+      "dy": 1893,
+      "pl": "Kraków",
+      "lv": 0,
+      "k": 0,
+      "bio": "The third child of Noe Bibelmann and Eidel, born in Kraków on July 11, 1892 and dead there on March 9, 1893, eight months old.\n\nNothing else about her is recorded. Her birth is act 483 of 1892 in the Kraków Jewish register and her death act 101 of 1893, so both entries exist and can be ordered and read.",
+      "src": [
+        ["Hirschberg family of Kraków, the Bibelmann children of Noe and Eidel", "https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html"]
+      ],
+      "why": "She sits in the same list, on the same page, that gave this site the other five children of Noe and Eidel — Jochwet, Wolf Hirsch, Hendel, Paulina and, below, the younger Eidel. Her siblings' dates on that page match what the site already carries for them to the day and to the act number (Wolf Hirsch, October 31, 1889, act 699 to September 28, 1918, act 552, is exactly the site's record), so the page is the site's own source and these two were simply not carried across. I read the block twice, with differently worded requests, and both readings gave the same dates and act numbers."
+    },
+    {
+      "ref": "eidelb06",
+      "n": "Eidel Bibelmann",
+      "s": "Eidel Bibelmann",
+      "f": "Eidel",
+      "x": "f",
+      "sd": ["w"],
+      "par": ["noe", "eidel"],
+      "bt": "June 3, 1906",
+      "by": 1906,
+      "dt": "June 22, 1906",
+      "dy": 1906,
+      "pl": "Kraków",
+      "lv": 0,
+      "k": 0,
+      "bio": "The last child of Noe Bibelmann and Eidel, born in Kraków on June 3, 1906 and dead there on June 22, nineteen days old.\n\nHer mother died on June 7, 1906, four days after this birth. The register entries say only that, and this page says only that: an index gives dates, not causes, and what happened in that house in June 1906 is not written down anywhere we have found.\n\nShe is recorded under the same name as her mother. Whether she was named at birth, named after her mother in the days between the two deaths, or whether the index has simply carried the mother's name into the child's line, cannot be told from an index. Her birth is act 401 of 1906 and her death act 283; her mother's death is act 251 of the same year.",
+      "src": [
+        ["Hirschberg family of Kraków, the Bibelmann children of Noe and Eidel", "https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html"]
+      ],
+      "sure": "Probable link",
+      "why": "Same source and same reading as her sister above, and on the dates alone she is not in doubt: a child of this couple born June 3, 1906. She is marked 'Probable link' for one narrower reason — the coincidence of her name with her mother's, four days before her mother's death, is exactly the shape a transcription slip takes, and an index cannot rule that out. If the two 1906 acts are read from the register images the marker can be cleared. Note for whoever applies this: the site will then carry two people called Eidel Bibelmann, mother and daughter, which is correct but worth knowing before it looks like a duplicate."
+    }
+  ],
+
+  "update_people": [
+    {
+      "id": "danuta",
+      "set": { "bt": "February 19, 1926", "by": 1926 },
+      "why": "The site has had 'born in February 1926' from the family. The Kraków record gives the day: February 19, 1926, Kraków. It comes from the same database that supplied her brother Asher's January 30, 1924 and her father's April 14, 1895, act 38 — both of which the site already carries. Her death, July 31, 1944 at Skarżysko-Kamienna, is untouched."
+    },
+    {
+      "id": "izak",
+      "append_bio": "Both his marriages have dates in the Kraków records: he married Frania Dresner on January 7, 1923, and Rozalia Brauner on May 10, 1936, the year after Frania died.",
+      "add_sources": [
+        ["Hirschberg family of Kraków, the Klipstein children of Lazar and Rosa", "https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html"]
+      ],
+      "why": "The site has the two wives and the order of the marriages but no dates for either. These are from the Kraków database that already supplied his birth act. The second date is worth having plainly: the first marriage ended with Frania's death in August 1935 and he remarried in May 1936."
+    },
+    {
+      "id": "eidel",
+      "append_bio": "She had six children in all, between 1888 and 1906. Four grew up — Jochwet, Wolf Hirsch, Hendel and Paulina — and two did not: Chaja Doba, who lived eight months in 1892 and 1893, and a last daughter born on June 3, 1906, four days before Eidel herself died, who lived nineteen days. The two infants are added to this site in this batch.",
+      "why": "The six children stand together in one block of the Kraków database, which is where the site's own record of her four older children came from. Adding the two who died makes the household whole rather than leaving it as the four who survived."
+    },
+    {
+      "id": "mojzeszk",
+      "append_bio": "A warning for anyone searching the Kraków registers for him. They hold a second Mojzesz Klipstein, and he is not this man: born in Tarnów in December 1861, married in Kraków on July 7, 1887 to Leie Korngold, with daughters Mina, born May 14, 1888, and Rachel or Rozalia, born July 10, 1892 at Podgórze. Our Mojzesz was already a father by 1869 and cannot have been born in 1861. The two must be kept apart.\n\nThe resemblance runs deeper than the name, which is why it is written down here. Relatives' trees give our Mojzesz a wife Ryfka née Korngut; the Kraków man's wife was a Korngold. Both surnames are genuinely indexed at Bochnia, so one is not simply a misreading of the other, and nothing found so far shows whether the trees took Korngut from a record of this family or from the other household. The Ryfka is on firmer ground than the Korngut: a Bochnia register entry for a daughter Sara who died in 1878 writes the parents as Moses and Rifke, with no surname for her.",
+      "add_sources": [
+        ["Hirschberg family of Kraków, Korngold family, the marriage of Leie Korngold and Mojzesz Klipstein", "https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Korngold.html"],
+        ["Kraków expanded vital records, births 1888–1889, act 278 (Mina Klipstein)", "https://kehilalinks.jewishgen.org/Krakow/births/evr_births1888-1889.htm"]
+      ],
+      "why": "This started as a promising lead and ended as a caution, which is worth recording either way. The Kraków birth index for 1888 has a Mina Klipstein, father Mojzesz, a trader, mother Lea Korngold, with the mother's parents given as Markus Samuel and Hinde — and 'Korngold' beside 'Klipstein' looked at first like our Mojzesz and Ryfka née Korngut. The Korngold family page then dated that Mojzesz: born Tarnów, December 1861, married 1887. That rules him out as Lazar's father and turns the find into a trap to be marked rather than a person to be added. Nobody is proposed here."
+    },
+    {
+      "id": "mordechaik",
+      "append_bio": "One more place he is not. The Kraków genealogy database, which carries this family in detail, lists five children of Lazar and Rosa — Izak Dawid, Sinai, Josef, Wolf and Helena — and no Mordechai. That proves very little on its own: the site has nine children for this couple from other sources, so the database's list is plainly partial and its silence is not evidence against him. It is noted only so that the next person who looks there does not read the absence as a finding.",
+      "why": "He is an open question on the site ('A tenth child') and marked 'Probable link'. This run checked the one database that might have settled it and it does not. The marker stays exactly as it is. Recording the negative is the point."
+    }
+  ],
+
+  "notes": [
+    "A PARENTAGE DOUBT ABOUT ROSA AND EIDEL, RAISED AND THEN CLOSED. This is the main reason to read this file before spending time on the Hirschbergs again. Reading the Kraków genealogy page, I first came away with Rosa Klipstein née Hirschberg (born February 20, 1869) and her sister Eidel Bibelmann (born July 5, 1864) as daughters of Isaac David Hirschberg, 1814 to 1877, and Reisel Perl Spira, 1811 to 1872 — not of Markus Hirschberg and Baila Gitl Schonker as this site has them. That would have moved Rosa a generation sideways and made Markus her uncle. It is wrong, and I went back to test it rather than write it up. Two things settle it. First the arithmetic: Reisel Perl Spira was born in November 1811 and died in January 1872, so she cannot be the mother of a child born in 1869, still less of the Lazar Hirschberg born in 1874 who appears in the same list. Second, and decisively, the page's own structure: asked about indentation rather than content, it gives Rosa as '4o Rosa HIRSCHBERG' inside the block headed '3x Markus HIRSCHBERG Mar 5, 1827 #82', married January 8, 1850 to Baila Gitl Schonker, whose nine level-4 children run Wolf Hirsch 1850, Mozes Israel Isser 1852, Jakob Cyna 1855, Abraham 1859, Rachel 1861, Eidel 1864, Dawid Leib 1867, Rosa 1869, Lazar 1874 — exactly the nine this site already has. Isaac David is a separate block, a brother of Markus, with one wife and his own children ending in the 1850s. THE SITE IS RIGHT AND NOTHING SHOULD BE CHANGED. The independent check that agrees: the site's note on Cyna Hirschberg, born 1879, calls him Sinai Klipstein's first cousin, which only works if Rosa is Markus's daughter. Recorded at length because a machine reading of a deeply indented genealogy page will make this same mistake again, and next time it might get written down.",
+
+    "BOCHNIA BIRTH ACT NUMBERS FOR LAZAR AND ROSA'S FIVE ELDEST, so that anyone who reaches the registers can order them directly: Izak Dawid, April 14, 1895, act 38; Sinai, January 30, 1897, act 9; Josef, 1898, act 68; Wolf, 1899, act 144; Helena, 1901, act 107. The site already carries act 38 for Izak Dawid from its own earlier work, which is the check that these act numbers are the same series and can be trusted. Sinai's marriage to Rose Rickel is dated December 13, 1927 there, which matches the 'Married December 13, 1927' already on his page.",
+
+    "THE BOCHNIA MEMORIAL BOOK'S LIST OF MARTYRS HAS NO KLIPSTEIN. The Scroll of Bochnia, Megilat Bochnia, is translated at JewishGen with a necrology transliterated by Judy Petersen, six columns — family name, first name, sex, father, mother, remarks — running to several hundred entries. I read the stretch through the K surnames and there is no Klipstein in any spelling: the list runs KLAPHOLTZ, KLEIN, KLEINBERG, KLINBERG, then KNOBLOCH, KOHEN, KOLLENDER, KONOWITZ, KORETZ, KORN. The list is not strictly alphabetical throughout, so this is a strong negative rather than an absolute one. It is also not surprising: by 1941 Lazar and Rosa were registered in Kraków, at Dajwór Street 20, and it is a Bochnia list. Present in it, for whatever they are worth to someone tracing the in-laws: fifteen REICH entries, most of them children of a Yehona and of a Yechezkel; one KORN, Yitzchak; and two ROSNER, Hertz and Rakhel. The site has a Hinde Klipstein née Reich of Bochnia and a Ryfka Klipstein née Rosner of Bochnia, but there is nothing in these bare entries to tie any of them to her, and I am proposing no link. https://www.jewishgen.org/Yizkor/Bochnia/boc000.html",
+
+    "WHAT THE JRI-POLAND TOWN SURNAME LISTS SAY, checked on the lists generated January 1, 2027. Bochnia: 3,239 distinct surnames indexed, including KLIPSTEIN and KLIPPSTEIN, and including both KORNGUT and KORNGOLD — which is why the Korngut/Korngold question above cannot be settled by saying one of the names does not belong in the town. BIBELMANN is indexed at Bochnia too. Tarnów: 13,719 surnames, including KLIPSTEIN, KLIPPSTEIN and BIBELMANN. That second line is worth holding on to. The Mojzesz Klipstein of the Kraków registers was born in Tarnów in 1861, and Noe Bibelmann, who married into this family, was born in Tarnów in 1862, act 414. Two of this family's surnames are indexed in the same town in the same two years. That is a coincidence and nothing more as it stands, but if anyone wants a next thread on this side, Tarnów is it. These town lists ARE reachable from a run like this one, at https://www.jri-poland.org/town-surnames-list/<town>/ — which is worth knowing, because an earlier file tonight recorded JRI-Poland's record search as unreachable, and that remains true of the search itself.",
+
+    "WHAT BECAME OF NOE AND EIDEL'S FOUR SURVIVING CHILDREN IS STILL NOT KNOWN, and one search for it came up empty. Jochwet, born 1888, married Izak Kornhauser of Biskupice ad Czchów on December 7, 1919 and had Adela, born November 29, 1920, and Berta, born October 22, 1922, both at Kraków. Hendel, born 1894, married Markus Bogler, born May 17, 1891, on March 15, 1921. Paulina, born 1897, married Wolf Moses Frei of Mosty Wielkie on September 6, 1925. Not one of the nine people in that paragraph has a death on this site. They were a Kraków family in the 1930s. A search combining Bibelmann with Kornhauser, Bogler and Frei against the Holocaust records returned nothing usable — no Yad Vashem result, no record of any of them. The husbands and the two granddaughters are not on the site as people at all, and I have not proposed them, because all I have is a name and a date from a marriage line. Someone who can search Yad Vashem by surname properly should take this: Kornhauser and Bogler and Frei, at Kraków, and Adela and Berta Kornhauser born 1920 and 1922.",
+
+    "SOURCES THIS RUN COULD NOT REACH, adding to the list the earlier files tonight started. (1) Geni is confirmed blocked, again: a profile page returns nothing but an Incapsula bot-protection stub. Two Geni profiles surfaced in search results and could not be opened — a 'Pesach Aaron Klipstein (1850-1928)', which would give dates to the site's Pejsech Aron Klipstein of Bochnia, who has none, and a 'Shalom Salomon Klipstein (1882-1942)'. Both are worth ten seconds from anyone with a browser. (2) genealogyindexer.org, which indexes Galician directories and address books and would be the natural place to find Lazar the watchmaker in a Bochnia trade listing, refuses this kind of fetch outright. (3) Gesher Galicia's All Galicia Database search could not be read either; its robots file did not answer. (4) The Kraków genealogy site's own search engine, at https://ics.uci.edu/~dhirschb/genealogy/Krakow/search.html, covers about 250,000 records and over 160,000 extended birth, marriage and death entries across 1790 to 1942 — far more than the family pages — but it is a form whose parameters do not survive into a web address, so it cannot be driven from a run like this. A person at a keyboard typing KLIPSTEIN into that one box would likely turn up more in a minute than this whole run did. It is the single highest-value next step on this side of the family. (5) Yad Vashem's name pages returned nothing but site metadata for me, although another chat reached them tonight at collections.yadvashem.org/en/names/<id>, so the item pages do work and it was the route in that failed. (6) jewishgen.org and kehilalinks.jewishgen.org are reachable only through the page-fetching tool; the shell's network refuses them, as it refuses archive.org.",
+
+    "THE KRAKÓW VITAL RECORD INDEXES ON KEHILALINKS, for whoever wants them next, with their limits. They are at https://kehilalinks.jewishgen.org/Krakow/kra_evr_main.asp and they are real transcriptions with act numbers, parents and the father's trade. The catch is the coverage. Births exist for 1810 to 1843, then 1854 and 1855, then 1874 to 1889 and 1880 — and nothing at all for 1856 to 1873, or after 1889. Marriages stop at 1852. Deaths run to 1854 with two extra sets for 1847 to 1874 and 1875 to 1889. So they cannot reach the Kraków Klipstein births of 1900 to 1909 or any marriage in this family. I swept the birth sets for 1882 to 1884 and 1885 to 1887 for Klipstein in any spelling and there is none; the only Klipstein in the whole run of them is Mina in 1888, act 278, discussed above."
+  ]
+}
