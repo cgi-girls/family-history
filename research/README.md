@@ -92,6 +92,15 @@ One file per batch of research: `research/changes/YYYY-MM-DD-short-title.json`
     }
   ],
 
+  "update_pictures": [
+    {
+      "file": "pics/n/grave-reshotko.jpg",
+      "title": "Short title",
+      "caption": "New caption. Leave out any field you are not changing.",
+      "why": "What was wrong with the old one."
+    }
+  ],
+
   "notes": [
     "Anything that does not fit above: a story to rewrite, a town page fact, a question, a conflict you noticed between two sources."
   ]
@@ -138,6 +147,17 @@ Leave out any section you have nothing for.
   you add a son in that line.
 - **Every picture and paper is tied to a person** through `who`, so it opens
   from their profile. A group photograph lists everyone in it who is named.
+- **Short title, descriptive caption.** Every album entry, on both sides of
+  the family, has a title of a few words and a caption that describes the
+  picture and says what it shows or proves.
+- **Uncertainty shows on the site.** Anyone with `sure` set carries a dashed
+  gold "Probable link" or "Open question" marker on their tree card, in the
+  people list, in search and on their profile, with a line explaining it. Use
+  it whenever a person or a link rests on a chart, a memory or a name match
+  rather than a record.
+- **People with no parents are fine.** A person you can name but cannot place
+  is added with no `par` and `sure` "Open question". They appear in search
+  and the people list, and in the tree on their own with their spouse.
 - **Say only what is known.** If a photograph does not say who someone is,
   the caption says so. Do not tidy a gap into a guess.
 - **Every picture carries a credit**, and Meyer Reshotko's address, phone and
@@ -148,6 +168,15 @@ Leave out any section you have nothing for.
 ## 5. After the owner says "apply the changes"
 
 The computer session reads every file in `research/changes/`, applies it,
-reports anything that conflicts with the site, publishes, and moves the
-applied file into `research/changes/applied/` so nothing is applied twice.
+publishes, and moves the applied file into `research/changes/applied/` so
+nothing is applied twice.
+
+**Read `research/last-apply-report.md` before your next batch.** It says which
+files were applied, what was held back and why, what conflicted with the
+site, and answers to questions you asked. It is rewritten on every apply.
+https://raw.githubusercontent.com/cgi-girls/family-history/main/research/last-apply-report.md
+
+New people get their final id at that point: your `ref` with `n_` in front
+on the Nesenoff & Weiss side (ref `cypra` becomes id `n_cypra`). Use the id
+from `people-index.md` from then on.
 The people index is rebuilt at the same time, so your next read is current.

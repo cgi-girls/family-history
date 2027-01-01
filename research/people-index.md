@@ -1,6 +1,6 @@
 # Everyone on the site right now
 
-Rebuilt automatically every time the site is published. 694 people, sorted by surname.
+Rebuilt automatically every time the site is published. 712 people, sorted by surname.
 Each line: id | full name | card name | dates | places | side (w = Wajsbort & Newman, n = Nesenoff & Weiss) | parents | married | other names.
 The full record for a person, with story and sources, is the line in `family.json` that starts `{"id":"<their id>"`.
 
@@ -105,6 +105,8 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `yehoshuae` | Yehoshua Elboym | b. November 12, 1925, d. December 2006 | Krasnobród, then Jerusalem | side w | parents: Avraham Elbaum, Lea Rachel Elboym | married: Breindel Elboym | has story | portrait
 - `yosefe` | Yosef Yitzchak Elboym | b. September 4, 1952, d. December 1, 1998 | Israel | side w | parents: Yehoshua Elboym, Breindel Elboym | has story
 - `roslyne` | Roslyn Eldar, née Hellinger | card: Roslyn Eldar | living | Melbourne | side w | parents: Eugene Hellinger, Lily Hellinger | has story
+- `n_branp` | Brana Elkoshi, née Ponfiel | card: Brana Elkoshi | dates unknown | side n | married: Yehuda Elkoshi | has story
+- `n_yelk` | Yehuda Elkoshi | dates unknown | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Brana Elkoshi | has story
 - `margite` | Margit (Mirl) Eller, née Neumann | card: Margit Eller | b. November 9, 1904, d. 1942, murdered in the Holocaust | Kvakovce, then Prešov | side w | parents: Moric Neumann, Chana Neumann | has story
 - `adolphe` | Adolph Englander | d. about 1944, murdered in the Holocaust | side w | married: Esther Englander | has story
 - `alberte` | Albert Englander | d. about 1944, murdered in the Holocaust | side w | parents: Adolph Englander, Esther Englander | has story
@@ -116,6 +118,8 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `leahf` | Leah Fischweicher, née Wajsbort | card: Leah Fischweicher | living | Florida | side w | parents: Yankel Wajsbort, Devorah Wajsbort | married: Mendy Fischweicher | has story
 - `mendyf` | Mendy Fischweicher | living | side w | married: Leah Fischweicher
 - `hudese` | Hudes Edna Flumenbaum, née Elbaum | card: Hudes Edna Flumenbaum | b. 1895, d. 1942, murdered in the Holocaust | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story
+- `n_jacf` | Jacob Flusberg | dates unknown | Poland | side n | married: Sarah Raisel Flusberg | has story
+- `n_sark` | Sarah Raisel Flusberg, née Kalisky | card: Sarah Raisel Flusberg | dates unknown | Poland | side n | married: Jacob Flusberg | has story
 - `paulina` | Paulina Frei, née Bibelmann | card: Paulina Frei | b. February 28, 1897 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann | has story
 - `rachelf` | Rachel Fried, née Neumann | card: Rachel Fried | d. Murdered in the Holocaust, murdered in the Holocaust | side w | parents: Herman Neumann, Estera Neumann | has story
 - `ahuvaf` | Ahuva Friedlander | living | Israel | side w | parents: Sinai Friedlander, Chana Friedlander
@@ -171,6 +175,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `chawae` | Chawa Grand, née Elbaum | card: Chawa Grand | b. November 1, 1853 | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum
 - `cChani` | Chani Greenfeld | living | Israel | side w | parents: Bentzi Kaplan, Rae Kaplan
 - `chavae` | Chava Rachel Grosman, née Elbaum | card: Chava Rachel Grosman | d. Murdered in the Holocaust, murdered in the Holocaust | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story
+- `n_levg` | Levia Gutglass, née Kalisky | card: Levia Gutglass | dates unknown | Poland | side n | parents: Shaya Mordecai Kalisky, Cypra Kalisky | has story
 - `bettyn` | Betty Hahn, née Neumann | card: Betty Hahn | living | side w | parents: Eugene Newman, Rose Newman | married: Jonathan David Hahn
 - `jonhahn` | Jonathan David Hahn | living | side w | married: Betty Hahn
 - `levihahn` | Levi Hahn | living | side w | parents: Jonathan David Hahn, Betty Hahn
@@ -282,6 +287,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `wolfz` | Wolf Hirsch (Ze’ev) Hirschberg | card: Wolf Hirsch Hirschberg | b. October 25, 1850, d. August 26, 1926 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg | married: Hudessa Hirschberg | has story
 - `wolfh` | Wolf Hirsch Hirschberg | b. about 1794, d. October 14, 1849 | Kraków | side w | parents: Jakob Hirschberg, Rebeka Hirschberg | married: Rozy Hirschberg
 - `cNoah` | Noah Hodedi | living | Israel | side w | parents: Bentzi Kaplan, Rae Kaplan
+- `n_esthh` | Esther Hollander, née Kalisky | card: Esther Hollander | dates unknown | Poland | side n | parents: Shaya Mordecai Kalisky, Cypra Kalisky | has story
 - `matylda` | Matylda Hollender, née Hirschberg | card: Matylda Hollender | b. April 13, 1878, d. 1940 | Kraków | side w | parents: Mozes Israel Isser Hirschberg, Elka Rywka Hirschberg | has story
 - `dennish` | Dennis Honig | living | Melbourne | side w | parents: Tuvia Honig, Magda Honig | married: Ida Honig
 - `idah` | Ida Honig, née Goldenshtein | card: Ida Honig | living | Melbourne | side w | married: Dennis Honig
@@ -301,13 +307,19 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `n_eliaskal` | Elias Melech Kaliski | murdered in the Holocaust | Drobin, Poland | side n | married: Sojcha Kaliski | aka: Estera, Chana and Brana's father | has story
 - `n_esterakal` | Estera Kaliski | b. 1908, murdered in the Holocaust | Drobin → Brussels | side n | parents: Elias Melech Kaliski, Sojcha Kaliski | aka: Elias's daughter | has story | portrait | 1 pictures/papers
 - `n_sojchakal` | Sojcha Kaliski | dates unknown | Drobin, Poland | side n | married: Elias Melech Kaliski | aka: Elias's wife | has story
+- `n_chlb` | Chaya Leah Kalisky, née Binnenfeld | card: Chaya Leah Kalisky | dates unknown | Poland | side n | married: Levi Yitzchak Kalisky | has story
+- `n_cypra` | Cypra Kalisky, née Migdal | card: Cypra Kalisky | dates unknown | Poland | side n | married: Shaya Mordecai Kalisky | has story
+- `n_devg` | Devora Kalisky, née Goodstadt | card: Devora Kalisky | dates unknown | Poland | side n | married: Shlomo Kalisky | has story
 - `n_dvorakalisky` | Dvora (Deborah) Kalisky, née Weichenberg | card: Dvora Kalisky | dates unknown | Drobin, Poland | side n | parents: Nathan Weichenberg, Chaya Weichenberg | married: Menakhem Mendel Kalisky | aka: née Weichenberg · Ruth's mother | has story
 - `n_estherlask` | Esther Kalisky | d. 26 Jan 1980 | New York | side n | married: Zvi Harry Kalisky | aka: née Lask · Harry's wife | has story
 - `n_estherkal` | Esther Kalisky | dates unknown | Drobin, then America | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | aka: Ruth's sister | has story
 - `n_hershkal` | Hersh Kalisky | dates unknown | Poland | side n | married: Sara Reisel Kalisky | aka: Mendel's father | has story
+- `n_levk` | Levi Yitzchak Kalisky | dates unknown | Poland | side n | married: Chaya Leah Kalisky | has story
+- `n_lewk` | Lewis Kalisky | dates unknown | Poland | side n | parents: Shaya Mordecai Kalisky, Cypra Kalisky | has story
 - `n_mendelkalisky` | Menakhem Mendel Kalisky | dates unknown | Drobin, Poland | side n | parents: Hersh Kalisky, Sara Reisel Kalisky | married: Dvora Kalisky | aka: Ruth's father | has story | 1 pictures/papers
 - `n_sarareisel` | Sara Reisel Kalisky | dates unknown | Poland | side n | married: Hersh Kalisky | aka: Mendel's mother | has story
-- `n_shayamordecai` | Shaya Mordecai Kalisky | dates unknown | Poland | side n | parents: Hersh Kalisky, Sara Reisel Kalisky | aka: Mendel's brother | has story
+- `n_shayamordecai` | Shaya Mordecai Kalisky | dates unknown | Poland | side n | parents: Hersh Kalisky, Sara Reisel Kalisky | married: Cypra Kalisky | aka: Mendel's brother | has story
+- `n_shlk` | Shlomo Kalisky | dates unknown | Poland | side n | married: Devora Kalisky | has story
 - `n_zviharry` | Zvi Harry Kalisky | d. 11 Apr 1974 | Drobin → New York | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Esther Kalisky | aka: Ruth's brother | has story
 - `kalonymus` | Kalonymus | d. by 1769 | side w | has story
 - `davidkane` | David Kane | b. 1928, d. 2002 | Toulouse, then the United States | side w | parents: Marcus Klipstein, Manya Klipstein | has story
@@ -323,6 +335,8 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `jodiek` | Jodie Katz | living | Melbourne | side w | parents: George Katz, Ann Katz
 - `margaret` | Margaret Katz, née Newman | card: Margaret Katz | b. October 3, 1922 | Michalovce, Budapest and Melbourne | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | married: Bela Katz | has story
 - `melissak` | Melissa Katz | living | Melbourne | side w | parents: George Katz, Ann Katz
+- `n_helk` | Helen Kaye, née Fleischer | card: Helen Kaye | dates unknown | side n | married: Nathan Kaye | has story
+- `n_natk` | Nathan Kaye | dates unknown | Poland, then America | side n | parents: Shaya Mordecai Kalisky, Cypra Kalisky | married: Helen Kaye | has story
 - `cDvir` | Dvir Kirshenbaum | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
 - `cEviatar` | Eviatar Kirshenbaum | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
 - `cHodea` | Hodea Kirshenbaum | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
@@ -512,7 +526,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `zeligpal` | Zelig Paltanovitz | dates unknown | Łomża | side w | has story
 - `claudette` | Claudette Bouton Pate | living | side w | parents: Henri Bouton, Melanie Bouton
 - `estherp` | Esther Peltz, née Pshetizki | card: Esther Peltz | b. February 4, 1926, d. February 11, 2017 | Wyszków, then Mevaseret Zion | side w | parents: Yehuda Aryeh Leibush Pshetizki, Henia Dacha Nagel
-- `n_minniepfeffer` | Minnie Kalisky Pfeffer | d. 15 Apr 1960 | Drobin → New York | side n | aka: the chart's Mindel | has story
+- `n_minniepfeffer` | Minnie Kalisky Pfeffer | d. 15 Apr 1960 | Drobin → New York | side n | parents: Shaya Mordecai Kalisky | aka: the chart's Mindel | has story
 - `barbarap` | Barbara Picker, née Saipe | card: Barbara Picker | living | side w | parents: Louis Saipe, Rose Saipe | has story
 - `lejaw2` | Leja Piętnica, née Wajsbort | card: Leja Piętnica | b. about 1838 | Zaręby Kościelne, then Ostrów Mazowiecka | side w | parents: Szmul Wajsbort of Zaręby, Dysla Wajsbort | married: Zelman Piętnica | has story
 - `zelmanp` | Zelman Piętnica | b. about 1829 | Ostrów Mazowiecka | side w | married: Leja Piętnica | has story
@@ -544,6 +558,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `malkar` | Malka Rickel | b. December 26, 1891 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel | has story
 - `szymonr` | Szymon Rickel | b. September 10, 1896 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel
 - `wolfr` | Wolf Rickel | b. about 1863, d. 1939 | Czchów, then Kraków | side w | married: Liebe Keile Rickel | has story
+- `n_sarr` | Sara Raisel Rosen, née Kalisky | card: Sara Raisel Rosen | dates unknown | Poland | side n | parents: Shaya Mordecai Kalisky, Cypra Kalisky | has story
 - `dinar` | Dina Rosenbaum, née Wajsbort | card: Dina Rosenbaum | living | Melbourne | side w | parents: Yankel Wajsbort, Devorah Wajsbort | married: Rabbi Levi Rosenbaum | has story | portrait | 1 pictures/papers
 - `levir` | Rabbi Levi Rosenbaum | living | Melbourne | side w | married: Dina Rosenbaum | portrait | 1 pictures/papers
 - `tzilap` | Tzila Rosenberg, née Pshetizki | card: Tzila Rosenberg | b. 1923 | Wyszków | side w | parents: Yehuda Aryeh Leibush Pshetizki, Henia Dacha Nagel
@@ -576,9 +591,10 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `tzilad` | Tzila Salomon, née Daum | card: Tzila Salomon | living | Israel | side w | married: Lior Salomon
 - `cYoni` | Yoni Salomon | living | Israel | side w | parents: Moshe Salomon, Betty Salomon
 - `sarahw2` | Sarah | living | Deerfield Beach, Florida | side w | has story
-- `n_harrysarna` | Harry & Shoshana Sarna | d. 2018 and 2006 | New York | side n | aka: a second Sarna couple | has story
+- `n_harrysarna` | Harry Sarna | d. October 1, 2018 | New York | side n | married: Shoshana Sarna | has story
 - `n_miriamkal` | Miriam Sarna, née Kalisky | card: Miriam Sarna | d. 28 Aug 2008 | Drobin → New York | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Morris Sarna | aka: née Kalisky · Ruth's sister | has story
 - `n_morrissarna` | Morris Sarna | d. 22 Jun 1999 | New York | side n | married: Miriam Sarna | aka: Miriam's husband | has story
+- `n_shoshana_sarna` | Shoshana Sarna | d. May 30, 2006 | New York | side n | married: Harry Sarna | has story
 - `sarar` | Sara Rivka Schamroth, née Hirschberg | card: Sara Rivka Schamroth | b. about 1778, d. 1857 | Kraków | side w | parents: Jakob Hirschberg, Rebeka Hirschberg
 - `n_josschneider` | Jos. Schneider | dates unknown | Poland | side n | married: Lena Schneider | aka: Bessie's father | has story
 - `n_lena` | Lena Schneider, née Molanbrand | card: Lena Schneider | dates unknown | Poland | side n | married: Jos. Schneider | aka: Bessie's mother
@@ -600,6 +616,8 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `doba` | Doba (Debora) Spira, née Hirschberg | card: Doba Spira | b. May 21, 1880, d. November 1942, murdered in the Holocaust | Kraków and Sosnowiec | side w | parents: Wolf Hirsch Hirschberg, Hudessa Hirschberg | has story
 - `bernards` | Bernard Stone, born Klipstein | card: Bernard Stone | dates unknown | Germany, then New York | side w | has story
 - `sarat` | Sara Taubenfeld, née Hirschberg | card: Sara Taubenfeld | b. January 13, 1890, d. 1970 | Kraków and Neve Eitan | side w | parents: Mozes Israel Isser Hirschberg, Elka Rywka Hirschberg | has story
+- `n_abrt` | Abraham Joshua Twerski | dates unknown | side n | married: Devorah Golda Twerski | has story
+- `n_devf` | Devorah Golda Twerski, née Flusberg | card: Devorah Golda Twerski | dates unknown | side n | married: Abraham Joshua Twerski | has story
 - `davidt` | David Tyerstein | dates unknown | Tomaszów Lubelski | side w | married: Frieda Yehudit Tyerstein
 - `frieda` | Frieda Yehudit Tyerstein, née Friedlander | card: Frieda Yehudit Tyerstein | b. 1899, d. October 13, 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | married: David Tyerstein | has story | 1 pictures/papers
 - `rezlt` | Rezl Alte Tyerstein | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: David Tyerstein, Frieda Yehudit Tyerstein | has story
