@@ -1,0 +1,389 @@
+{
+  "from": "Overnight research run, Wajsbort & Newman side (sd 'w'). Thread: the Friedlander and Laneil households of Tomaszów Lubelski, read out of the two Tomaszów memorial books — the 1972 book's necrology (pages 509 to 527) and memorial pages (528 to 575), Moshe Friedlander's chapter on his father at pages 317 to 321, and the older book's register of martyrs (pages 848 and 854 to 855), which carries fields the 1972 necrology leaves out.",
+  "date": "2027-01-01",
+  "summary": "The two Tomaszów martyr registers name four relatives the site does not yet have — Sinai ben Shabtai's wife Chava and their small daughter, Sinai ben Yerachmiel's Baila and Fraida of Lubycza — and they settle what became of David Tyerstein, who fled to Rawa Ruska, was sent to the Siberian forests and died alone in Samarkand. They also give Malka Friedlander's father by name in two independent places, produce a sixth child of Shabtai and Malka who survived in New York, and give Sinai ben Shabtai an exact date of death. One date already on the site is queried rather than changed.",
+  "update_people": [
+    {
+      "id": "sinais",
+      "set": {
+        "dt": "2 Cheshvan 5702, October 23, 1941",
+        "pl": "Tomaszów Lubelski, then Lenger, Kazakhstan"
+      },
+      "append_bio": "Both Tomaszów martyr registers carry him. The 1972 necrology has “Friedlander Sinai ben Shabtai (Russia, 2 Heshvan 5702)”; the older book's register gives the same death as a civil date, 23 October 1941, in Russia. The two agree exactly: 2 Cheshvan 5702 is 23 October 1941. The memorial page his family wrote says he was sent to the Russian north for forced labour in the summer of 1940 and died at thirty-eight at Lenger, in the Chimkent oblast of Kazakhstan.\n\nThe same registers show that he left a wife and a small daughter, neither of whom the family here had recorded. They are added to the site with this batch.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "The site already had “2 Cheshvan 5702, October 1941” without a day, and Kazakhstan without a town. The older book's register states 23/10/1941 outright, and the conversion of 2 Cheshvan 5702 lands on that same day, so the day is now carried by two sources rather than inferred. Lenger and the summer of 1940 come from the family's own memorial page at pages 528 to 575, which the site already cites for him. High confidence."
+    },
+    {
+      "id": "davidt",
+      "set": {
+        "pl": "Tomaszów Lubelski, Rawa Ruska, then Samarkand"
+      },
+      "append_bio": "What became of him is in the memorial page his wife's family wrote for Frieda in the Tomaszów book. He fled to Rawa Ruska, was sent from there to the forests of Siberia, and died alone in Samarkand. Frieda stayed behind in Tomaszów with the two children. The 1972 necrology files him among the martyrs with the one word “Russia” beside his name, which is the same story in shorter form.\n\nSo the household died in two places: the father in Soviet Central Asia, the mother and children in Bełżec.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book (1972), memorial pages 528 to 575",
+          "https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html"
+        ],
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ]
+      ],
+      "why": "Two entries in the same book, one narrative and one list, and they agree. The memorial page for Frieda Yehudit (image Tom875a in the 1972 book's memorial section) tells the flight, Siberia and Samarkand without naming the husband, but it is her memorial page and the man described is her husband; the necrology entry “Tyerstein David (Russia) 824” sits immediately before her own entry 825. The site had nothing at all for him beyond his name, so this is new. High confidence on Rawa Ruska and Samarkand, and I have left his 'k' flag alone — he died in Soviet exile rather than at German hands, which is how the site already treats his brother-in-law Sinai."
+    },
+    {
+      "id": "malkal",
+      "set": {
+        "par": [
+          "shimonaryel",
+          "zlatalaneil"
+        ]
+      },
+      "append_bio": "Her father is now named by two separate books. The 1972 necrology has “Friedlander Malka bat Shimon Aryeh Laneil, his wife”, and the older register has her as Malka, father Shimon Arieh, maiden name Laniel, wife of Shabtai. Her husband's own memorial page calls her “Malka bar R’ Shimon Ary’ Laneil, killed in Bełżec”.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "The site's note on her already said her parents were Aryeh Shimon and Zlata Laneil, but she carried no parents in the record itself and no source for the claim. Three passages in the two memorial books give the father independently, so he is added as a person and she is joined to him. Her mother Zlata is added too, but marked Probable link, because the name appears only in the site's own note and in neither book. The two parent entries in 'par' are refs defined in the add_people section of this file, not existing ids."
+    },
+    {
+      "id": "sarahl",
+      "set": {
+        "sp": [
+          "joseflaneil"
+        ]
+      },
+      "append_bio": "Her husband is in both registers under his own name. The 1972 necrology has “Laneil Joseph Ben Meir (Rawa Ruska)” immediately before her own entry, and the older register gives him as Yosef, son of Meir, died in Rawa Ruska. He is added to the site with this batch.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail)",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "The site already told the story of her flight to Rawa Ruska and her marriage to Joseph Laneil from her memorial page, but he existed only inside her paragraph and she had no spouse recorded. The registers carry him as an entry of his own, with a father's name, which is enough to make him a person. 'sp' here points at the ref joseflaneil defined below. See the note in this file about the date 23 October 1941, which the site gives her and which both books give to her brother Sinai."
+    },
+    {
+      "id": "leibush",
+      "set": {
+        "pl": "Tomaszów Lubelski, then New York"
+      },
+      "append_bio": "He went to America. His nephew Moshe, writing about his father Shabtai in the memorial book, mentions a letter his father sent “to his brother Leibusz ע״ה in New York” — which places him there, and, from the ע״ה beside his name, has him dead by the time the chapter was written.",
+      "add_sources": [
+        [
+          "Moshe Friedlander, “My Father, R’ Shabtai”, Tomaszów memorial book pages 317 to 321",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ]
+      ],
+      "why": "The site had him as a son of Yerachmiel with no dates and no place beyond Tomaszów. The chapter names him as Shabtai's brother, which is the same generation the site already has him in, and puts him in New York. One caution, which is the reason this is worth writing down: the 1972 necrology has a “Friedlander Leibusz ben Elazar” (entry 1308), with a Yaakov and a Yechezkiel ben Elazar on either side of him. That is a different household — sons of an Elazar, not of Yerachmiel — and our Leibush, alive in New York, should not be merged with him."
+    },
+    {
+      "id": "sinaib",
+      "append_bio": "He was not alone at Lubycza. Both registers put two more Friedlanders there, directly after him: a Baila, and a Fraida described as a daughter of Sinai. Neither entry states how they were related to him, but their place, their order in the list and her patronymic make them very likely his wife and his daughter. Both are added to the site with this batch, marked as probable.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "The site already had him from the older book's register. What is new is the pair of entries beside him. The registers do not say 'his wife' for Baila, which is why she and Fraida are marked Probable link rather than stated as his family."
+    },
+    {
+      "id": "malaf",
+      "append_bio": "Her memorial page says she went to Warsaw as a young girl and worked there with her uncle Moshe, and that she died of tuberculosis at twenty-one in the Tomaszów hospital.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book (1972), memorial pages 528 to 575",
+          "https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html"
+        ]
+      ],
+      "why": "It fills in where she was before she died and ties her to her uncle Moshe Friedlander of Warsaw, who is already on the site as a son of Yerachmiel with a butter business and a grocery there. Her brother's chapter gives her death as 5 Nissan 5676, which is 8 April 1916, against the 31 March 1917 the site keeps; that conflict is set out in the notes and is not changed here."
+    },
+    {
+      "id": "mosheb",
+      "append_bio": "His niece Mal'ya Mindl, Shabtai's eldest daughter, came to Warsaw as a young girl and worked with him there before the illness that killed her.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book (1972), memorial pages 528 to 575",
+          "https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html"
+        ]
+      ],
+      "why": "A small thing, but it is the only line on the site that shows this Warsaw brother in contact with the Tomaszów household, and it comes from the family's own memorial page for Mal'ya Mindl."
+    },
+    {
+      "id": "rachelfn",
+      "append_bio": "Toronto is confirmed by the family's own memorial pages. Three of them — for her father Shabtai and her mother Malka, for her sister Sarah Dvora and for her brother Sinai — are signed by “his daughter Rechil and her sons, Toronto”, alongside her brother Joseph in New York and her brother Moshe in Netanya. So she survived the war, reached Canada, and had sons.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book (1972), memorial pages 528 to 575",
+          "https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html"
+        ]
+      ],
+      "why": "The site had Toronto from relatives' trees alone. The memorial pages are the family's own signatures, written in the early 1970s, and they put her there with children. Her sons are not named in the book and nothing about them is added here."
+    }
+  ],
+  "add_people": [
+    {
+      "ref": "shimonaryel",
+      "n": "Shimon Aryeh Laneil",
+      "s": "Shimon Aryeh Laneil",
+      "f": "Shimon",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "sp": [
+        "zlatalaneil"
+      ],
+      "pl": "Tomaszów Lubelski",
+      "lv": 0,
+      "k": 0,
+      "bio": "Malka Friedlander's father. He is named in the Tomaszów martyr registers only as the father of his children — Malka, who married Shabtai Friedlander, and the Meir, Mendl and Abba Lanail who are each entered there as a son of Shimon Arieh. Nothing else about him is recorded: no dates, no trade, and no entry of his own among the martyrs, which suggests he died before the war.",
+      "src": [
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail)",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ],
+        [
+          "Tomaszów memorial book (1972), memorial pages 528 to 575",
+          "https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html"
+        ]
+      ],
+      "why": "Three passages in the two memorial books give Malka's father's name: the 1972 necrology entry 1301, the older book's register entry for Malka, and the memorial page her children wrote for their parents. The site already believed this name but held it only as a line of prose inside Malka's record. He is added with no 'sure' marker because the registers state the relationship; everything about him beyond the name is left blank rather than guessed."
+    },
+    {
+      "ref": "zlatalaneil",
+      "n": "Zlata Laneil",
+      "s": "Zlata Laneil",
+      "f": "Zlata",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "sp": [
+        "shimonaryel"
+      ],
+      "pl": "Tomaszów Lubelski",
+      "lv": 0,
+      "k": 0,
+      "bio": "Named on this site as Malka's mother. Neither Tomaszów memorial book names her.",
+      "sure": "Probable link",
+      "why": "The name comes from the site's own note on Malka — “Her parents were Aryeh Shimon and Zlata Laneil” — which carries no source. I could not find her in either martyr register, under Laneil, Lanail or Laniel. She is added so that Malka's parents are a pair rather than a single father, but marked Probable link until something outside the family's own notes names her."
+    },
+    {
+      "ref": "meirlaneil",
+      "n": "Meir Laneil",
+      "s": "Meir Laneil",
+      "f": "Meir",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "shimonaryel"
+      ],
+      "pl": "Tomaszów Lubelski",
+      "lv": 0,
+      "k": 1,
+      "bio": "Both Tomaszów registers list a Meir Lanail, son of Shimon Arieh, among the martyrs. If that is the same Shimon Aryeh Laneil who was Malka Friedlander's father, he was her brother. The registers also carry a Yosef son of Meir Lanail who died at Rawa Ruska, which is where Malka's daughter Sarah Dvora fled and married a Joseph Laneil — so this Meir may well be that Joseph's father, and the marriage one between first cousins. Neither step is stated by the books.",
+      "src": [
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail)",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "sure": "Probable link",
+      "why": "He rests on a patronymic match inside one town's martyr list, which is good but not proof: Tomaszów had more than one Laneil household. Marked Probable link for that reason. He is added because he is the hinge between the two families — if he is Malka's brother, then her daughter married back into her own family."
+    },
+    {
+      "ref": "joseflaneil",
+      "n": "Joseph (Yosef) Laneil",
+      "s": "Joseph Laneil",
+      "f": "Joseph",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "sp": [
+        "sarahl"
+      ],
+      "pl": "Tomaszów Lubelski, then Rawa Ruska",
+      "lv": 0,
+      "k": 1,
+      "bio": "He married Sarah Devorah Friedlander at Rawa Ruska, where she had fled from the Germans, and both of them were killed there. Her memorial page in the Tomaszów book tells it that way. The martyr registers enter him separately, as Yosef son of Meir Lanail, died at Rawa Ruska — the only Laneil in either register with that place beside his name apart from Sarah Devorah herself.",
+      "src": [
+        [
+          "Tomaszów memorial book (1972), memorial pages 528 to 575",
+          "https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html"
+        ],
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail)",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "The marriage and the deaths at Rawa Ruska are stated outright on Sarah Devorah's memorial page, which the site already quotes in her story; what is new is that he has an entry of his own in both registers, with a father's name. He is entered with no parents, because tying him to the Meir added above would rest on two name matches stacked on each other. The possibility is set out in Meir's own record instead."
+    },
+    {
+      "ref": "chavafr",
+      "n": "Chava Friedlander",
+      "s": "Chava Friedlander",
+      "f": "Chava",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "sp": [
+        "sinais"
+      ],
+      "pl": "Tomaszów Lubelski, then Tyszowce",
+      "lv": 0,
+      "k": 1,
+      "bio": "Sinai Friedlander's wife. Both Tomaszów martyr registers enter her immediately after him: the older book as Chava, husband's name Sinai, died at Tyszowce in Poland, and the 1972 necrology as “Friedlander Chava his wife, and a girl”, with the Hebrew date 2 Cheshvan 5703, which is 13 October 1942.\n\nShe and her small daughter were killed in Poland, at Tyszowce, about thirty kilometres north of Tomaszów, while Sinai himself had already died in Soviet Kazakhstan a year before. The daughter's name is not given in either book. The older register has her as an entry with no first name at all: a girl, daughter of Sinai, died at Tyszowce. She is not added to this site as a person, because a person needs a name, but she should not be forgotten either.",
+      "src": [
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ],
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ]
+      ],
+      "why": "New. The site had Sinai as a man who died alone in Kazakhstan, with no wife and no child recorded anywhere. Two registers give him both. The place of death is the one point where the books disagree — the 1972 necrology's “(Russia)” looks like it was carried down from the line above, since the older register, which keeps a separate field for it, says Tyszowce twice over, for the mother and for the girl. I have followed the older register for the place and left the 1942 death undated in the record itself; the Hebrew date is in the story, and the note below explains why I did not simply state it."
+    },
+    {
+      "ref": "yoseffr",
+      "n": "Yosef (Yoss'l) Friedlander",
+      "s": "Yosef Friedlander",
+      "f": "Yosef",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "shabtai",
+        "malkal"
+      ],
+      "pl": "Tomaszów Lubelski, Warsaw, Rawa Ruska, then New York",
+      "lv": 0,
+      "k": 0,
+      "bio": "The sixth child of Shabtai and Malka, and one of the three who lived. His brother Moshe's chapter on their father says Yoss'l broke with the family's traditional life in a way that hurt the old man, and that the two brothers came together from Warsaw to Rawa Ruska in October 1939, ahead of the Germans.\n\nHe survived the war and settled in New York. Three of the family's memorial pages in the Tomaszów book — for his parents, for his sister Sarah Devorah and for his brother Sinai — are signed by him from there, “his son Joseph and family, New York”, beside his sister Rechil in Toronto and his brother Moshe in Netanya.",
+      "src": [
+        [
+          "Moshe Friedlander, “My Father, R’ Shabtai”, Tomaszów memorial book pages 317 to 321",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ],
+        [
+          "Tomaszów memorial book (1972), memorial pages 528 to 575",
+          "https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html"
+        ]
+      ],
+      "why": "New as a person, though not as a name: the site's story for Sarah Devorah already quotes the memorial page signed by “her brother Yosef and his family”. He is named as a son in his brother's own chapter and signs three memorial pages as a son, which is as direct as this kind of source gets, so he carries no 'sure' marker. No dates are known for him and none are guessed. Nothing about his descendants is recorded here."
+    },
+    {
+      "ref": "bailafr",
+      "n": "Baila Friedlander",
+      "s": "Baila Friedlander",
+      "f": "Baila",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "sp": [
+        "sinaib"
+      ],
+      "pl": "Lubycza",
+      "lv": 0,
+      "k": 1,
+      "bio": "Both Tomaszów martyr registers list a Baila Friedlander who died at Lubycza, entered directly after Sinai ben Yerachmiel of the same place and directly before a Fraida, daughter of Sinai. The books say nothing of how the three were related. The order and the shared place make it likely she was his wife.",
+      "src": [
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "sure": "Probable link",
+      "why": "She is a name, a town and a position in a list, and that is all. Marked Probable link. She is worth adding because Lubycza is a small place and these are the only three Friedlanders in either register who died there."
+    },
+    {
+      "ref": "fraidafr",
+      "n": "Fraida Friedlander",
+      "s": "Fraida Friedlander",
+      "f": "Fraida",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "sinaib"
+      ],
+      "pl": "Lubycza",
+      "lv": 0,
+      "k": 1,
+      "bio": "Entered in both Tomaszów martyr registers as Fraida, daughter of Sinai, who died at Lubycza. The Sinai she is placed beside in the lists is Sinai ben Yerachmiel of Lubycza, so she was most likely his daughter.",
+      "src": [
+        [
+          "Tomaszów memorial book (1972), necrology pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "sure": "Probable link",
+      "why": "Her father's name is given, but there are two Sinai Friedlanders in these registers — one of them Shabtai's son, who died in Russia. She is placed with the Lubycza Sinai because that is where she died and because her entry sits with his in both books. That is an inference from the arrangement of a list, so she is marked Probable link."
+    }
+  ],
+  "notes": [
+    "A DATE ON THE SITE THAT MAY BELONG TO SOMEBODY ELSE, RAISED AS A QUESTION AND NOT CHANGED. The site gives Sarah Devorah Laneil, née Friedlander, a death of 23 October 1941. Neither memorial book gives her a date at all: she appears in the 1972 necrology as “Laneil Sarah Dvora bat Shabtai Friedlander (Rawa Ruska)” and in the older register with the place and nothing more, and her memorial page gives no date either. Meanwhile 23 October 1941 is exactly the date both books give her brother Sinai — the older register in figures, 23/10/1941, and the 1972 necrology as 2 Cheshvan 5702, which converts to that same day. The two of them died in the same year in different places, she at Rawa Ruska and he in Kazakhstan. It looks as though one date was written against both names at some point. I have not touched hers, because the standing rule from the last apply report is that the family's dates stay where a record and the family differ, and because I cannot show where hers came from. But it is worth somebody checking against whatever the family's own note was, because if it was read off Sinai's yahrzeit then Sarah Devorah's date is not a date at all.",
+    "TWO DEATHS ONE YEAR APART ON THE SAME HEBREW DAY, WHICH MAY OR MAY NOT BE A COINCIDENCE. 2 Cheshvan 5702 is 23 October 1941, the day Sinai ben Shabtai died in Russia. 2 Cheshvan 5703 is 13 October 1942, which is the date the site already keeps for Malka Friedlander and for her daughter Frieda Yehudit Tyerstein, both killed at Bełżec, and it is the date the 1972 necrology attaches to Chava and the little girl at Tyszowce. So four people in one family are recorded as dying on the same day of the Hebrew year, in two consecutive years. Two readings fit. Either the family kept one yahrzeit for everyone lost in Poland, and the 1942 date is a day of remembrance rather than a day of death, or the 5703 in the necrology is a slip for 5702 carried down from Sinai's entry on the line above. I have checked the conversions with a date library and verified it against a known case on this site, Mala Mindel's 1 Adar II 5760, which it returns as 8 March 2000, the date the family keeps. The arithmetic is not the doubtful part; what the dates mean is. Nothing on the site has been changed on the strength of it, and Chava's record states no date for that reason.",
+    "A CONFLICT ON MAL'YA MINDL'S DEATH, NOT RESOLVED. The site has her dying on 31 March 1917 of tuberculosis at twenty-one, born 1896. Her brother Moshe's chapter gives her death as 5 Nissan 5676 at the age of twenty-one, and the translation brackets that as 8 April 1916; the conversion confirms 8 April 1916. Those cannot both be right, and if she was born in 1896 she was not twenty-one in April 1916. One of the three figures — the birth year, the age or the Hebrew date — is wrong. The memorial page for her in the same book, pages 528 to 575, gives the story of Warsaw and the hospital but I did not find a date on it. Left as it stands on the site.",
+    "A SECOND FRIEDLANDER HOUSEHOLD IN TOMASZÓW, NOT OURS, FOR WHOEVER MEETS IT NEXT. The 1972 necrology has three brothers entered together: Yaakov ben Elazar and his family (1307), Leibusz ben Elazar (1308) and Yekhezkiel ben Elazar (1309), and the older register carries the same three. Sons of an Elazar, and nothing in either book joins them to Yerachmiel's family. The name Leibusz is the trap: our Leibush is a son of Yerachmiel and was alive in New York when his brother wrote to him. They are two men. Do not merge them.",
+    "THE LANEIL ENTRIES I HAVE NOT USED, so the next run does not have to read the registers again to find them. Page 848 of the older register, and the L stretch of the 1972 necrology, carry ten Lanail entries. Three are brothers by patronymic — Meir, Mendl and Abba, each son of Shimon Arieh — of whom only Meir is added in this file. The rest: Hena, wife of Menachem; Sirka, daughter of Avraham; and Pesha, Devora and Avraham, all children of Mendel, who would be Mendel ben Shimon Arieh's family if the patronymics hold. One small discrepancy between the two books: Abba ben Shimon Arieh is given as Radichov in the 1972 necrology and as Radziejów, Poland in the older register. Those are two different places at opposite ends of the country — Radekhiv in what is now Ukraine, some eighty kilometres from Tomaszów, against Radziejów near Włocławek, nearly four hundred kilometres away. The first fits the region everything else in this family happened in.",
+    "REZL ALTE TYERSTEIN IS IN NEITHER MARTYR REGISTER. The site has three children of David and Frieda: Rezl Alte, Shlomo Elazar and Zlata. Both books list only Shlomo Elazar and Zlata, and Frieda's own memorial page says she stayed in Tomaszów “with two children”, naming those same two. Rezl Alte rests on Yad Vashem, which has a record for her under Teiershtein. This is not a reason to doubt her: families submitted pages of testimony for children the memorial books missed, and the books were compiled thirty years later from what survivors could remember. But the discrepancy is real and is recorded here rather than tidied away.",
+    "WHERE SHABTAI ACTUALLY DIED, A SMALL MISMATCH IN THE SITE'S OWN STORY. His record says “He died of hunger in a flour mill in Bełżec”, and also gives his place as Tomaszów Lubelski, which is where the registers put him. His son's chapter has him falling ill at Bayrakh'eh's mill in Bełżec and dying on 18 Adar II 5700 in Tomaszów, and the memorial page says he died at Tomaszów after Nazi torture. The mill is where the illness began, not where he died. The date, 28 March 1940, is confirmed by the conversion and by the older register, which prints it in figures.",
+    "A PHOTOGRAPH IN THE BOOK THAT THIS SITE MAY ALREADY HOLD A POORER COPY OF. Page 317 of the 1972 Tomaszów book carries a joint portrait captioned “R’ Shabtai Friedlander and his wife, Malka”, image file Tom515.jpg on the JewishGen page https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html. The site has the two of them as separate pictures, p-shabtai.jpg and p-malka.jpg, and the note on Malka's says hers is “a halftone taken off a printed page”. That printed page is very likely this one. A run like this cannot fetch images — the page-fetching tool returns converted text only, and the shell's network refuses jewishgen.org outright — so nobody here can compare them or measure which is larger. Somebody with a browser could, in a minute, and if the book's print is the better one it would replace two coarse copies with a single portrait of the couple together. No picture is proposed in this file for that reason.",
+    "WHAT THE PUTTER CHAPTER HOLDS THAT IS NOT YET ON THE SITE, left for a later run rather than added half-read. Pages 311 to 313 of the 1972 book are about R' Shmuel Putter and, after him, his grandfather R' Sinai Putter. They confirm what the site already says — that the Kotzker Rebbe, R' Mendl Morgenstern, is called an uncle of Sinai Putter, and that Leah, the mother of Shabtai and of Meir Friedlander, was his daughter — and the article on Shmuel is signed by Leah Moskop née Friedlander, who is on this site as Mala Mindel's sister. Beyond that the chapter names Putters the site does not have: R' Mendl, Sinai's youngest son, a scholar at Tarnogród who was killed; Baylah Shapiro, known in town as Baylah Putter, Shmuel's sister, also killed; a daughter of Shmuel living in Lakewood, New Jersey when the book was written; and Moshe, Sinai and Pinia, sons of a Mendl Putter of Tyszowce, in the Zionist organisation in New York. The 1972 necrology has thirty-six Putter entries, a good number of them marked Lemberg, which is where Shmuel moved his firm after the first war. That is a batch of its own and deserves the whole reading rather than the tail of this one. The living ones and their descendants are deliberately left out of this file.",
+    "HOW THESE SOURCES BEHAVE, FOR THE NEXT RUN. The JewishGen Yizkor pages read perfectly well through the page-fetching tool, both books, and that is the only route: the shell's network refuses jewishgen.org with a proxy 403, as it does archive.org. The older book's register of martyrs, https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html, is a single page of about 382,000 characters and arrives in 100,000-character slices, so it has to be read with an offset; the surnames are not in plain alphabetical order across those slices, and the Friedlanders sit at around character 200,000, on printed pages 854 to 855, not where the letter F would put them. That register is the more useful of the two necrologies: it keeps separate fields for the father, the spouse and the place of death, which the 1972 necrology flattens into one line. Where they differ, it is usually because the 1972 list has run two entries together.",
+    "SEARCHES THAT CAME TO NOTHING, so nobody repeats them. (1) Yad Vashem's name search cannot be queried from a run like this. A search address returns a page with no records in it at all, only metadata, because the results are built in the browser; individual record pages at collections.yadvashem.org/en/names/<id> do open, but there is no way to get from a surname to an id without the search. So the new people in this file — Chava, the unnamed girl, Joseph Laneil, Baila and Fraida of Lubycza — have not been checked against Yad Vashem, and that check is the obvious next step for anyone who can run it. (2) A general web search for Laneil, Lanail and Lanajl at Rawa Ruska returned nothing usable: Yad Vashem record pages with no names visible in the result, and unrelated town articles. (3) I did not retry Geni, MyHeritage, Geneteka or JRI-Poland, all of which earlier files tonight record as blocked or unreachable. MyHeritage was not touched at all."
+  ]
+}
