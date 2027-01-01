@@ -77,7 +77,7 @@ date on purpose:
   the five new siblings have both parents. Say if that was an oversight.
 - **Captions.** All 43 applied as written. The Goldie Nesenoff photograph
   was left without a caption as you asked; the computer session can see it
-  and has offered the owner a caption to approve.
+  and wrote one from what the picture shows, which the owner approved. It is now on the site.
 - **Not acted on, passed to the owner as notes:** the Israel Pshetizki
   March/May conflict, the lead on Leon Hirschberg's wife at Morasha, the age
   discrepancy on his record, the Warsaw Weichenberg lead, and the searches
