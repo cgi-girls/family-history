@@ -8,22 +8,13 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 
 ## Picture files the data points to that are missing: none
 
-## Album pictures with no caption: 8
-
-- pics/g-fania.jpg
-- pics/g-brand.jpg
-- pics/g-honig.jpg
-- pics/g-eugene-lily.jpg
-- pics/g-blau.jpg
-- pics/g-edo-kato.jpg
-- pics/g-max.jpg
-- pics/g-ernest.jpg
+## Album pictures with no caption: none
 
 ## Nesenoff & Weiss pictures with no credit line: none
 
 ## Album pictures attached to someone not on the site: none
 
-## Living people who carry a date or a note (the rule is name and place only; read each note and say if it goes further): 43
+## Living people who carry a date or a note (the rule is name and place only; read each note and say if it goes further): 42
 
 - Shira Wajsbort (`shira`)
 - Berri Wajsbort (`berri`)
@@ -52,7 +43,6 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Shmuel Wajsbort (`shmuelw`)
 - Mary Blumenstein (`maryb`)
 - Michael Rotlewi (`michaelr`)
-- Tsafrir Rotlewi (`tsafrir`)
 - Aliza Augustine (`aliza`)
 - Roslyn Eldar (`roslyne`)
 - Maya Lee (`mayal`)
@@ -467,7 +457,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Rabbi Yosef Chaim HaKohen Rosenfeld (`n_rosenfeld`)
 - Natan Feffer & Brucha Rzezak (`n_natanfeffer`)
 
-## Not living, with no dates at all: 199
+## Not living, with no dates at all: 195
 
 - Nachum Bachrach (`nachum`)
 - Yosef Bachrach (`yosefb`)
@@ -544,12 +534,10 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Jolana Hellinger (`yjolana`)
 - Serena Hellinger (`yserena`)
 - Matyu Hellinger (`matyu`)
-- Bela Blau (`belab`)
 - Oizer Hellinger (`oizer`)
 - Eugene Hellinger (`eugenei`)
 - Artur Hellinger (`arturh`)
 - Shlomo Zalman Hellinger (`shlomoz`)
-- Edo Eduard Hellinger (`edoh`)
 - Leopold Auslander (`leopolda`)
 - Mala Rechla Elbaum (`malarech`)
 - Wolf Libel (`wolflib`)
@@ -564,8 +552,6 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Magdolna Hellinger (`magdolnah`)
 - Adolf Hellinger (`adolfh`)
 - Aron Hellinger (`aronh2`)
-- Maximilian Hellinger (`maxh`)
-- Ernest Hellinger (`ernesth`)
 - Eugen Jacob Hellinger (`eugenij`)
 - Hadassa Rosenthal Gostinsky (`hadassag`)
 - Aryeh Elbaum (`aryehe`)

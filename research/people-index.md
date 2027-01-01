@@ -28,7 +28,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `eidelb06` | Eidel Bibelmann | b. June 3, 1906, d. June 22, 1906 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann | has story
 - `noe` | Noe Bibelmann | b. October 16, 1862, d. August 8, 1927 | Tarnów and Kraków | side w | married: Eidel Bibelmann
 - `wolfb` | Wolf Hirsch Bibelmann | b. October 31, 1889, d. September 28, 1918 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann
-- `belab` | Bela Blau | dates unknown | side w | married: Magda Blau | has story | 1 pictures/papers
+- `belab` | Bela Blau | b. March 25, 1910, d. September 29, 2002 | side w | married: Magda Blau | has story | 1 pictures/papers
 - `magdab` | Magda Blau, née Hellinger | card: Magda Blau | b. August 19, 1916, d. June 29, 2006 | Michalovce, Israel, then Melbourne | side w | parents: Ignac Hellinger, Berta Hellinger | married: Bela Blau | has story | 1 pictures/papers
 - `malib` | Mali Blau, née Hellinger | card: Mali Blau | d. 1944, murdered in the Holocaust | side w | parents: Yisroel Yitzchok Hellinger, Lidi Hellinger | has story
 - `n_rudolfb` | Rudolph Bloomfield | b. 6 Jun 1892, d. May 1963 | Brooklyn, then Yonkers | side n | aka: the witness, and not a relative | has story | 4 pictures/papers
@@ -216,11 +216,11 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `chaimh` | Chaim Hellinger | dates unknown | side w | parents: David Hellinger, Eva Hellinger | married: Ella Hellinger | has story
 - `chanahe` | Chana Hellinger | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
 - `davidh` | David Hellinger | dates unknown | side w | parents: Yisroel Yitzchok Hellinger, Lidi Hellinger | married: Eva Hellinger | has story
-- `edoh` | Edo Eduard Hellinger | dates unknown | Michalovce area | side w | parents: Moishe Mendel Hellinger | married: Kato Hellinger | has story | 1 pictures/papers
+- `edoh` | Edo Eduard Hellinger | b. July 12, 1921, d. December 27, 2012 | Michalovce area | side w | parents: Moishe Mendel Hellinger | married: Kato Hellinger | has story | 1 pictures/papers
 - `ella` | Ella Hellinger, née Weis | card: Ella Hellinger | dates unknown | side w | married: Chaim Hellinger
 - `elsa` | Elsa Hellinger, née Newman | card: Elsa Hellinger | b. February 11, 1919 | Michalovce, then Budapest | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | married: John Juda Hellinger | has story | 1 pictures/papers
 - `emilyh` | Emily Hellinger | living | Melbourne | side w | parents: Tom Hellinger, Andrea Hellinger
-- `ernesth` | Ernest Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story | 1 pictures/papers
+- `ernesth` | Ernest Hellinger | b. November 9, 1918, d. August 1, 1990 | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story | 1 pictures/papers
 - `estherh` | Esther Hellinger, née Neumann | card: Esther Hellinger | b. 1876, d. December 13, 1944, murdered in the Holocaust | Kvakovce, then Michalovce | side w | married: Yossel Hellinger | has story | 1 pictures/papers
 - `eugenij` | Eugen Jacob Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story
 - `eugeneh` | Eugene (Shimon Chaim) Hellinger | card: Eugene Hellinger | b. October 13, 1918, d. June 21, 1976 | Košice, then Melbourne | side w | parents: Heinrik Hellinger, Rosalia Hellinger | married: Lily Hellinger | has story | portrait | 1 pictures/papers
@@ -243,7 +243,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `markh` | Mark Hellinger | living | Melbourne | side w | parents: Tom Hellinger, Caroline Hellinger
 - `markush` | Markus Hellinger | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
 - `matyu` | Matyu Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story
-- `maxh` | Maximilian (Max) Hellinger | card: Maximilian Hellinger | dates unknown | Michalovce, then Palestine | side w | parents: Ignac Hellinger, Berta Hellinger | married: Vera Hellinger | has story | 1 pictures/papers
+- `maxh` | Maximilian (Max) Hellinger | card: Maximilian Hellinger | b. May 23, 1913, d. April 9, 2005 | Michalovce, then Palestine | side w | parents: Ignac Hellinger, Berta Hellinger | married: Vera Hellinger | has story | 1 pictures/papers
 - `moishem` | Moishe Mendel Hellinger | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
 - `morrish` | Morris Hellinger | dates unknown | side w | parents: Heinrik Hellinger, Rosalia Hellinger
 - `nettih` | Netti (Necha) Hellinger, née Gluck | card: Netti Hellinger | b. 1846, d. September 1914 | Michalovce | side w | married: Samuel Hellinger
@@ -593,7 +593,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `nuritw` | Nurit Tova Rotlewi, née Wecsler | card: Nurit Tova Rotlewi | living | Israel | side w | parents: Shlomo Wecsler, Irene Wecsler | married: Tsafrir Rotlewi
 - `rachelr` | Rachel Lea Rotlewi, née Machooro | card: Rachel Lea Rotlewi | living | Israel | side w | married: Michael Rotlewi
 - `schmerl` | Schmerl (Shmuel) Rotlewi | card: Schmerl Rotlewi | b. October 25, 1907, d. Murdered in the Holocaust, murdered in the Holocaust | Paris | side w | married: Helena Rotlewi
-- `tsafrir` | Tsafrir Rotlewi | living | Israel | side w | parents: Michael Rotlewi, Rachel Lea Rotlewi | married: Nurit Tova Rotlewi | has story
+- `tsafrir` | Tsafrir Rotlewi | living | Israel | side w | parents: Michael Rotlewi, Rachel Lea Rotlewi | married: Nurit Tova Rotlewi
 - `menuchar` | Menucha Rozenbaum | dates unknown | Białystok | side w | has story
 - `rakhelr` | Rakhel Rozenbaum | d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Yerachmiel Rozenbaum, Menucha Rozenbaum | has story
 - `yerachr` | Yerachmiel Rozenbaum | dates unknown | Białystok | side w | has story
@@ -674,7 +674,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `eli` | Eli Wajsbort | living | Florida | side w | parents: Yankel Wajsbort, Devorah Wajsbort | married: Shira Wajsbort | portrait
 - `lazer` | Eliezer Yitzchak (Lazer) Wajsbort | card: Eliezer Yitzchak Wajsbort | b. May 7, 1917, d. 1981 | Melbourne | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | married: Fania Wajsbort | has story | 1 pictures/papers
 - `eliahum` | Eliyahu Meir Wajsbort | b. March 3, 1877, d. October 20, 1935 | Łomża | side w | parents: Yehuda Dov Wajsbort, Lea Wajsbort | married: Chaya Esther Wajsbort | has story
-- `fania` | Fania Wajsbort | b. 1915 | Melbourne | side w | married: Eliezer Yitzchak Wajsbort | has story | 1 pictures/papers
+- `fania` | Fania Wajsbort | b. 1915, d. 6 Elul 5744, September 1984 | Melbourne | side w | married: Eliezer Yitzchak Wajsbort | has story | 1 pictures/papers
 - `freda` | Freda Wajsbort | b. February 15, 1921, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | has story
 - `genia` | Genia Wajsbort | d. 1996 | Melbourne | side w | married: Zelig Wajsbort | has story
 - `gitlaw` | Gitla Wajsbort | b. 1841 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord, Dyszka Wajsbort | has story

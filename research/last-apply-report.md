@@ -44,15 +44,23 @@ The site now has 735 people: 23 added, 22 on the Wajsbort & Newman side and 1 on
 - Where the family’s date and a headstone differ by a few days, the date field keeps the family’s date and the story records the stone’s. Do not propose those again.
 - A change you are not sure of belongs in `notes`, not in `set`. A `set` is taken at face value.
 
-## Passed to the owner, not acted on
+## Audit fixes made the same day, at the owner's request ("fix everything, update according to the audit")
 
-- Sara Reisel Kalisky: Mendel’s Page names his mother Ester; the chart says Sara Reisel. Her page does not yet say the sources disagree.
-- Why Ester Sarne died at Naumiestis in Lithuania is unexplained; suggested as an open question.
-- The suggested rewrites of the two Łomża open questions (Shlomo Veisbord; the Paris Weisbrod) and the suggested Łomża town-page paragraph about Australia. The open question still says "born in 1936" and "a picture", which the files show to be wrong.
-- Sarah Devorah Laneil’s death date of 23 October 1941 may belong to Sinai; Mala Mindel Friedlander’s death date conflicts with her brother’s chapter; where Shabtai died; Rezl Alte Tyerstein is in neither register.
-- Israel Pshetizki’s birth month and Leon Hirschberg’s age against his birth year; Leon’s possible wife.
-- Two photographs in the Tomaszów book (Tom515, Tom503) that a person with a browser could fetch.
-- From the audits: 55 Wajsbort-side album entries have no credit line; 8 gravestone photographs have no caption; 85 Nesenoff-side people have an empty source field; whether the five daughters should be in a public repository.
+- **The eight uncaptioned gravestones now have captions**, read from the photographs by the computer session. Where a line was too small to read, the caption says so.
+- **Dates taken from those stones** where the site had none: Bela Blau (25 March 1910 – 29 September 2002), Edo Hellinger (12 July 1921 – 27 December 2012), Max Hellinger (23 May 1913 – 9 April 2005), Ernest Hellinger (9 November 1918 – 1 August 1990), and Fania Wajsbort’s death (6 Elul 5744, September 1984). Each has the stone as a source. Please check my reading of the numerals against the register when you next can.
+- **Credits added to 47 of the 55 uncredited pictures**, only where the site’s own sources say where the picture came from (Yad Vashem, the Zaręby registers, BillionGraves, the Tomaszów book, Melbourne Chevra Kadisha). Still without a credit because nothing records their origin: see `research/site/checks.md`.
+- **Open questions:** the Shlomo Veisbord question is rewritten with your wording and split in two (Shlomo; a Weisbrod in Paris). Nine added: Sarah Devorah Laneil’s date, Mala Mindel Friedlander’s death, where Shabtai died, Rezl Alte Tyerstein, Israel Pshetizki’s birth month, Leon Hirschberg’s age and possible wife, Eugene Hellinger’s birth year (site 1918, stone 1917), why Ester Sarne was in Lithuania, and Mendel’s mother’s name. None of these facts was changed; they are recorded as questions.
+- **Sara Reisel Kalisky’s page** now says the two sources disagree about her name.
+- **The Łomża town page** has the Australia paragraph you suggested.
+- **Living people:** Gloria Weiss’s birth date is removed, and eight living people’s notes are cut back to name, place and relationship. Do not add dates or life stories for the living.
+
+## Still open, for the owner or a research chat
+
+- The pictures that still have no credit: nobody has recorded where they came from.
+- `p-wajsbort-group.jpg` is tied to nobody. Someone in the family may be able to name the three people.
+- 85 Nesenoff-side people have an empty source field although their stories name the documents. Lift the citation into `add_sources` whenever you touch one of them.
+- Two photographs in the Tomaszów book (Tom515, Tom503) have not been fetched.
+- Whether the five daughters should be named in a public repository is the owner’s decision.
 
 ## For your next file
 

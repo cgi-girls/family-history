@@ -14,6 +14,7 @@ Rabbi Eliezer Shulevitz, a student of Rabbi Yisrael Salanter, opened the yeshiva
 In 1926 fifty students left for Eretz Yisrael and began the branch in Petach Tikva, which still stands.
 In July 1942 the Jewish Telegraphic Agency reported that exiled students had set up small yeshivas in Siberian villages, one of them from Łomża.
 The Great Synagogue was built in the 1880s under Rabbi Eliezer Simcha Rabinowicz. Rabbi Binyamin Diskin and Rabbi Eliyahu Chaim Meisel were also among the town’s rabbis.
+The Łomża memorial book devotes a chapter to the town’s people in Australia. About fifty Łomża families settled in Melbourne and five in Sydney, most of them living by trade and industry. The first to arrive, Rabbi Binyamin ben Aharon HaKohen, founded a minyan in his own home and served it as gabbai, cantor and shamash. A Committee of Łomża Natives in Australia was founded in September 1941, and after the borders opened its members were among the first to send parcels and money. This was the Melbourne that Avraham Yaakov’s four surviving sons came to, and the memorial notice they placed for their parents, their brother Mendel and their sister Freda was sent from there.
 
 **The war:** In 1921 the town had 9,131 Jews. The Germans took it in June 1941, shot more than a thousand people in the Giełczyn forest and forced the rest into a ghetto by the river. In November 1942 they moved them to the camp at Zambrów. Transports left for Auschwitz in January 1943.
 

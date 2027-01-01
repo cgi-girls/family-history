@@ -669,6 +669,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 **Story:**
 
 > She was a Kalisky before she married one. The chart gives her as Sara Reisel Kalisky, wife of Hersh Kalisky — cousins marrying, which is what you would expect in a family this size in one town.
+>
+> Two sources disagree about her name. The chart calls her Sara Reisel. Her son Menakhem Mendel’s Page of Testimony at Yad Vashem, filed by her grandson, names his mother as Ester. Which is right, or whether both are, is not known.
 
 ## Sarah Raisel Flusberg  ·  `n_sark`
 

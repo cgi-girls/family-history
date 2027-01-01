@@ -7,7 +7,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/gravestone.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
 - **Caption:** Moshe Yehuda and Mala Mindel’s gravestone. It names his father, Avraham Yaakov, and hers, Meir Friedlander.
-- **Credit:** none shown
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Rabbi Moshe Yehuda Wajsbort (`zaide`), Mala Mindel Wajsbort (`boba`)
 
 ## 2. BillionGraves record for Yehuda Leib Bar-Sinai at Morasha Cemetery
@@ -15,7 +15,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-leonh-grave.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** The grave record for Leon Hirschberg, who in Israel was Yehuda Leib Bar-Sinai, at Morasha Cemetery in Ramat HaSharon. The record lists his parents as סיני הירשברג and רוזה — Cyna Hirschberg and Rosa — which is exactly the couple this site had given him. His yahrzeit is 14 Tammuz 5748.
-- **Credit:** none shown
+- **Credit:** BillionGraves
 - **On the profiles of:** Leon Hirschberg (`leonh`)
 
 ## 3. BillionGraves record page for Shlomo Yosef Hirschberg, showing his headstone at Hof HaCarmel and his Hebrew dates
@@ -23,7 +23,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-salomonj-grave.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** The grave record for Salomon Joseph Hirschberg at Hof HaCarmel, near Haifa. His headstone names his father as זאב צבי מקרקוב — Ze’ev Tzvi of Kraków, which is Wolf Hirsch Hirschberg. The record also gives the Hebrew dates: born 16 Nissan 5650, died 24 Iyar 5722.
-- **Credit:** none shown
+- **Credit:** BillionGraves
 - **On the profiles of:** Salomon Joseph Hirschberg (`salomonj`)
 
 ## 4. The Tomaszów synagogue, weathered
@@ -55,7 +55,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/t-ujhely-shul.jpg
 - **Kind:** place · **Side:** Wajsbort & Newman · **Town:** ujhely
 - **Caption:** A coloured postcard of the town hall and, beside it, the banded Moorish-revival synagogue, with a crowd gathered at the railings. Hermina Baum was born in this town on 12 May 1894. Public domain, via Wikimedia Commons.
-- **Credit:** none shown
+- **Credit:** Unknown photographer, public domain, via Wikimedia Commons
 - **On the profiles of:** nobody (album and town pages only)
 
 ## 8. Etela Neuman’s class
@@ -63,7 +63,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-etela-class.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Four rows of girls on the step of a school building at Michalovce, two women and a man seated among them, the youngest cross-legged on the ground. Ernie’s sister Etela was born in 1928 and murdered in 1942, aged fourteen, so this was taken within a few years of the deportation that took most of the children in it.
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Esther Neumann (`esther`)
 
 ## 9. A Wajsbort family group
@@ -79,7 +79,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-sarahdevorah-yizkor.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** A memorial-book notice in Yiddish with her portrait set into it: she fled the Germans to Rawa Ruska, married Yosef Lanail there, and both were killed there. Signed by her sister Rachel and her brothers Yosef and Moshe.
-- **Credit:** none shown
+- **Credit:** Tomaszów Lubelski memorial book
 - **On the profiles of:** Sarah Devorah Laneil (`sarahl`)
 
 ## 11. Hermina before her marriage
@@ -87,7 +87,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-hat.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Seated in a feathered hat, a ring on her hand, in a studio with a painted backdrop. One of three prints of her in the archive.
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Chana Neumann (`hermina`)
 
 ## 12. Two young women in a studio
@@ -95,7 +95,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-two.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Two young women in dark dresses, standing side by side against a plain backdrop. The archive filed this print under Hermina. It does not say which of the two she is, or who the other woman is.
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Chana Neumann (`hermina`)
 
 ## 13. A group of men in hats and coats
@@ -103,7 +103,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignac.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Six men in hats and winter coats standing close together outdoors, talking. The archive filed this print under Ignac. It does not say which of the men he is.
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Yitzchok Aharon Neumann (`ignac`)
 
 ## 14. Yehuda Dov’s birth, 1856
@@ -111,7 +111,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-birth.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** Act 4 of the Zaręby Kościelne births, drawn up at nine in the morning on 1/13 April. The clerk writes the father as “Moszko Jankielowicz Wayzbord” — Moszko, son of Jankiel — twenty-four years old, a day labourer.
-- **Credit:** none shown
+- **Credit:** State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers
 - **On the profiles of:** Yehuda Dov Wajsbort (`yd`)
 
 ## 15. His marriage, 1874
@@ -119,7 +119,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr1.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** Act 11, Zaręby Kościelne, 6 July at three in the afternoon. By now the register is kept in Russian.
-- **Credit:** none shown
+- **Credit:** State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers
 - **On the profiles of:** Yehuda Dov Wajsbort (`yd`), Lea Wajsbort (`leav`)
 
 ## 16. Lea’s parents named
@@ -127,7 +127,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr2.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** The same act, further down: “Leja Węgierka”, a maiden of seventeen, daughter of “Zelman and Cyna Węgierko”, millers of the town. The family remembered the name as Vigorka.
-- **Credit:** none shown
+- **Credit:** State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers
 - **On the profiles of:** Lea Wajsbort (`leav`), Yehuda Dov Wajsbort (`yd`)
 
 ## 17. The register’s own index, 1851
@@ -135,7 +135,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-index.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** Second line: “12. Berek Jankielowicz Waysbord”. The number sends you to the act itself.
-- **Credit:** none shown
+- **Credit:** State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers
 - **On the profiles of:** Berek Wajsbord (`berekw`)
 
 ## 18. Berek’s death, 1851
@@ -143,7 +143,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-d1.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** Act 12, Zaręby Kościelne, 19/31 July at three in the afternoon. Two shamashim of the town came to report it.
-- **Credit:** none shown
+- **Credit:** State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers
 - **On the profiles of:** Berek Wajsbord (`berekw`)
 
 ## 19. Twenty-five years old
@@ -151,7 +151,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-d2.jpg
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** The same act: Berek Jankielowicz Wajsbord died the previous day at four in the afternoon, aged twenty-five, leaving his wife “Chaja, daughter of Michel”. He was Moszko’s elder brother.
-- **Credit:** none shown
+- **Credit:** State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers
 - **On the profiles of:** Berek Wajsbord (`berekw`), Chaja Wajsbord (`chajam`)
 
 ## 20. Where Sinai lies
@@ -167,7 +167,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-zaide-boba.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
 - **Caption:** Moshe Yehuda and Mala Mindel, Compartment 20, Row A, Graves 22 and 21. His side names his father “Avraham Yaakov” with the words kept for those murdered, and records fifty years as a shochet. Hers names her father “Meir Friedlander”. Both were born at Chanukah.
-- **Credit:** none shown
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Rabbi Moshe Yehuda Wajsbort (`zaide`), Mala Mindel Wajsbort (`boba`)
 
 ## 22. Ernie and Ginette
@@ -175,7 +175,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-ernie-ginette.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
 - **Caption:** Compartment 21, Row J, Graves 15 and 16. His side names his parents “Yitzchak Aharon and Chana” with the martyrs’ formula and gives his birth in Michalovce. Hers reads “Gittel, daughter of Sinai and Shoshana Klipstein”, born in Paris — the Klipstein line, cut in stone.
-- **Credit:** none shown
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Moshe Tzvi Newman (`ernie`), Gittel Newman (`ginette`)
 
 ## 23. Lazer
@@ -183,7 +183,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-lazer.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
 - **Caption:** Compartment 05, Row R, Grave 25. “Eliezer Yitzchak son of Avraham Yaakov Weisbord.” The register had anglicised him to Les Waisbort, which is why he was lost; his father’s name on the stone settles it.
-- **Credit:** none shown
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Eliezer Yitzchak Wajsbort (`lazer`)
 
 ## 24. Elsa and Yudly
@@ -191,7 +191,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-yudly-elsa.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
 - **Caption:** Compartment 22, Row E. Her Hebrew names the same father and mother as Ernie’s stone — brother and sister, each naming the same murdered parents. The English adds a line no register holds: “a brave, strong and selfless woman who risked her life for others.”
-- **Credit:** none shown
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Elsa Hellinger (`elsa`), John Juda Hellinger (`yudly`)
 
 ## 25. Eleven generations
@@ -199,7 +199,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/tree-ancestors.png
 - **Kind:** document · **Side:** Wajsbort & Newman
 - **Caption:** Every ancestor we can name, from Kalonymus, dead before 1769, down to today. Eighty-nine people across eleven generations, in four colours for the four families. The blanks are where the paper runs out, not where the family does.
-- **Credit:** none shown
+- **Credit:** Drawn from this site’s own records
 - **On the profiles of:** nobody (album and town pages only)
 
 ## 26. Rabbi Moshe Yehuda Wajsbort, Mala Mindel Wajsbort
@@ -223,7 +223,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-shabtai.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Shabtai Friedlander of Tomaszów Lubelski
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Shabtai Friedlander (`shabtai`)
 
 ## 29. Malka Friedlander
@@ -231,7 +231,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-malka.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Malka Friedlander, née Laneil
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Malka Friedlander (`malkal`)
 
 ## 30. Frieda Yehudit Tyerstein
@@ -239,7 +239,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-tyerstein.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Frieda Yehudit Tyerstein, née Friedlander
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Frieda Yehudit Tyerstein (`frieda`)
 
 ## 31. Sarah Devorah Laneil
@@ -247,7 +247,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-sarahl.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Sarah Devorah Laneil, née Friedlander
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Sarah Devorah Laneil (`sarahl`)
 
 ## 32. Yitzchok Aharon (Ignac) Neumann
@@ -255,7 +255,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignac-group.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Michalovce: Ignac Neuman at the right, named on the print
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Yitzchok Aharon Neumann (`ignac`)
 
 ## 33. Chana (Hermina) Neumann
@@ -263,7 +263,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-white.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Hermina Neumann, née Baum, in a white blouse
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Chana Neumann (`hermina`)
 
 ## 34. Esther (Etela) Neumann
@@ -271,7 +271,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-etela.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Etela Neuman, Ernie’s sister
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Esther Neumann (`esther`)
 
 ## 35. Mendel (Eugene Menachem) Neumann
@@ -279,7 +279,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-mendeln.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Mendel (Eugene Menachem) Neumann
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Mendel Neumann (`mendeln`)
 
 ## 36. Yossel (Joseph Eliyahu) Hellinger
@@ -287,7 +287,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-yossel.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Yossel (Joseph Eliyahu) Hellinger
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Yossel Hellinger (`yossel`)
 
 ## 37. Asher Klipstein
@@ -295,7 +295,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-asher.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Asher Klipstein
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Asher Klipstein (`asher`)
 
 ## 38. Daniela (Danuta) Klipstein
@@ -303,7 +303,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-danuta.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Daniela (Danuta) Klipstein
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Daniela Klipstein (`danuta`)
 
 ## 39. Moric (Moshe Chaim) Neumann
@@ -311,7 +311,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-moric.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Moric and Chana are seated. Lily and Ignatz are behind them. The page does not name the other young woman
-- **Credit:** none shown
+- **Credit:** Yad Vashem
 - **On the profiles of:** Moric Neumann (`moric`)
 
 ## 40. Serene (Sara) Ceisler
@@ -319,7 +319,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-serena.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Serene and Eugene Ceisler at their wedding
-- **Credit:** none shown
+- **Credit:** Yad Vashem
 - **On the profiles of:** Serene Ceisler (`serene`)
 
 ## 41. Esther Hellinger
@@ -327,7 +327,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-estherh.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Esther Hellinger, née Neumann
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Esther Hellinger (`estherh`)
 
 ## 42. Chaya Esther Wajsbort
@@ -335,7 +335,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-chaiae.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Chaya Esther Wajsbort, née Rozenbaum
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Chaya Esther Wajsbort (`chaiae`)
 
 ## 43. Moshe Wajsbort
@@ -343,7 +343,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-moshev.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Moshe Wajsbort
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Moshe Wajsbort (`moshev`)
 
 ## 44. Ignac (Yitzchak) Hellinger
@@ -351,7 +351,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignach.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Ignac (Yitzchak) Hellinger
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Ignac Hellinger (`ignach`)
 
 ## 45. Berta (Bracha) Hellinger
@@ -359,7 +359,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-berta.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Berta (Bracha) Hellinger, née Burger
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Berta Hellinger (`bertah`)
 
 ## 46. Esther Schwarcz
@@ -367,7 +367,7 @@ In the order the album shows them. The image links open the actual files.
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-esthers.jpg
 - **Kind:** photograph · **Side:** Wajsbort & Newman
 - **Caption:** Two young women; the archive files this print under Esther and under Hermina
-- **Credit:** none shown
+- **Credit:** Yad Vashem photo archive
 - **On the profiles of:** Esther Schwarcz (`esthers`)
 
 ## 47. Leon Hirschberg (Yehuda Bar-Sinai)
@@ -390,64 +390,64 @@ In the order the album shows them. The image links open the actual files.
 
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-fania.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
-- **Caption:** NONE
-- **Credit:** none shown
+- **Caption:** The Hebrew reads Feiga daughter of R’ Yitzchak, died 6 Elul 5744, which is September 1984. Beneath it, in English, Fany Blumenthal Wajsbort — her maiden name, cut into the stone.
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Fania Wajsbort (`fania`)
 
 ## 50. The stone of Devorah Hinda Brand and Leibish (Louis) Brand
 
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-brand.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
-- **Caption:** NONE
-- **Credit:** none shown
+- **Caption:** Two upright Hebrew stones with an English tablet at the foot of each. Hers reads: Deborah Brand, beloved wife of Leibish, loving mother of Israel, Sarah, Isaac, Sol, Pola, Cheskil and Sam, passed away 28th Cheshvan 5708, 11th November 1947. His tablet, on the left, is dated November 1941; the photograph is too small to read the rest of it with confidence.
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Devorah Hinda Brand (`devorahh`), Leibish Brand (`leibishb`)
 
 ## 51. The stone of Magda Honig and Tuvia (Tibor) Honig
 
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-honig.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
-- **Caption:** NONE
-- **Credit:** none shown
+- **Caption:** A double stone. His side: Tuvia son of R’ Shlomo Honig, husband of Malka Pessel, “a brand plucked from the fire of Europe”, died 21 Menachem Av 5760. Her side: Malka Pessel daughter of R’ Avraham Englander, wife of R’ Tuvia Honig. Both sides name a son, Avraham Shlomo. Her date line is too small to read in this photograph.
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Magda Honig (`magdah`), Tuvia Honig (`tobiash`)
 
 ## 52. The stone of Eugene (Shimon Chaim) Hellinger and Lily Hellinger
 
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-eugene-lily.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
-- **Caption:** NONE
-- **Credit:** none shown
+- **Caption:** A double stone with a menorah between the two sides. His: R’ Shimon Chaim, died 23 Sivan 5736; Eugene Hellinger, 13 Oct. 1917 – 21 June 1976, beloved husband of Lilly, father of Ria and Roslyn. Hers: Leah daughter of Avraham, died 3 Tevet 5766; Lily Hellinger, 29 November 1925 – 2 January 2006, sister of Julius, Joseph, Meyer and Elizabeth. The stone gives his birth year as 1917.
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Eugene Hellinger (`eugeneh`), Lily Hellinger (`lilyh`)
 
 ## 53. The stone of Magda Blau and Bela Blau
 
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-blau.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
-- **Caption:** NONE
-- **Credit:** none shown
+- **Caption:** A double stone under the name Blau and a Star of David. Hers: Malka daughter of Yitzchak, died 3 Tammuz 5766; Magda (Mimi), née Hellinger, 19.8.1916 – 28.6.2006, wife of Bela, mother of Maya and Eva. His: Yissachar son of Yitzchak, died 23 Tishrei 5763; Vojtech (Béla), 25.3.1910 – 29.9.2002.
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Magda Blau (`magdab`), Bela Blau (`belab`)
 
 ## 54. The stone of Edo Eduard Hellinger
 
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-edo-kato.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
-- **Caption:** NONE
-- **Credit:** none shown
+- **Caption:** A double stone under the name Hellinger. His: Eliyahu son of Aharon; Edo, 12.7.1921 – 27.12.2012, beloved husband of Kato. Hers: Keila daughter of Moshe, died 3 Tishrei 5766; Kato, passed away 6.10.2005, beloved wife of Edo. Parents of Irit.
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Edo Eduard Hellinger (`edoh`)
 
 ## 55. The stone of Maximilian (Max) Hellinger
 
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-max.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
-- **Caption:** NONE
-- **Credit:** none shown
+- **Caption:** Mordechai son of Yitzchak, died 29 Adar II 5765. Max Hellinger, 23.5.1913 – 9.4.2005, beloved husband of Vera, brother of Eugene, Ozer, Arthur and Magda. The last line: “Parents perished in the Holocaust.”
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Maximilian Hellinger (`maxh`)
 
 ## 56. The stone of Ernest Hellinger
 
 - **Image:** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-ernest.jpg
 - **Kind:** gravestone · **Side:** Wajsbort & Newman
-- **Caption:** NONE
-- **Credit:** none shown
+- **Caption:** Ozer son of Yitzchak and Bracha, died 10 Menachem Av 5750. Ernest Hellinger, 9.11.1918 – 1.8.1990, uncle of Maya and Eva, brother of Max, Magda, Eugene, and of Artur “who with our dear parents perished in the Holocaust”.
+- **Credit:** Melbourne Chevra Kadisha, monument photograph
 - **On the profiles of:** Ernest Hellinger (`ernesth`)
 
 ## 57. The Old Market in 1912

@@ -23,9 +23,9 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Jankiel Wajsbord (`jankielw`)
 - **Married:** Chaja Wajsbord (`chajam`)
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-index.jpg · title "The register’s own index, 1851" · caption "Second line: “12. Berek Jankielowicz Waysbord”. The number sends you to the act itself." · no credit line
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-d1.jpg · title "Berek’s death, 1851" · caption "Act 12, Zaręby Kościelne, 19/31 July at three in the afternoon. Two shamashim of the town came to report it." · no credit line
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-d2.jpg · title "Twenty-five years old" · caption "The same act: Berek Jankielowicz Wajsbord died the previous day at four in the afternoon, aged twenty-five, leaving his wife “Chaja, daughter of Michel”. He was Moszko’s elder brother." · no credit line
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-index.jpg · title "The register’s own index, 1851" · caption "Second line: “12. Berek Jankielowicz Waysbord”. The number sends you to the act itself." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-d1.jpg · title "Berek’s death, 1851" · caption "Act 12, Zaręby Kościelne, 19/31 July at three in the afternoon. Two shamashim of the town came to report it." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-d2.jpg · title "Twenty-five years old" · caption "The same act: Berek Jankielowicz Wajsbord died the previous day at four in the afternoon, aged twenty-five, leaving his wife “Chaja, daughter of Michel”. He was Moszko’s elder brother." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
 - **Sources:** JRI-Poland index, Zaręby Kościelne registers 1808–1914 <https://legacy.jri-poland.org/>; State Archives in Białystok, Łomża Branch — Zaręby Kościelne Jewish registry 5/420/0, unit 70 (1856), birth act 4 <https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/27005357>; State Archives in Białystok, Łomża Branch — Zaręby Kościelne Jewish registry 5/420/0, unit 65 (1851), death act 12 <https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/27003684>
 
 **Story:**
@@ -163,9 +163,9 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Moszko Wajzbord (`moszkow`), Tauba Rachel Wajzbord (`taubar`)
 - **Married:** Lea Wajsbort (`leav`)
 - **Children:** Avraham Yaakov Wajsbort (`ay`), Khaim Volf Ze’ev Wajsbort (`khaim`), Tzipa Bachrach (`tzipa`), Eliyahu Meir Wajsbort (`eliahum`), Chaya Feiga List (`chayaf`)
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-birth.jpg · title "Yehuda Dov’s birth, 1856" · caption "Act 4 of the Zaręby Kościelne births, drawn up at nine in the morning on 1/13 April. The clerk writes the father as “Moszko Jankielowicz Wayzbord” — Moszko, son of Jankiel — twenty-four years old, a day labourer." · no credit line
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr1.jpg · title "His marriage, 1874" · caption "Act 11, Zaręby Kościelne, 6 July at three in the afternoon. By now the register is kept in Russian." · no credit line
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr2.jpg · title "Lea’s parents named" · caption "The same act, further down: “Leja Węgierka”, a maiden of seventeen, daughter of “Zelman and Cyna Węgierko”, millers of the town. The family remembered the name as Vigorka." · no credit line
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-birth.jpg · title "Yehuda Dov’s birth, 1856" · caption "Act 4 of the Zaręby Kościelne births, drawn up at nine in the morning on 1/13 April. The clerk writes the father as “Moszko Jankielowicz Wayzbord” — Moszko, son of Jankiel — twenty-four years old, a day labourer." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr1.jpg · title "His marriage, 1874" · caption "Act 11, Zaręby Kościelne, 6 July at three in the afternoon. By now the register is kept in Russian." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr2.jpg · title "Lea’s parents named" · caption "The same act, further down: “Leja Węgierka”, a maiden of seventeen, daughter of “Zelman and Cyna Węgierko”, millers of the town. The family remembered the name as Vigorka." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
 - **Sources:** Yad Vashem: Avraham Yaakov Veisbord <https://collections.yadvashem.org/en/names/8591006>; Yad Vashem: Tzipe Bakhrakh <https://collections.yadvashem.org/en/names/8591177>; Family papers; Neuman Family tree on MyHeritage; Yad Vashem: Khaim Volf Ze’ev Wajsbord <https://collections.yadvashem.org/en/names/6872321>; JRI-Poland index, Zaręby Kościelne registers 1808–1914 <https://legacy.jri-poland.org/>; State Archives in Białystok, Łomża Branch — Zaręby Kościelne Jewish registry 5/420/0, unit 70 (1856), birth act 4 <https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/27005357>; State Archives in Białystok, Łomża Branch — Zaręby Kościelne Jewish registry 5/420/0, unit 1 (1874), marriage act 11 <https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17532475>; FamilySearch — Trieste, Friuli Venezia Giulia, Marriage Proclamation Records 1931, film 004606252, image 7 <https://www.familysearch.org/ark:/61903/3:1:939J-T19M-KR>; Cementerio Israelita de La Tablada, Buenos Aires, via the JewishGen burial registry <https://billiongraves.com/>; Find a Grave, Wajsbort records <https://www.findagrave.com/memorial/search?lastname=Wajsbort>
 
 **Story:**
@@ -197,8 +197,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Zelman Węgierko (`zelmanw2`), Cyna Węgierko (`cynaw`)
 - **Married:** Yehuda Dov Wajsbort (`yd`)
 - **Children:** Avraham Yaakov Wajsbort (`ay`), Khaim Volf Ze’ev Wajsbort (`khaim`), Tzipa Bachrach (`tzipa`), Eliyahu Meir Wajsbort (`eliahum`), Chaya Feiga List (`chayaf`)
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr1.jpg · title "His marriage, 1874" · caption "Act 11, Zaręby Kościelne, 6 July at three in the afternoon. By now the register is kept in Russian." · no credit line
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr2.jpg · title "Lea’s parents named" · caption "The same act, further down: “Leja Węgierka”, a maiden of seventeen, daughter of “Zelman and Cyna Węgierko”, millers of the town. The family remembered the name as Vigorka." · no credit line
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr1.jpg · title "His marriage, 1874" · caption "Act 11, Zaręby Kościelne, 6 July at three in the afternoon. By now the register is kept in Russian." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-yd-marr2.jpg · title "Lea’s parents named" · caption "The same act, further down: “Leja Węgierka”, a maiden of seventeen, daughter of “Zelman and Cyna Węgierko”, millers of the town. The family remembered the name as Vigorka." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
 - **Sources:** Yad Vashem: Avraham Yaakov Veisbord <https://collections.yadvashem.org/en/names/8591006>; Yad Vashem: Khaim Wajsbord <https://collections.yadvashem.org/en/names/6872321>; Neuman Family tree on MyHeritage; Yad Vashem: Khaim Volf Ze’ev Wajsbord <https://collections.yadvashem.org/en/names/6872321>; JRI-Poland index, Zaręby Kościelne registers 1808–1914 <https://legacy.jri-poland.org/>; State Archives in Białystok, Łomża Branch — Zaręby Kościelne Jewish registry 5/420/0, unit 1 (1874), marriage act 11 <https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17532475>
 
 **Story:**
@@ -266,7 +266,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Yerachmiel Rozenbaum (`yerachr`), Menucha Rozenbaum (`menuchar`)
 - **Married:** Eliyahu Meir Wajsbort (`eliahum`)
 - **Children:** Moshe Wajsbort (`moshev`), Zipora Fejga Wajsbort (`zipfej`), Yehuda Zvi Dov Wajsbort (`yehzvi`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-chaiae.jpg · title "Chaya Esther Wajsbort" · caption "Chaya Esther Wajsbort, née Rozenbaum" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-chaiae.jpg · title "Chaya Esther Wajsbort" · caption "Chaya Esther Wajsbort, née Rozenbaum" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Chaia Esther Veisbord <https://collections.yadvashem.org/en/names/8591005>; Faces for Names: Khaia Ester Veisbord <https://facesfornames.com/person/100576653>; Yad Vashem documents, O.75 file 1358: the Wajsbort letters and certificates <https://collections.yadvashem.org/en/documents/6846322>; Yad Vashem photograph of Chaya Esther Wajsbort <https://collections.yadvashem.org/en/photos/14204720>; Yad Vashem: Khaia Ester Veisbord, grocery owner <https://collections.yadvashem.org/en/names/13996481>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -374,8 +374,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Avraham Yaakov Wajsbort (`ay`), Rochel Wajsbort (`rochel`)
 - **Married:** Mala Mindel Wajsbort (`boba`)
 - **Children:** Yankel Wajsbort (`tutty`), Rae Kaplan (`rae`), Betty Salomon (`betty`), Leah Kirshenbaum (`leahk`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/gravestone.jpg · title "Black gravestone with gold Hebrew lettering for Rabbi Moshe Yehuda and Mala Mindel Wajsbort" · caption "Moshe Yehuda and Mala Mindel’s gravestone. It names his father, Avraham Yaakov, and hers, Meir Friedlander." · no credit line
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-zaide-boba.jpg · title "The stone at Springvale" · caption "Moshe Yehuda and Mala Mindel, Compartment 20, Row A, Graves 22 and 21. His side names his father “Avraham Yaakov” with the words kept for those murdered, and records fifty years as a shochet. Hers names her father “Meir Friedlander”. Both were born at Chanukah." · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/gravestone.jpg · title "Black gravestone with gold Hebrew lettering for Rabbi Moshe Yehuda and Mala Mindel Wajsbort" · caption "Moshe Yehuda and Mala Mindel’s gravestone. It names his father, Avraham Yaakov, and hers, Meir Friedlander." · credit "Melbourne Chevra Kadisha, monument photograph"
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-zaide-boba.jpg · title "The stone at Springvale" · caption "Moshe Yehuda and Mala Mindel, Compartment 20, Row A, Graves 22 and 21. His side names his father “Avraham Yaakov” with the words kept for those murdered, and records fifty years as a shochet. Hers names her father “Meir Friedlander”. Both were born at Chanukah." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-zaide-boba.jpg · title "Rabbi Moshe Yehuda Wajsbort, Mala Mindel Wajsbort" · caption "Moshe Yehuda and Mala Mindel, with a child the photograph does not name" · no credit line
 - **Sources:** Gravestone; Family papers; Memorial page on Sefaria <https://www.sefaria.org/sheets/184280>; Record he submitted for his brother Mendel <https://collections.yadvashem.org/en/names/14999182>; Neuman Family tree on MyHeritage; MyHeritage export, December 28, 2026; JDC refugee card, Vienna office; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Southern Metropolitan Cemeteries Trust deceased search, nine Melbourne cemeteries <https://www.smct.org.au/deceased-search>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Family photograph
 
@@ -400,7 +400,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born January 31, 1913; Died Murdered in the Holocaust; Places Łomża; Family line Wajsbort
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Eliyahu Meir Wajsbort (`eliahum`), Chaya Esther Wajsbort (`chaiae`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-moshev.jpg · title "Moshe Wajsbort" · caption "Moshe Wajsbort" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-moshev.jpg · title "Moshe Wajsbort" · caption "Moshe Wajsbort" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Moshe Veisbord <https://collections.yadvashem.org/en/names/8591178>; Faces for Names: Moshe Veisbord <https://facesfornames.com/person/100689257>; Yad Vashem documents, O.75 file 1358: the Wajsbort letters and certificates <https://collections.yadvashem.org/en/documents/6846322>; Yad Vashem photograph of Moshe Wajsbort <https://collections.yadvashem.org/en/photos/14204198>; Yad Vashem: Moshe Veisbord, yeshiva student <https://collections.yadvashem.org/en/names/13996021>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -413,13 +413,13 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 ## Fania Wajsbort  ·  `fania`
 
-- **Card on the tree:** name "Fania Wajsbort"; 1915–?; initials only, no portrait
-- **Facts:** Born 1915; Places Melbourne; Family line Wajsbort
+- **Card on the tree:** name "Fania Wajsbort"; 1915–1984; initials only, no portrait
+- **Facts:** Born 1915; Died 6 Elul 5744, September 1984; Places Melbourne; Family line Wajsbort
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Married:** Eliezer Yitzchak Wajsbort (`lazer`)
 - **Parents:** none recorded
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-fania.jpg · title "The stone of Fania Wajsbort" · caption "" · no credit line
-- **Sources:** Neuman Family tree on MyHeritage; Melbourne Chevra Kadisha, monument photographs <https://www.mck.org.au/search>
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-fania.jpg · title "The stone of Fania Wajsbort" · caption "The Hebrew reads Feiga daughter of R’ Yitzchak, died 6 Elul 5744, which is September 1984. Beneath it, in English, Fany Blumenthal Wajsbort — her maiden name, cut into the stone." · credit "Melbourne Chevra Kadisha, monument photograph"
+- **Sources:** Neuman Family tree on MyHeritage; Melbourne Chevra Kadisha, monument photographs <https://www.mck.org.au/search>; Gravestone, read from the photograph on this page
 
 **Story:**
 
@@ -446,7 +446,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Avraham Yaakov Wajsbort (`ay`), Rochel Wajsbort (`rochel`)
 - **Married:** Fania Wajsbort (`fania`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-lazer.jpg · title "Lazer" · caption "Compartment 05, Row R, Grave 25. “Eliezer Yitzchak son of Avraham Yaakov Weisbord.” The register had anglicised him to Les Waisbort, which is why he was lost; his father’s name on the stone settles it." · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-lazer.jpg · title "Lazer" · caption "Compartment 05, Row R, Grave 25. “Eliezer Yitzchak son of Avraham Yaakov Weisbord.” The register had anglicised him to Les Waisbort, which is why he was lost; his father’s name on the stone settles it." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Family papers; Wajsbort tree on MyHeritage; Neuman Family tree on MyHeritage; Australian World War II Nominal Roll; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Sefer zikaron li-kehilat Lomzah, ed. Yom-Tov Lewinsky, Tel Aviv 1952 — full scan, Yizkor section, Weisbrod notice <https://archive.org/details/nybc313862>
 
 **Story:**
@@ -645,7 +645,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Married:** Berek Wajsbord (`berekw`)
 - **Parents:** none recorded
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-d2.jpg · title "Twenty-five years old" · caption "The same act: Berek Jankielowicz Wajsbord died the previous day at four in the afternoon, aged twenty-five, leaving his wife “Chaja, daughter of Michel”. He was Moszko’s elder brother." · no credit line
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-berek-d2.jpg · title "Twenty-five years old" · caption "The same act: Berek Jankielowicz Wajsbord died the previous day at four in the afternoon, aged twenty-five, leaving his wife “Chaja, daughter of Michel”. He was Moszko’s elder brother." · credit "State Archives in Białystok, Łomża Branch — Zaręby Kościelne registers"
 - **Sources:** State Archives in Białystok, Łomża Branch — Zaręby Kościelne Jewish registry 5/420/0, unit 65 (1851), death act 12 <https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/27003684>
 
 **Story:**
@@ -957,7 +957,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 **Story:**
 
-> Remembered as Shmuel’s granddaughter, probably Rachel’s daughter, now living in Deerfield Beach in Florida. Both the relationship and the town are from family memory rather than from any record, and the town was heard rather than read, so it is worth confirming before anyone acts on it. There has been no contact with this branch.
+> Remembered as Shmuel’s granddaughter, probably Rachel’s daughter. This is from family memory, not from any record.
 
 ## Shmuel Wajsbort  ·  `shmuelw`
 
@@ -970,7 +970,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 **Story:**
 
-> Of Flatbush, in Brooklyn — Berel’s son, and the one living thread we have to the American side of the family. A daughter, Rachel, and probably a granddaughter, Sarah, in Florida. Nobody here has been in touch with them.
+> Berel’s son. A daughter, Rachel, and probably a granddaughter, Sarah.
 
 ## Szmul Wajsbort of Zaręby  ·  `szmulw`
 

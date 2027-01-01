@@ -226,7 +226,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Yaakov Dov Hellinger (`yaakovd`), Pesl Hellinger (`pesl`)
 - **Married:** Esther Hellinger (`estherh`)
 - **Children:** Shimon Hellinger (`yshimon`), Marcel Hellinger (`ymarcel`), Aaron Hellinger (`yaaron`), Itsu Hellinger (`yitsu`), Jolana Hellinger (`yjolana`), Serena Hellinger (`yserena`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-yossel.jpg · title "Yossel (Joseph Eliyahu) Hellinger" · caption "Yossel (Joseph Eliyahu) Hellinger" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-yossel.jpg · title "Yossel (Joseph Eliyahu) Hellinger" · caption "Yossel (Joseph Eliyahu) Hellinger" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Joseph Eliahu Hellinger <https://collections.yadvashem.org/en/names/13960591>; Faces for Names: Joseph Elijahu Hellinger <https://facesfornames.com/person/100597076>; Family papers; Neuman Family tree on MyHeritage; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -244,7 +244,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Herman Neumann (`hermann`), Estera Neumann (`estera`)
 - **Married:** Chana Neumann (`hanan`)
 - **Children:** Margit Eller (`margite`), Serene Ceisler (`serene`), Ignatz Neumann (`ignatzn`), Mindl Weiss (`mindln`), Lily Neumann (`lilyn`), Mono Neumann (`dovn`), Nandor Neumann (`nandor`), Marcus Neumann (`marcusn`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-moric.jpg · title "Moric (Moshe Chaim) Neumann" · caption "Moric and Chana are seated. Lily and Ignatz are behind them. The page does not name the other young woman" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-moric.jpg · title "Moric (Moshe Chaim) Neumann" · caption "Moric and Chana are seated. Lily and Ignatz are behind them. The page does not name the other young woman" · credit "Yad Vashem"
 - **Sources:** Yad Vashem: Moric Neumann <https://collections.yadvashem.org/en/names/15295233>; Neuman Family tree on MyHeritage
 
 **Story:**
@@ -260,7 +260,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Married:** Yossel Hellinger (`yossel`)
 - **Children:** Shimon Hellinger (`yshimon`), Marcel Hellinger (`ymarcel`), Aaron Hellinger (`yaaron`), Itsu Hellinger (`yitsu`), Jolana Hellinger (`yjolana`), Serena Hellinger (`yserena`)
 - **Parents:** none recorded
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-estherh.jpg · title "Esther Hellinger" · caption "Esther Hellinger, née Neumann" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-estherh.jpg · title "Esther Hellinger" · caption "Esther Hellinger, née Neumann" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Esther Hellinger <https://collections.yadvashem.org/en/names/13960887>; Yad Vashem: Esther Hellinger, née Neumann — six records <https://collections.yadvashem.org/en/names/13960887>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -280,8 +280,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Herman Neumann (`hermann`), Estera Neumann (`estera`)
 - **Married:** Chana Neumann (`hermina`)
 - **Children:** Moshe Tzvi Newman (`ernie`), Elsa Hellinger (`elsa`), Margaret Katz (`margaret`), Esther Neumann (`esther`), Mendel Neumann (`mendeln`), Ervin Meisels (`ervin`), Berel Neumann (`bereln`), Magda Malka Neumann (`magdam`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignac.jpg · title "A group of men in hats and coats" · caption "Six men in hats and winter coats standing close together outdoors, talking. The archive filed this print under Ignac. It does not say which of the men he is." · no credit line
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignac-group.jpg · title "Yitzchok Aharon (Ignac) Neumann" · caption "Michalovce: Ignac Neuman at the right, named on the print" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignac.jpg · title "A group of men in hats and coats" · caption "Six men in hats and winter coats standing close together outdoors, talking. The archive filed this print under Ignac. It does not say which of the men he is." · credit "Yad Vashem photo archive"
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignac-group.jpg · title "Yitzchok Aharon (Ignac) Neumann" · caption "Michalovce: Ignac Neuman at the right, named on the print" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Ignac Neuman <https://collections.yadvashem.org/en/names/13963683>; Family papers; MyHeritage export, December 28, 2026; Yad Vashem: Ignác Neumann on the May 5, 1942 list <https://collections.yadvashem.org/en/names/11169507>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -347,7 +347,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Yaakov Dov Hellinger (`yaakovd`), Pesl Hellinger (`pesl`)
 - **Married:** Berta Hellinger (`bertah`)
 - **Children:** Matyu Hellinger (`matyu`), Magda Blau (`magdab`), Oizer Hellinger (`oizer`), Eugene Hellinger (`eugenei`), Artur Hellinger (`arturh`), Maximilian Hellinger (`maxh`), Ernest Hellinger (`ernesth`), Eugen Jacob Hellinger (`eugenij`), Artur Aryeh Hellinger (`arturh2`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignach.jpg · title "Ignac (Yitzchak) Hellinger" · caption "Ignac (Yitzchak) Hellinger" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-ignach.jpg · title "Ignac (Yitzchak) Hellinger" · caption "Ignac (Yitzchak) Hellinger" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Ignac Hellinger <https://collections.yadvashem.org/en/names/13932780>; Michalovce memorial book <https://www.jewishgen.org/Yizkor/Michalovce/mice037.html>; Magda Hellinger and Maya Lee, The Nazis Knew My Name (2022) <https://www.simonandschuster.com/books/The-Nazis-Knew-My-Name/Magda-Hellinger/9781982181239>; Yad Vashem: list of Jews from Michalovce deported to the Lublin region, May 5, 1942 <https://collections.yadvashem.org/en/names/11166150>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -382,7 +382,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Married:** Ignac Hellinger (`ignach`)
 - **Children:** Matyu Hellinger (`matyu`), Magda Blau (`magdab`), Oizer Hellinger (`oizer`), Eugene Hellinger (`eugenei`), Artur Hellinger (`arturh`), Maximilian Hellinger (`maxh`), Ernest Hellinger (`ernesth`), Eugen Jacob Hellinger (`eugenij`), Artur Aryeh Hellinger (`arturh2`)
 - **Parents:** none recorded
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-berta.jpg · title "Berta (Bracha) Hellinger" · caption "Berta (Bracha) Hellinger, née Burger" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-berta.jpg · title "Berta (Bracha) Hellinger" · caption "Berta (Bracha) Hellinger, née Burger" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Berta Hellinger <https://collections.yadvashem.org/en/names/13932779>; Yad Vashem: Berta Hellinger on the May 5, 1942 list <https://collections.yadvashem.org/en/names/11166155>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -412,9 +412,9 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Berl Baum (`berl`), Malka Baum (`malkah`)
 - **Married:** Yitzchok Aharon Neumann (`ignac`)
 - **Children:** Moshe Tzvi Newman (`ernie`), Elsa Hellinger (`elsa`), Margaret Katz (`margaret`), Esther Neumann (`esther`), Mendel Neumann (`mendeln`), Ervin Meisels (`ervin`), Berel Neumann (`bereln`), Magda Malka Neumann (`magdam`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-hat.jpg · title "Hermina before her marriage" · caption "Seated in a feathered hat, a ring on her hand, in a studio with a painted backdrop. One of three prints of her in the archive." · no credit line
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-two.jpg · title "Two young women in a studio" · caption "Two young women in dark dresses, standing side by side against a plain backdrop. The archive filed this print under Hermina. It does not say which of the two she is, or who the other woman is." · no credit line
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-white.jpg · title "Chana (Hermina) Neumann" · caption "Hermina Neumann, née Baum, in a white blouse" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-hat.jpg · title "Hermina before her marriage" · caption "Seated in a feathered hat, a ring on her hand, in a studio with a painted backdrop. One of three prints of her in the archive." · credit "Yad Vashem photo archive"
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-two.jpg · title "Two young women in a studio" · caption "Two young women in dark dresses, standing side by side against a plain backdrop. The archive filed this print under Hermina. It does not say which of the two she is, or who the other woman is." · credit "Yad Vashem photo archive"
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-hermina-white.jpg · title "Chana (Hermina) Neumann" · caption "Hermina Neumann, née Baum, in a white blouse" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Hermina Neuman <https://collections.yadvashem.org/en/names/13963681>; Family papers; MyHeritage export, December 28, 2026; Geni World Family Tree; Yad Vashem: list of Jews from Michalovce and its district deported to the Lublin region, May 7, 1942 <https://collections.yadvashem.org/en/names/11159727>; Yad Vashem photo archive <https://collections.yadvashem.org/>; Neuman Family tree on MyHeritage
 
 **Story:**
@@ -434,7 +434,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born 1894; Died 1944; Places Michalovce, then Myslava; Family line Newman
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Yaakov Dov Hellinger (`yaakovd`), Pesl Hellinger (`pesl`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-esthers.jpg · title "Esther Schwarcz" · caption "Two young women; the archive files this print under Esther and under Hermina" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-esthers.jpg · title "Esther Schwarcz" · caption "Two young women; the archive files this print under Esther and under Hermina" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Esther Schvarcz <https://collections.yadvashem.org/en/names/13932781>; Faces for Names: Esther Schvarcz <https://facesfornames.com/person/100635180>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -512,7 +512,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Moric Neumann (`moric`), Chana Neumann (`hanan`)
 - **Married:** Eugene Ceisler (`eugenec`)
 - **Children:** Herschl Ceisler (`herschlc`), Leo Ceisler (`leoc`), Abraham Ceisler (`abrahamc`), Meir Ceisler (`meirc`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-serena.jpg · title "Serene (Sara) Ceisler" · caption "Serene and Eugene Ceisler at their wedding" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-serena.jpg · title "Serene (Sara) Ceisler" · caption "Serene and Eugene Ceisler at their wedding" · credit "Yad Vashem"
 - **Sources:** Yad Vashem: Serene Ceisler <https://collections.yadvashem.org/en/names/3575173>; Neuman Family tree on MyHeritage; Family papers; Ceisler family tree on MyHeritage
 
 **Story:**
@@ -543,6 +543,23 @@ Every person filed under this family line, oldest first, exactly as the site hol
 **Story:**
 
 > Known as Mono. Some family trees say he escaped to America before the war, but the records show otherwise. Flossenbürg’s list has him, with his exact birthday, arriving on February 25, 1945, and sent to Buchenwald on March 10. An Emanuel with his birth year and parents’ names, Chaim and Chana, reached Israel by ship on September 11, 1949. He later settled in Texas. He wrote the Yad Vashem testimony for his father, his uncle, four sisters and a brother.
+
+## Bela Blau  ·  `belab`
+
+- **Card on the tree:** name "Bela Blau"; 1910–2002; initials only, no portrait
+- **Facts:** Born March 25, 1910; Died September 29, 2002; Family line Newman
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Magda Blau (`magdab`)
+- **Children:** Maya Lee (`mayal`), Eva Demsky (`evad`)
+- **Parents:** none recorded
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-blau.jpg · title "The stone of Magda Blau and Bela Blau" · caption "A double stone under the name Blau and a Star of David. Hers: Malka daughter of Yitzchak, died 3 Tammuz 5766; Magda (Mimi), née Hellinger, 19.8.1916 – 28.6.2006, wife of Bela, mother of Maya and Eva. His: Yissachar son of Yitzchak, died 23 Tishrei 5763; Vojtech (Béla), 25.3.1910 – 29.9.2002." · credit "Melbourne Chevra Kadisha, monument photograph"
+- **Sources:** Older Neuman Family tree on MyHeritage; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Gravestone, read from the photograph on this page
+
+**Story:**
+
+> The register gives him a death date we did not have: 29 September 2002, the 23rd of Tishri 5763, buried 1 October, aged ninety-two. He lies in Grave 9, beside Magda in Grave 10. Their row holds other Hellingers — Maximillan and Vera are in Graves 24 and 23 of the same Compartment 22, Row H.
+>
+> His half of the stone gives יששכר בן יצחק — Yissachar, son of Yitzchak — and in English Vojtech (Béla), 25.3.1910 to 29.9.2002. The birth date is new: we had none at all for him.
 
 ## Irving Bernard Ungerleider  ·  `irving`
 
@@ -600,6 +617,25 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > Rosehill Cemetery in Chicago, entered as Esther Green Ungerleider, 7 May 1913 to 23 May 1994 — both dates exactly as the tree has them. She lies in the same ground as Irving. Like him, she died in California and was brought back to Chicago.
 
+## Maximilian Hellinger  ·  `maxh`
+
+- **Card on the tree:** name "Maximilian Hellinger"; 1913–2005; initials only, no portrait
+- **Profile heading:** full name line "Maximilian (Max) Hellinger"
+- **Facts:** Born May 23, 1913; Died April 9, 2005; Places Michalovce, then Palestine; Family line Newman
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Ignac Hellinger (`ignach`), Berta Hellinger (`bertah`)
+- **Married:** Vera Hellinger (`verah`)
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-max.jpg · title "The stone of Maximilian (Max) Hellinger" · caption "Mordechai son of Yitzchak, died 29 Adar II 5765. Max Hellinger, 23.5.1913 – 9.4.2005, beloved husband of Vera, brother of Eugene, Ozer, Arthur and Magda. The last line: “Parents perished in the Holocaust.”" · credit "Melbourne Chevra Kadisha, monument photograph"
+- **Sources:** Magda Hellinger and Maya Lee, The Nazis Knew My Name (2022) <https://www.simonandschuster.com/books/The-Nazis-Knew-My-Name/Magda-Hellinger/9781982181239>; MyHeritage trees of relatives, December 2026 <https://www.myheritage.com/>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Gravestone, read from the photograph on this page
+
+**Story:**
+
+> Magda’s older brother. He left for Palestine in 1933, before the war.
+>
+> The register has a Maximillan Hellinger who died 9 April 2005, aged ninety-one, Compartment 22, Row H, Grave 24, with Vera Hellinger, died 29 June 1999 aged seventy-six, in Grave 23 beside him. Name and city, not yet proof.
+>
+> His stone settles his generation. The Hebrew is מרדכי בן יצחק — Mordechai, son of Yitzchak — the same father Magda’s stone names, and the English spells the family out: brother of Eugene, Ozer, Arthur and Magda, which is exactly the set of Ignac’s children the tree already holds. Beneath that it says plainly, parents perished in the Holocaust. It gives his dates as 23 May 1913 to 9 April 2005; we had neither. One small absence worth noting: Ernest, whom the tree also makes a son of Ignac, is not among the brothers named.
+
 ## Mindl Weiss  ·  `mindln`
 
 - **Card on the tree:** name "Mindl Weiss"; 1914–1942; initials only, no portrait; memorial mark
@@ -631,7 +667,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Ignac Hellinger (`ignach`), Berta Hellinger (`bertah`)
 - **Married:** Bela Blau (`belab`)
 - **Children:** Maya Lee (`mayal`), Eva Demsky (`evad`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-blau.jpg · title "The stone of Magda Blau and Bela Blau" · caption "" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-blau.jpg · title "The stone of Magda Blau and Bela Blau" · caption "A double stone under the name Blau and a Star of David. Hers: Malka daughter of Yitzchak, died 3 Tammuz 5766; Magda (Mimi), née Hellinger, 19.8.1916 – 28.6.2006, wife of Bela, mother of Maya and Eva. His: Yissachar son of Yitzchak, died 23 Tishrei 5763; Vojtech (Béla), 25.3.1910 – 29.9.2002." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Older Neuman Family tree on MyHeritage; Magda Hellinger and Maya Lee, The Nazis Knew My Name (2022) <https://www.simonandschuster.com/books/The-Nazis-Knew-My-Name/Magda-Hellinger/9781982181239>; Magda Blau, From Childhood to Auschwitz-Birkenau (2003) <https://www.monash.edu/__data/assets/pdf_file/0005/4415423/117-Magda-Blau-replace.pdf>; United States Holocaust Memorial Museum <https://encyclopedia.ushmm.org/content/en/id-card/magda-hellinger>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
 
 **Story:**
@@ -654,6 +690,23 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > Ernie’s first cousin.
 
+## Ernest Hellinger  ·  `ernesth`
+
+- **Card on the tree:** name "Ernest Hellinger"; 1918–1990; initials only, no portrait
+- **Facts:** Born November 9, 1918; Died August 1, 1990; Places Michalovce; Family line Newman
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Ignac Hellinger (`ignach`), Berta Hellinger (`bertah`)
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-ernest.jpg · title "The stone of Ernest Hellinger" · caption "Ozer son of Yitzchak and Bracha, died 10 Menachem Av 5750. Ernest Hellinger, 9.11.1918 – 1.8.1990, uncle of Maya and Eva, brother of Max, Magda, Eugene, and of Artur “who with our dear parents perished in the Holocaust”." · credit "Melbourne Chevra Kadisha, monument photograph"
+- **Sources:** Magda Hellinger and Maya Lee, The Nazis Knew My Name (2022) <https://www.simonandschuster.com/books/The-Nazis-Knew-My-Name/Magda-Hellinger/9781982181239>; MyHeritage trees of relatives, December 2026 <https://www.myheritage.com/>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Gravestone, read from the photograph on this page
+
+**Story:**
+
+> He and his brother Eugene left to join the Slovak partisans. Magda learned after the war that he had lived.
+>
+> The register has an Ernest Hellinger who died 1 August 1990, aged sixty-nine, Compartment 19, Row HH, Grave 4. Name and city, not yet proof.
+>
+> His stone proves the parentage outright: עזר בן יצחק וברכה — Ezer, son of Yitzchak and Bracha — which is Ignac and Berta, both of them, named together. His dates are 9 November 1918 to 1 August 1990. The English calls him uncle of Maya and Eva, who are Magda’s daughters on the Blau stone, and brother of Max, Magda, Eugene and Artur, with the line that Artur and their dear parents perished in the Holocaust. And it resolves the gap on Max’s stone: the brother Max called Ozer is this man, Ezer, Ernest. Which means the tree probably holds him twice — once as Ernest and once as Oizer, both entered as sons of Ignac. They look like one person under two forms of the same name. Flagged rather than merged, since a family can name two sons alike after different grandfathers, though it is unlikely here.
+
 ## Eugene Hellinger  ·  `eugeneh`
 
 - **Card on the tree:** name "Eugene Hellinger"; 1918–1976; portrait https://raw.githubusercontent.com/cgi-girls/family-history/main/faces/f-eugeneh.jpg
@@ -663,7 +716,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Heinrik Hellinger (`heinrikh`), Rosalia Hellinger (`rosaliah`)
 - **Married:** Lily Hellinger (`lilyh`)
 - **Children:** Roslyn Eldar (`roslyne`), Alexandria Casen (`alexc`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-eugene-lily.jpg · title "The stone of Eugene (Shimon Chaim) Hellinger and Lily Hellinger" · caption "" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-eugene-lily.jpg · title "The stone of Eugene (Shimon Chaim) Hellinger and Lily Hellinger" · caption "A double stone with a menorah between the two sides. His: R’ Shimon Chaim, died 23 Sivan 5736; Eugene Hellinger, 13 Oct. 1917 – 21 June 1976, beloved husband of Lilly, father of Ria and Roslyn. Hers: Leah daughter of Avraham, died 3 Tevet 5766; Lily Hellinger, 29 November 1925 – 2 January 2006, sister of Julius, Joseph, Meyer and Elizabeth. The stone gives his birth year as 1917." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** MyHeritage export, December 28, 2026; The Australian Jewish News, June 25, 1976; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
 
 **Story:**
@@ -699,7 +752,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Yitzchok Aharon Neumann (`ignac`), Chana Neumann (`hermina`)
 - **Married:** John Juda Hellinger (`yudly`)
 - **Children:** Tom Hellinger (`tomh`), Asha Hellinger (`ashah`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-yudly-elsa.jpg · title "Elsa and Yudly" · caption "Compartment 22, Row E. Her Hebrew names the same father and mother as Ernie’s stone — brother and sister, each naming the same murdered parents. The English adds a line no register holds: “a brave, strong and selfless woman who risked her life for others.”" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-yudly-elsa.jpg · title "Elsa and Yudly" · caption "Compartment 22, Row E. Her Hebrew names the same father and mother as Ernie’s stone — brother and sister, each naming the same murdered parents. The English adds a line no register holds: “a brave, strong and selfless woman who risked her life for others.”" · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Family papers; Neuman Family tree on MyHeritage; Older Neuman Family tree on MyHeritage; Arolsen Archives, AJDC Paris card file; Elsa Hellinger, Lucky, Again and Again (2013) <https://www.monash.edu/arts/acjc/research-and-projects/online-resources-and-mini-sites/holocaust-memoirs/elsa-hellinger>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
 
 **Story:**
@@ -731,7 +784,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Heinrik Hellinger (`heinrikh`), Rosalia Hellinger (`rosaliah`)
 - **Married:** Elsa Hellinger (`elsa`)
 - **Children:** Tom Hellinger (`tomh`), Asha Hellinger (`ashah`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-yudly-elsa.jpg · title "Elsa and Yudly" · caption "Compartment 22, Row E. Her Hebrew names the same father and mother as Ernie’s stone — brother and sister, each naming the same murdered parents. The English adds a line no register holds: “a brave, strong and selfless woman who risked her life for others.”" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-yudly-elsa.jpg · title "Elsa and Yudly" · caption "Compartment 22, Row E. Her Hebrew names the same father and mother as Ernie’s stone — brother and sister, each naming the same murdered parents. The English adds a line no register holds: “a brave, strong and selfless woman who risked her life for others.”" · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Neuman Family tree on MyHeritage; Geni World Family Tree; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
 
 **Story:**
@@ -741,6 +794,22 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > Compartment 22, Row E, Grave 30, buried 12 September 2004; the 24th of Elul 5764. Elsa was laid beside him seventeen years later.
 >
 > His Hebrew reads יהודה שמואל בן שמעון ושרה — Yehuda Shmuel, son of Shimon and Sarah. The father matches: Heinrik Hellinger’s Hebrew name was Shimon Chaim. The mother does not, quite — the tree has Rosalia née Grunbaum. Most likely Sarah was her Hebrew name and Rosalia the one she used, which is an ordinary pairing, but it is worth saying plainly that the two names have not yet been tied together by any document.
+
+## Edo Eduard Hellinger  ·  `edoh`
+
+- **Card on the tree:** name "Edo Eduard Hellinger"; 1921–2012; initials only, no portrait
+- **Facts:** Born July 12, 1921; Died December 27, 2012; Places Michalovce area; Family line Newman
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Moishe Mendel Hellinger (`moishem`)
+- **Married:** Kato Hellinger (`katoh`)
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-edo-kato.jpg · title "The stone of Edo Eduard Hellinger" · caption "A double stone under the name Hellinger. His: Eliyahu son of Aharon; Edo, 12.7.1921 – 27.12.2012, beloved husband of Kato. Hers: Keila daughter of Moshe, died 3 Tishrei 5766; Kato, passed away 6.10.2005, beloved wife of Edo. Parents of Irit." · credit "Melbourne Chevra Kadisha, monument photograph"
+- **Sources:** Older Neuman Family tree on MyHeritage; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Gravestone, read from the photograph on this page
+
+**Story:**
+
+> The register has an Edo (Eduard) Hellinger who died 27 December 2012, aged ninety-one, at MCK Cemetery Springvale, Compartment 21, Row H, Grave 24, with Kate (Kato) Hellinger, who died 6 October 2005 aged eighty-three, in Grave 25 beside him. The match rests on the name and the city rather than on anything written down about his parents.
+>
+> His stone gives אליהו בן אהרן — Eliyahu, son of Aharon — and his dates, 12 July 1921 to 27 December 2012, which we did not have. The father does not match: the tree makes him a son of Moishe Mendel Hellinger. There is a plausible way the error crept in, since Kato’s own half of the same stone reads daughter of Moshe, and a reader could easily have carried that name across to the husband. Two Arons sit in the tree already, one a son of Yaakov Dov and one a son of Heinrik, and either could be the father the stone means. Left unchanged until something decides it. Above his name: a man of worth, dear and generous of heart, who did what was right and good in the eyes of God and man.
 
 ## Lily Neumann  ·  `lilyn`
 
@@ -790,7 +859,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Yitzchok Aharon Neumann (`ignac`), Chana Neumann (`hermina`)
 - **Married:** Gittel Newman (`ginette`)
 - **Children:** Devorah Wajsbort (`devorah`), Stephen Newman (`nStephen`), Linda Newman (`nLinda`), Susan Newman (`nSusan`), Robert Newman (`nRobert`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-ernie-ginette.jpg · title "Ernie and Ginette" · caption "Compartment 21, Row J, Graves 15 and 16. His side names his parents “Yitzchak Aharon and Chana” with the martyrs’ formula and gives his birth in Michalovce. Hers reads “Gittel, daughter of Sinai and Shoshana Klipstein”, born in Paris — the Klipstein line, cut in stone." · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-ernie-ginette.jpg · title "Ernie and Ginette" · caption "Compartment 21, Row J, Graves 15 and 16. His side names his parents “Yitzchak Aharon and Chana” with the martyrs’ formula and gives his birth in Michalovce. Hers reads “Gittel, daughter of Sinai and Shoshana Klipstein”, born in Paris — the Klipstein line, cut in stone." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Family papers; Neuman Family tree on MyHeritage; MyHeritage export, December 28, 2026; Berri’s family tree on MyHeritage; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
 
 **Story:**
@@ -810,7 +879,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Married:** Eugene Hellinger (`eugeneh`)
 - **Children:** Roslyn Eldar (`roslyne`), Alexandria Casen (`alexc`)
 - **Parents:** none recorded
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-eugene-lily.jpg · title "The stone of Eugene (Shimon Chaim) Hellinger and Lily Hellinger" · caption "" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-eugene-lily.jpg · title "The stone of Eugene (Shimon Chaim) Hellinger and Lily Hellinger" · caption "A double stone with a menorah between the two sides. His: R’ Shimon Chaim, died 23 Sivan 5736; Eugene Hellinger, 13 Oct. 1917 – 21 June 1976, beloved husband of Lilly, father of Ria and Roslyn. Hers: Leah daughter of Avraham, died 3 Tevet 5766; Lily Hellinger, 29 November 1925 – 2 January 2006, sister of Julius, Joseph, Meyer and Elizabeth. The stone gives his birth year as 1917." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** MyHeritage export, December 28, 2026; Geni World Family Tree; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
 
 **Story:**
@@ -832,7 +901,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Adolph Englander (`adolphe`), Esther Englander (`ethel`)
 - **Married:** Tuvia Honig (`tobiash`)
 - **Children:** Dennis Honig (`dennish`), Katie Honig (`katieh`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-honig.jpg · title "The stone of Magda Honig and Tuvia (Tibor) Honig" · caption "" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-honig.jpg · title "The stone of Magda Honig and Tuvia (Tibor) Honig" · caption "A double stone. His side: Tuvia son of R’ Shlomo Honig, husband of Malka Pessel, “a brand plucked from the fire of Europe”, died 21 Menachem Av 5760. Her side: Malka Pessel daughter of R’ Avraham Englander, wife of R’ Tuvia Honig. Both sides name a son, Avraham Shlomo. Her date line is too small to read in this photograph." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Neuman Family tree on MyHeritage; Geni World Family Tree; JewishGen burial registry; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
 
 **Story:**
@@ -869,8 +938,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born April 15, 1928; Died 1942; Places Michalovce; Family line Newman
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Yitzchok Aharon Neumann (`ignac`), Chana Neumann (`hermina`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-etela-class.jpg · title "Etela Neuman’s class" · caption "Four rows of girls on the step of a school building at Michalovce, two women and a man seated among them, the youngest cross-legged on the ground. Ernie’s sister Etela was born in 1928 and murdered in 1942, aged fourteen, so this was taken within a few years of the deportation that took most of the children in it." · no credit line
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-etela.jpg · title "Esther (Etela) Neumann" · caption "Etela Neuman, Ernie’s sister" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-etela-class.jpg · title "Etela Neuman’s class" · caption "Four rows of girls on the step of a school building at Michalovce, two women and a man seated among them, the youngest cross-legged on the ground. Ernie’s sister Etela was born in 1928 and murdered in 1942, aged fourteen, so this was taken within a few years of the deportation that took most of the children in it." · credit "Yad Vashem photo archive"
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-etela.jpg · title "Esther (Etela) Neumann" · caption "Etela Neuman, Ernie’s sister" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Etela Neuman <https://collections.yadvashem.org/en/names/13963682>; Family papers; MyHeritage export, December 28, 2026; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -886,7 +955,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born October 29, 1929; Died 1942; Places Michalovce; Family line Newman
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Yitzchok Aharon Neumann (`ignac`), Chana Neumann (`hermina`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-mendeln.jpg · title "Mendel (Eugene Menachem) Neumann" · caption "Mendel (Eugene Menachem) Neumann" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-mendeln.jpg · title "Mendel (Eugene Menachem) Neumann" · caption "Mendel (Eugene Menachem) Neumann" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Eugene Menakhem Neuman <https://collections.yadvashem.org/en/names/13964495>; Family papers; MyHeritage export, December 28, 2026; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -1141,23 +1210,6 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Sources:** Wajsbort Family Tree, MyHeritage, exported 30 December 2026
 - **Story:** none
 
-## Bela Blau  ·  `belab`
-
-- **Card on the tree:** name "Bela Blau"; no dates; initials only, no portrait
-- **Facts:** Family line Newman
-- **Shown on:** Wajsbort & Newman site and the joined site
-- **Married:** Magda Blau (`magdab`)
-- **Children:** Maya Lee (`mayal`), Eva Demsky (`evad`)
-- **Parents:** none recorded
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-blau.jpg · title "The stone of Magda Blau and Bela Blau" · caption "" · no credit line
-- **Sources:** Older Neuman Family tree on MyHeritage; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
-
-**Story:**
-
-> The register gives him a death date we did not have: 29 September 2002, the 23rd of Tishri 5763, buried 1 October, aged ninety-two. He lies in Grave 9, beside Magda in Grave 10. Their row holds other Hellingers — Maximillan and Vera are in Graves 24 and 23 of the same Compartment 22, Row H.
->
-> His half of the stone gives יששכר בן יצחק — Yissachar, son of Yitzchak — and in English Vojtech (Béla), 25.3.1910 to 29.9.2002. The birth date is new: we had none at all for him.
-
 ## Ben Hellinger  ·  `benh`
 
 - **Card on the tree:** name "Ben Hellinger"; living (no dates shown); initials only, no portrait
@@ -1273,22 +1325,6 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Sources:** Wajsbort Family Tree, MyHeritage, exported 30 December 2026
 - **Story:** none
 
-## Edo Eduard Hellinger  ·  `edoh`
-
-- **Card on the tree:** name "Edo Eduard Hellinger"; no dates; initials only, no portrait
-- **Facts:** Places Michalovce area; Family line Newman
-- **Shown on:** Wajsbort & Newman site and the joined site
-- **Parents:** Moishe Mendel Hellinger (`moishem`)
-- **Married:** Kato Hellinger (`katoh`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-edo-kato.jpg · title "The stone of Edo Eduard Hellinger" · caption "" · no credit line
-- **Sources:** Older Neuman Family tree on MyHeritage; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
-
-**Story:**
-
-> The register has an Edo (Eduard) Hellinger who died 27 December 2012, aged ninety-one, at MCK Cemetery Springvale, Compartment 21, Row H, Grave 24, with Kate (Kato) Hellinger, who died 6 October 2005 aged eighty-three, in Grave 25 beside him. The match rests on the name and the city rather than on anything written down about his parents.
->
-> His stone gives אליהו בן אהרן — Eliyahu, son of Aharon — and his dates, 12 July 1921 to 27 December 2012, which we did not have. The father does not match: the tree makes him a son of Moishe Mendel Hellinger. There is a plausible way the error crept in, since Kato’s own half of the same stone reads daughter of Moshe, and a reader could easily have carried that name across to the husband. Two Arons sit in the tree already, one a son of Yaakov Dov and one a son of Heinrik, and either could be the father the stone means. Left unchanged until something decides it. Above his name: a man of worth, dear and generous of heart, who did what was right and good in the eyes of God and man.
-
 ## Eliyahu Mordechai Weinberger  ·  `eliasw`
 
 - **Card on the tree:** name "Eliyahu Mordechai Weinberger"; no dates; initials only, no portrait
@@ -1321,23 +1357,6 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Sources:** Wajsbort Family Tree, MyHeritage, exported 30 December 2026
 - **Story:** none
 
-## Ernest Hellinger  ·  `ernesth`
-
-- **Card on the tree:** name "Ernest Hellinger"; no dates; initials only, no portrait
-- **Facts:** Places Michalovce; Family line Newman
-- **Shown on:** Wajsbort & Newman site and the joined site
-- **Parents:** Ignac Hellinger (`ignach`), Berta Hellinger (`bertah`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-ernest.jpg · title "The stone of Ernest Hellinger" · caption "" · no credit line
-- **Sources:** Magda Hellinger and Maya Lee, The Nazis Knew My Name (2022) <https://www.simonandschuster.com/books/The-Nazis-Knew-My-Name/Magda-Hellinger/9781982181239>; MyHeritage trees of relatives, December 2026 <https://www.myheritage.com/>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
-
-**Story:**
-
-> He and his brother Eugene left to join the Slovak partisans. Magda learned after the war that he had lived.
->
-> The register has an Ernest Hellinger who died 1 August 1990, aged sixty-nine, Compartment 19, Row HH, Grave 4. Name and city, not yet proof.
->
-> His stone proves the parentage outright: עזר בן יצחק וברכה — Ezer, son of Yitzchak and Bracha — which is Ignac and Berta, both of them, named together. His dates are 9 November 1918 to 1 August 1990. The English calls him uncle of Maya and Eva, who are Magda’s daughters on the Blau stone, and brother of Max, Magda, Eugene and Artur, with the line that Artur and their dear parents perished in the Holocaust. And it resolves the gap on Max’s stone: the brother Max called Ozer is this man, Ezer, Ernest. Which means the tree probably holds him twice — once as Ernest and once as Oizer, both entered as sons of Ignac. They look like one person under two forms of the same name. Flagged rather than merged, since a family can name two sons alike after different grandfathers, though it is unlikely here.
-
 ## Ervin Meisels  ·  `ervin`
 
 - **Card on the tree:** name "Ervin Meisels"; living (no dates shown); initials only, no portrait
@@ -1351,7 +1370,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 **Story:**
 
-> Smuggled out alone at eight. Ernie found him crying in Ungvar and took him to Budapest. He was adopted after the war and took the name Meisels.
+> Adopted after the war, when he took the name Meisels.
 
 ## Estera Neumann  ·  `estera`
 
@@ -1840,25 +1859,6 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > Listed in the family album. He is probably Max, the oldest brother, who reached Palestine in 1933.
 
-## Maximilian Hellinger  ·  `maxh`
-
-- **Card on the tree:** name "Maximilian Hellinger"; no dates; initials only, no portrait
-- **Profile heading:** full name line "Maximilian (Max) Hellinger"
-- **Facts:** Places Michalovce, then Palestine; Family line Newman
-- **Shown on:** Wajsbort & Newman site and the joined site
-- **Parents:** Ignac Hellinger (`ignach`), Berta Hellinger (`bertah`)
-- **Married:** Vera Hellinger (`verah`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-max.jpg · title "The stone of Maximilian (Max) Hellinger" · caption "" · no credit line
-- **Sources:** Magda Hellinger and Maya Lee, The Nazis Knew My Name (2022) <https://www.simonandschuster.com/books/The-Nazis-Knew-My-Name/Magda-Hellinger/9781982181239>; MyHeritage trees of relatives, December 2026 <https://www.myheritage.com/>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
-
-**Story:**
-
-> Magda’s older brother. He left for Palestine in 1933, before the war.
->
-> The register has a Maximillan Hellinger who died 9 April 2005, aged ninety-one, Compartment 22, Row H, Grave 24, with Vera Hellinger, died 29 June 1999 aged seventy-six, in Grave 23 beside him. Name and city, not yet proof.
->
-> His stone settles his generation. The Hebrew is מרדכי בן יצחק — Mordechai, son of Yitzchak — the same father Magda’s stone names, and the English spells the family out: brother of Eugene, Ozer, Arthur and Magda, which is exactly the set of Ignac’s children the tree already holds. Beneath that it says plainly, parents perished in the Holocaust. It gives his dates as 23 May 1913 to 9 April 2005; we had neither. One small absence worth noting: Ernest, whom the tree also makes a son of Ignac, is not among the brothers named.
-
 ## Maya Lee  ·  `mayal`
 
 - **Card on the tree:** name "Maya Lee"; living (no dates shown); initials only, no portrait
@@ -2282,7 +2282,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Married:** Magda Honig (`magdah`)
 - **Children:** Dennis Honig (`dennish`), Katie Honig (`katieh`)
 - **Parents:** none recorded
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-honig.jpg · title "The stone of Magda Honig and Tuvia (Tibor) Honig" · caption "" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-honig.jpg · title "The stone of Magda Honig and Tuvia (Tibor) Honig" · caption "A double stone. His side: Tuvia son of R’ Shlomo Honig, husband of Malka Pessel, “a brand plucked from the fire of Europe”, died 21 Menachem Av 5760. Her side: Malka Pessel daughter of R’ Avraham Englander, wife of R’ Tuvia Honig. Both sides name a son, Avraham Shlomo. Her date line is too small to read in this photograph." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Neuman Family tree on MyHeritage; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Wajsbort Family Tree, MyHeritage, exported 30 December 2026
 
 **Story:**

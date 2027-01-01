@@ -265,7 +265,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Married:** Devorah Hinda Brand (`devorahh`)
 - **Children:** Israel Brand (`brisrael`), Sarah Brand (`brsarahb`), Idis Brand (`bridis`), Isaac Brand (`brisaac`), Sol Brand (`brsol`), Pola Brand (`brpola`), Chezkil Brand (`brchezkil`), Sam Brand (`brsam`)
 - **Parents:** none recorded
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-brand.jpg · title "The stone of Devorah Hinda Brand and Leibish (Louis) Brand" · caption "" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-brand.jpg · title "The stone of Devorah Hinda Brand and Leibish (Louis) Brand" · caption "Two upright Hebrew stones with an English tablet at the foot of each. Hers reads: Deborah Brand, beloved wife of Leibish, loving mother of Israel, Sarah, Isaac, Sol, Pola, Cheskil and Sam, passed away 28th Cheshvan 5708, 11th November 1947. His tablet, on the left, is dated November 1941; the photograph is too small to read the rest of it with confidence." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Neuman Family tree on MyHeritage; Melbourne Chevra Kadisha, monument photographs <https://www.mck.org.au/search>
 
 **Story:**
@@ -283,7 +283,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Azriel Liberman (`azriell`), Sarah Liberman (`saralib`)
 - **Married:** Leibish Brand (`leibishb`)
 - **Children:** Israel Brand (`brisrael`), Sarah Brand (`brsarahb`), Idis Brand (`bridis`), Isaac Brand (`brisaac`), Sol Brand (`brsol`), Pola Brand (`brpola`), Chezkil Brand (`brchezkil`), Sam Brand (`brsam`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-brand.jpg · title "The stone of Devorah Hinda Brand and Leibish (Louis) Brand" · caption "" · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-brand.jpg · title "The stone of Devorah Hinda Brand and Leibish (Louis) Brand" · caption "Two upright Hebrew stones with an English tablet at the foot of each. Hers reads: Deborah Brand, beloved wife of Leibish, loving mother of Israel, Sarah, Isaac, Sol, Pola, Cheskil and Sam, passed away 28th Cheshvan 5708, 11th November 1947. His tablet, on the left, is dated November 1941; the photograph is too small to read the rest of it with confidence." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Neuman Family tree on MyHeritage; Elbaum trees of relatives on MyHeritage and Geni; MyHeritage trees of relatives, December 2026 <https://www.myheritage.com/>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Melbourne Chevra Kadisha, monument photographs <https://www.mck.org.au/search>
 
 **Story:**
@@ -322,7 +322,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Yerachmiel Friedlander (`yer`), Leah Friedlander (`leahp`)
 - **Married:** Malka Friedlander (`malkal`)
 - **Children:** Josef Moskop (`josefm`), Frieda Yehudit Tyerstein (`frieda`), Sarah Devorah Laneil (`sarahl`), Mala Mindel Friedlander (`malaf`), Sinai Friedlander (`sinais`), Moshe Friedlander (`moshefn`), Rachel Friedlander (`rachelfn`), Yosef Friedlander (`yoseffr`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-shabtai.jpg · title "Shabtai Friedlander" · caption "Shabtai Friedlander of Tomaszów Lubelski" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-shabtai.jpg · title "Shabtai Friedlander" · caption "Shabtai Friedlander of Tomaszów Lubelski" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Shabtai Friedlander <https://collections.yadvashem.org/en/names/13555812>; Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; MyHeritage export, December 28, 2026; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -340,7 +340,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Shimon Aryeh Laneil (`shimonaryel`), Zlata Laneil (`zlatalaneil`)
 - **Married:** Shabtai Friedlander (`shabtai`)
 - **Children:** Josef Moskop (`josefm`), Frieda Yehudit Tyerstein (`frieda`), Sarah Devorah Laneil (`sarahl`), Mala Mindel Friedlander (`malaf`), Sinai Friedlander (`sinais`), Moshe Friedlander (`moshefn`), Rachel Friedlander (`rachelfn`), Yosef Friedlander (`yoseffr`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-malka.jpg · title "Malka Friedlander" · caption "Malka Friedlander, née Laneil" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-malka.jpg · title "Malka Friedlander" · caption "Malka Friedlander, née Laneil" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Malka Fridlender <https://collections.yadvashem.org/en/names/15013134>; Faces for Names: Malka Friedlender <https://facesfornames.com/person/100527570>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Yad Vashem photo archive <https://collections.yadvashem.org/>; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
 
 **Story:**
@@ -565,7 +565,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Shabtai Friedlander (`shabtai`), Malka Friedlander (`malkal`)
 - **Married:** David Tyerstein (`davidt`)
 - **Children:** Rezl Alte Tyerstein (`rezlt`), Shlomo Elazar Tyerstein (`shlomot`), Zlata Tyerstein (`zlatat`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-tyerstein.jpg · title "Frieda Yehudit Tyerstein" · caption "Frieda Yehudit Tyerstein, née Friedlander" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-tyerstein.jpg · title "Frieda Yehudit Tyerstein" · caption "Frieda Yehudit Tyerstein, née Friedlander" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Freida Yehudit Tajersztain <https://collections.yadvashem.org/en/names/13474492>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Neuman Family tree on MyHeritage; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -612,8 +612,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Shabtai Friedlander (`shabtai`), Malka Friedlander (`malkal`)
 - **Married:** Joseph Laneil (`joseflaneil`)
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-sarahdevorah-yizkor.jpg · title "שרה דבורה, daughter of R’ Shabtai" · caption "A memorial-book notice in Yiddish with her portrait set into it: she fled the Germans to Rawa Ruska, married Yosef Lanail there, and both were killed there. Signed by her sister Rachel and her brothers Yosef and Moshe." · no credit line
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-sarahl.jpg · title "Sarah Devorah Laneil" · caption "Sarah Devorah Laneil, née Friedlander" · no credit line
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-sarahdevorah-yizkor.jpg · title "שרה דבורה, daughter of R’ Shabtai" · caption "A memorial-book notice in Yiddish with her portrait set into it: she fled the Germans to Rawa Ruska, married Yosef Lanail there, and both were killed there. Signed by her sister Rachel and her brothers Yosef and Moshe." · credit "Tomaszów Lubelski memorial book"
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-sarahl.jpg · title "Sarah Devorah Laneil" · caption "Sarah Devorah Laneil, née Friedlander" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Sarah Devora Lanail <https://collections.yadvashem.org/en/names/13450654>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Yad Vashem photo archive <https://collections.yadvashem.org/>; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail) <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
 
 **Story:**
@@ -741,8 +741,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Meir Friedlander (`meir`), Rivka Esther Friedlander (`rivka`)
 - **Married:** Rabbi Moshe Yehuda Wajsbort (`zaide`)
 - **Children:** Yankel Wajsbort (`tutty`), Rae Kaplan (`rae`), Betty Salomon (`betty`), Leah Kirshenbaum (`leahk`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/gravestone.jpg · title "Black gravestone with gold Hebrew lettering for Rabbi Moshe Yehuda and Mala Mindel Wajsbort" · caption "Moshe Yehuda and Mala Mindel’s gravestone. It names his father, Avraham Yaakov, and hers, Meir Friedlander." · no credit line
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-zaide-boba.jpg · title "The stone at Springvale" · caption "Moshe Yehuda and Mala Mindel, Compartment 20, Row A, Graves 22 and 21. His side names his father “Avraham Yaakov” with the words kept for those murdered, and records fifty years as a shochet. Hers names her father “Meir Friedlander”. Both were born at Chanukah." · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/gravestone.jpg · title "Black gravestone with gold Hebrew lettering for Rabbi Moshe Yehuda and Mala Mindel Wajsbort" · caption "Moshe Yehuda and Mala Mindel’s gravestone. It names his father, Avraham Yaakov, and hers, Meir Friedlander." · credit "Melbourne Chevra Kadisha, monument photograph"
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-zaide-boba.jpg · title "The stone at Springvale" · caption "Moshe Yehuda and Mala Mindel, Compartment 20, Row A, Graves 22 and 21. His side names his father “Avraham Yaakov” with the words kept for those murdered, and records fifty years as a shochet. Hers names her father “Meir Friedlander”. Both were born at Chanukah." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-zaide-boba.jpg · title "Rabbi Moshe Yehuda Wajsbort, Mala Mindel Wajsbort" · caption "Moshe Yehuda and Mala Mindel, with a child the photograph does not name" · no credit line
 - **Sources:** Gravestone; Family papers; Geni: Mala Wajsbort <https://www.geni.com/people/Mala-Wajsbort/6000000041374588232>; Neuman Family tree on MyHeritage; JDC refugee card, Vienna office; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Find a Grave, Wajsbort records <https://www.findagrave.com/memorial/search?lastname=Wajsbort>; Family photograph
 
@@ -1047,9 +1047,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 **Story:**
 
-> A daughter of Shmuel and Chaya Putter. She survived the war. When the memorial book was printed in 1972 she was living in Lakewood, New Jersey, with her husband, who is not named there.
->
-> Nothing further is recorded here. Whether she is still alive is not known, and this page keeps to her name, her place and her parents for that reason.
+> A daughter of Shmuel and Chaya Putter. In 1972 she was living in Lakewood, New Jersey.
 
 ## Baylah Shapiro  ·  `baylahput`
 

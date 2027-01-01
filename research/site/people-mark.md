@@ -177,8 +177,6 @@ Every person filed under this family line, oldest first, exactly as the site hol
 **Story:**
 
 > Her birth certificate reads Gloria Markoff.
->
-> Lived with her grandparents Bessie and Joseph for five years — the Bronx, then New Jersey, then Florida.
 
 ## Jos. Schneider  ·  `n_josschneider`
 

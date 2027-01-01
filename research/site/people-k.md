@@ -658,7 +658,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born April 6, 1890; Died May 28, 1962; Places Kraków and Israel; Family line Klipstein
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Wolf Hirsch Hirschberg (`wolfz`), Hudessa Hirschberg (`hudessa`)
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-salomonj-grave.jpg · title "BillionGraves record page for Shlomo Yosef Hirschberg, showing his headstone at Hof HaCarmel and his Hebrew dates" · caption "The grave record for Salomon Joseph Hirschberg at Hof HaCarmel, near Haifa. His headstone names his father as זאב צבי מקרקוב — Ze’ev Tzvi of Kraków, which is Wolf Hirsch Hirschberg. The record also gives the Hebrew dates: born 16 Nissan 5650, died 24 Iyar 5722." · no credit line
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-salomonj-grave.jpg · title "BillionGraves record page for Shlomo Yosef Hirschberg, showing his headstone at Hof HaCarmel and his Hebrew dates" · caption "The grave record for Salomon Joseph Hirschberg at Hof HaCarmel, near Haifa. His headstone names his father as זאב צבי מקרקוב — Ze’ev Tzvi of Kraków, which is Wolf Hirsch Hirschberg. The record also gives the Hebrew dates: born 16 Nissan 5650, died 24 Iyar 5722." · credit "BillionGraves"
 - **Sources:** Hirschberg family of Kraków <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>; Neuman Family tree on MyHeritage; Israeli cemetery records, photographed and transcribed, via BillionGraves <https://billiongraves.com/>
 
 **Story:**
@@ -1212,7 +1212,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born March 25, 1915; Died June 29, 1988; Places Scheveningen and Israel; Family line Klipstein
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Cyna Hirschberg (`cyna2`), Rosa Hirschberg (`rosah`)
-- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-leonh-grave.jpg · title "BillionGraves record for Yehuda Leib Bar-Sinai at Morasha Cemetery" · caption "The grave record for Leon Hirschberg, who in Israel was Yehuda Leib Bar-Sinai, at Morasha Cemetery in Ramat HaSharon. The record lists his parents as סיני הירשברג and רוזה — Cyna Hirschberg and Rosa — which is exactly the couple this site had given him. His yahrzeit is 14 Tammuz 5748." · no credit line
+- **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-leonh-grave.jpg · title "BillionGraves record for Yehuda Leib Bar-Sinai at Morasha Cemetery" · caption "The grave record for Leon Hirschberg, who in Israel was Yehuda Leib Bar-Sinai, at Morasha Cemetery in Ramat HaSharon. The record lists his parents as סיני הירשברג and רוזה — Cyna Hirschberg and Rosa — which is exactly the couple this site had given him. His yahrzeit is 14 Tammuz 5748." · credit "BillionGraves"
 - **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-leonh.jpg · title "Leon Hirschberg (Yehuda Bar-Sinai)" · caption "Leon Hirschberg on his wedding day. The album does not name his bride." · no credit line
 - **Sources:** Hirschberg family of Kraków <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>; Neuman Family tree on MyHeritage; Israeli cemetery records, photographed and transcribed, via BillionGraves <https://billiongraves.com/>
 
@@ -1243,7 +1243,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born January 30 or 31, 1924; Died October 28, 1942; Places Kraków; Family line Klipstein
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Izak Dawid Klipstein (`izak`), Frania Klipstein (`frania`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-asher.jpg · title "Asher Klipstein" · caption "Asher Klipstein" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-asher.jpg · title "Asher Klipstein" · caption "Asher Klipstein" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Asher Klipstein <https://collections.yadvashem.org/en/names/14060918>; Hirschberg family of Kraków <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -1269,7 +1269,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born February 19, 1926; Died July 31, 1944; Places Kraków; Family line Klipstein
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Izak Dawid Klipstein (`izak`), Frania Klipstein (`frania`)
-- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-danuta.jpg · title "Daniela (Danuta) Klipstein" · caption "Daniela (Danuta) Klipstein" · no credit line
+- **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-danuta.jpg · title "Daniela (Danuta) Klipstein" · caption "Daniela (Danuta) Klipstein" · credit "Yad Vashem photo archive"
 - **Sources:** Yad Vashem: Danuta Klipstein <https://collections.yadvashem.org/en/names/14060807>; Hirschberg family of Kraków <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
 **Story:**
@@ -1347,7 +1347,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Sinai Klipstein (`sinaik`), Rose Klipstein (`rose`)
 - **Married:** Moshe Tzvi Newman (`ernie`)
 - **Children:** Devorah Wajsbort (`devorah`), Stephen Newman (`nStephen`), Linda Newman (`nLinda`), Susan Newman (`nSusan`), Robert Newman (`nRobert`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-ernie-ginette.jpg · title "Ernie and Ginette" · caption "Compartment 21, Row J, Graves 15 and 16. His side names his parents “Yitzchak Aharon and Chana” with the martyrs’ formula and gives his birth in Michalovce. Hers reads “Gittel, daughter of Sinai and Shoshana Klipstein”, born in Paris — the Klipstein line, cut in stone." · no credit line
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-ernie-ginette.jpg · title "Ernie and Ginette" · caption "Compartment 21, Row J, Graves 15 and 16. His side names his parents “Yitzchak Aharon and Chana” with the martyrs’ formula and gives his birth in Michalovce. Hers reads “Gittel, daughter of Sinai and Shoshana Klipstein”, born in Paris — the Klipstein line, cut in stone." · credit "Melbourne Chevra Kadisha, monument photograph"
 - **Sources:** Death notice, December 18, 2019; Geni: Sinai Klipstein <https://www.geni.com/people/Sina-Sinoi-klipstein/6000000028899161406>; Neuman Family tree on MyHeritage; 1940 United States census; Voice message from Jason Kwalwasser, December 2026; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
 
 **Story:**
@@ -1737,9 +1737,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 **Story:**
 
-> A Klipstein relative, named by the family. He grew up in Pound Ridge, in Westchester County just over the line from Connecticut. The exact link to the Klipsteins has still to be pinned down — whether it runs through his father or his mother, and to which of the Klipstein branches.
->
-> The link is now placed: he descends from Bernard Stone, born Klipstein, whose grandfather and Sinai’s grandfather Mojzesz were brothers in Bochnia. That makes him and Eli fifth cousins. He reached out after Rabbi Ohana, on his campus, turned out to have stayed with the Australian side of the family — one of those coincidences that reopens a line. The Klipstein descent runs through one of his grandmothers; which side has still to be said.
+> A Klipstein relative: he descends from Bernard Stone, born Klipstein, whose grandfather and Sinai’s grandfather Mojzesz were brothers in Bochnia.
 
 ## Jean Klipstein  ·  `jeanmy`
 
@@ -1862,7 +1860,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 **Story:**
 
-> Hidden in Paris as a small child, then sent to Israel to his uncle Zvi, who adopted him. He is probably the Michael Avni who keeps the Avni family tree on MyHeritage.
+> Son of Helena and Schmerl Rotlewi; adopted by his uncle Zvi.
 
 ## Mojzesz Klipstein  ·  `mojzeszk`
 
@@ -2167,10 +2165,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Married:** Nurit Tova Rotlewi (`nuritw`)
 - **Children:** Neta Rotlewi (`netar`), Itai Rotlewi (`itair`)
 - **Sources:** Berri’s family tree on MyHeritage; Neuman Family tree on MyHeritage
-
-**Story:**
-
-> Helena and Schmerl Rotlewi were both murdered, and their small son Michael was hidden in Paris. Four generations now stand below them in Israel: Michael, his children, and his grandchildren.
+- **Story:** none
 
 ## Wolf Eidelstein  ·  `wolfeid`
 
