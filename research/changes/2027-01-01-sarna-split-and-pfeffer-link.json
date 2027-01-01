@@ -1,0 +1,55 @@
+{
+  "from": "Research chat — Nesenoff & Weiss cemetery work: Find a Grave, United Hebrew Cemetery, Staten Island (Independent Drobiner Benevolent Society plot)",
+  "date": "2027-01-01",
+  "summary": "Splits the record 'Harry & Shoshana Sarna', which is two people stored as one and was my error when the data was first compiled, into Harry Sarna and a new record for his wife Shoshana. Also links Minnie Kalisky Pfeffer to her probable father Shaya Mordecai Kalisky, which both their stories already assert but no parent link records.",
+
+  "update_people": [
+    {
+      "id": "n_harrysarna",
+      "set": {
+        "n": "Harry Sarna",
+        "s": "Harry Sarna",
+        "f": "Harry",
+        "x": "m",
+        "dt": "October 1, 2018",
+        "dy": 2018,
+        "aka": ""
+      },
+      "append_bio": "Buried in the Drobiner society plot at United Hebrew Cemetery, Staten Island — block 104, row 4, grave 26, with Shoshana beside him in grave 25.",
+      "add_sources": [["Find a Grave, United Hebrew Cemetery, Staten Island — Independent Drobiner Benevolent Society, block 104, row 4, grave 26", "https://www.findagrave.com/cemetery/66574/memorial-search?lastName=Sarna"]],
+      "why": "This record currently holds two people: the name reads 'Harry & Shoshana Sarna' and the death date reads '2018 and 2006'. They are separate burials in adjacent graves. Find a Grave lists Harry Sarna, died 1 October 2018, block 104 row 4 grave 26, and Shoshana Sarna, died 30 May 2006, grave 25. This update narrows the record to Harry; Shoshana is added below as his wife. The mistake was mine when I first compiled this line, so the correction is owed. NOTE FOR THE OWNER: the first paragraph of the existing story still says 'graves 26 and 25' as though of one person — it should be trimmed to grave 26, since the appended line now carries both. The 'Open question' marker should stay: which Sarnas these are is still unknown."
+    },
+    {
+      "id": "n_minniepfeffer",
+      "set": { "par": ["n_shayamordecai"] },
+      "why": "Her own story and Shaya Mordecai's both already say she is his daughter Mindel — the chart gives him a daughter Mindel married to a Faffer, and Minnie Kalisky Pfeffer lies in the same Drobiner plot. But no parent link is recorded, so she sits unattached to the tree. Adding the link makes the site agree with what its own two stories say. Her 'Probable link' marker should stay: the identification rests on the chart plus the name match, not on a document naming her father."
+    }
+  ],
+
+  "add_people": [
+    {
+      "ref": "shoshana_sarna",
+      "n": "Shoshana Sarna",
+      "s": "Shoshana Sarna",
+      "f": "Shoshana",
+      "x": "f",
+      "sd": ["n"],
+      "sp": ["n_harrysarna"],
+      "dt": "May 30, 2006",
+      "dy": 2006,
+      "pl": "New York",
+      "lv": 0,
+      "k": 0,
+      "bio": "Buried in the Independent Drobiner Benevolent Society plot at United Hebrew Cemetery, Staten Island — block 104, row 4, grave 25, beside Harry in grave 26. That is the same block as the wall of plaques commemorating the Jews of Drobin.\n\nNothing is known of her beyond the burial record: no birth year, no maiden name, and no evidence yet of how this Sarna couple connects to the rest of the family. Esther Kalisky married a Favel Sarna and Miriam Kalisky married a Morris Sarna, so Harry may be a son of one of those couples, but that is a guess and is recorded here as one.",
+      "src": [["Find a Grave, United Hebrew Cemetery, Staten Island — Independent Drobiner Benevolent Society, block 104, row 4, grave 25", "https://www.findagrave.com/cemetery/66574/memorial-search?lastName=Sarna"]],
+      "sure": "Open question",
+      "why": "She was previously folded into the 'Harry & Shoshana Sarna' record rather than existing as a person. Burial in the Drobiner society plot establishes Drobin origin; it does not establish her place in this family, so she is marked as an open question."
+    }
+  ],
+
+  "notes": [
+    "No new pictures in this batch. Neither Sarna memorial on Find a Grave carries a gravestone photograph, so the burials are documented by plot record only.",
+    "Still unfound after searching: Esther Kalisky and her husband Favel Sarna. Esther is the one child of Menakhem Mendel and Dvora with no grave located. Neither appears in the Drobiner plot at United Hebrew, where her sister Miriam and brother Harry both lie, nor under Sarna at Cedar Park, Paramus, where her sister Sarah lies. Worth flagging as an open question on her profile if it is not already.",
+    "A lead I could not close, recorded so it is not lost: Yad Vashem holds 52 people surnamed Weichenberg, nearly all of Warsaw, among them a Szaja and a Reisel. Those echo this family's Shaya Mordecai and Sara Reisel, but there is no Drobin anchor tying the Warsaw Weichenbergs to ours and the given names are common. Not proposed as a link — noted only as something someone with Warsaw records might test."
+  ]
+}
