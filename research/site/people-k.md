@@ -1,4 +1,4 @@
-# People: Klipstein line (170)
+# People: Klipstein line (172)
 
 Every person filed under this family line, oldest first, exactly as the site holds them. Side: Wajsbort & Newman.
 
@@ -368,7 +368,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born October 16, 1862; Died August 8, 1927; Places Tarnów and Kraków; Family line Klipstein
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Married:** Eidel Bibelmann (`eidel`)
-- **Children:** Jochwet Kornhauser (`jochwet`), Wolf Hirsch Bibelmann (`wolfb`), Hendel Bogler (`hendel`), Paulina Frei (`paulina`)
+- **Children:** Jochwet Kornhauser (`jochwet`), Wolf Hirsch Bibelmann (`wolfb`), Hendel Bogler (`hendel`), Paulina Frei (`paulina`), Chaja Doba Bibelmann (`chajadoba`), Eidel Bibelmann (`eidelb06`)
 - **Parents:** none recorded
 - **Sources:** Hirschberg family of Kraków <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>
 - **Story:** none
@@ -411,9 +411,12 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Markus Hirschberg (`markus`), Baila Gitl Hirschberg (`baila`)
 - **Married:** Noe Bibelmann (`noe`)
-- **Children:** Jochwet Kornhauser (`jochwet`), Wolf Hirsch Bibelmann (`wolfb`), Hendel Bogler (`hendel`), Paulina Frei (`paulina`)
+- **Children:** Jochwet Kornhauser (`jochwet`), Wolf Hirsch Bibelmann (`wolfb`), Hendel Bogler (`hendel`), Paulina Frei (`paulina`), Chaja Doba Bibelmann (`chajadoba`), Eidel Bibelmann (`eidelb06`)
 - **Sources:** Hirschberg family of Kraków <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>
-- **Story:** none
+
+**Story:**
+
+> She had six children in all, between 1888 and 1906. Four grew up — Jochwet, Wolf Hirsch, Hendel and Paulina — and two did not: Chaja Doba, who lived eight months in 1892 and 1893, and a last daughter born on June 3, 1906, four days before Eidel herself died, who lived nineteen days. The two infants are added to this site in this batch.
 
 ## Liebe Keile Rickel  ·  `liebe`
 
@@ -698,6 +701,20 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > The MyHeritage tree lists a sister Mania, married to Max Freid. She may be Malka.
 
+## Chaja Doba Bibelmann  ·  `chajadoba`
+
+- **Card on the tree:** name "Chaja Doba Bibelmann"; 1892–1893; initials only, no portrait
+- **Facts:** Born July 11, 1892; Died March 9, 1893; Places Kraków; Family line Klipstein
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Noe Bibelmann (`noe`), Eidel Bibelmann (`eidel`)
+- **Sources:** Hirschberg family of Kraków, the Bibelmann children of Noe and Eidel <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>
+
+**Story:**
+
+> The third child of Noe Bibelmann and Eidel, born in Kraków on July 11, 1892 and dead there on March 9, 1893, eight months old.
+>
+> Nothing else about her is recorded. Her birth is act 483 of 1892 in the Kraków Jewish register and her death act 101 of 1893, so both entries exist and can be ordered and read.
+
 ## Frania Klipstein  ·  `frania`
 
 - **Card on the tree:** name "Frania Klipstein"; 1892–1935; initials only, no portrait
@@ -756,7 +773,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Lazar Klipstein (`leon`), Rosa Klipstein (`rosa`)
 - **Married:** Frania Klipstein (`frania`), Rozalia Klipstein (`rozalia`)
 - **Children:** Jerzy Brauner Klipstein (`jerzy`), Asher Klipstein (`asher`), Daniela Klipstein (`danuta`)
-- **Sources:** Schindler's list, April 18, 1945 <https://kehilalinks.jewishgen.org/krakow/kra_schindler.htm>; Hirschberg family of Kraków <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>; Neuman Family tree on MyHeritage; BillionGraves; JRI-Poland index, Bochnia births, marriages and deaths (Kraków province) <https://legacy.jri-poland.org/>
+- **Sources:** Schindler's list, April 18, 1945 <https://kehilalinks.jewishgen.org/krakow/kra_schindler.htm>; Hirschberg family of Kraków <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>; Neuman Family tree on MyHeritage; BillionGraves; JRI-Poland index, Bochnia births, marriages and deaths (Kraków province) <https://legacy.jri-poland.org/>; Hirschberg family of Kraków, the Klipstein children of Lazar and Rosa <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>
 
 **Story:**
 
@@ -765,6 +782,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > His birth is act 38 of 1895 in the Bochnia register, parents given as Leon and Roza Hirschberger.
 >
 > His own marriage banns were posted at Bochnia in 1922, act 1022, with his parents given as Leon and Rosa Hirschberg.
+>
+> Both his marriages have dates in the Kraków records: he married Frania Dresner on January 7, 1923, and Rozalia Brauner on May 10, 1936, the year after Frania died.
 
 ## Rozalia Klipstein  ·  `rozalia`
 
@@ -1061,6 +1080,23 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > Her dates come from Marcus’s memorial, which carries her as Miriam Klipstein, 1905 to 1973. We had no death year for her at all. She died twenty-one years before him.
 
+## Eidel Bibelmann  ·  `eidelb06`
+
+- **Card on the tree:** name "Eidel Bibelmann"; 1906–1906; initials only, no portrait; marker "Probable link"
+- **Profile heading:** tags: Probable link
+- **Facts:** Born June 3, 1906; Died June 22, 1906; Places Kraków; Family line Klipstein
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Noe Bibelmann (`noe`), Eidel Bibelmann (`eidel`)
+- **Sources:** Hirschberg family of Kraków, the Bibelmann children of Noe and Eidel <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Hirschberg.html>
+
+**Story:**
+
+> The last child of Noe Bibelmann and Eidel, born in Kraków on June 3, 1906 and dead there on June 22, nineteen days old.
+>
+> Her mother died on June 7, 1906, four days after this birth. The register entries say only that, and this page says only that: an index gives dates, not causes, and what happened in that house in June 1906 is not written down anywhere we have found.
+>
+> She is recorded under the same name as her mother. Whether she was named at birth, named after her mother in the days between the two deaths, or whether the index has simply carried the mother's name into the child's line, cannot be told from an index. Her birth is act 401 of 1906 and her death act 283; her mother's death is act 251 of the same year.
+
 ## Schmerl Rotlewi  ·  `schmerl`
 
 - **Card on the tree:** name "Schmerl Rotlewi"; 1907–?; initials only, no portrait; memorial mark
@@ -1230,7 +1266,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 - **Card on the tree:** name "Daniela Klipstein"; 1926–1944; portrait https://raw.githubusercontent.com/cgi-girls/family-history/main/faces/f-danuta.jpg; memorial mark
 - **Profile heading:** full name line "Daniela (Danuta) Klipstein"; tags: Murdered in the Holocaust
-- **Facts:** Born 1926; Died July 31, 1944; Places Kraków; Family line Klipstein
+- **Facts:** Born February 19, 1926; Died July 31, 1944; Places Kraków; Family line Klipstein
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Izak Dawid Klipstein (`izak`), Frania Klipstein (`frania`)
 - **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-danuta.jpg · title "Daniela (Danuta) Klipstein" · caption "Daniela (Danuta) Klipstein" · no credit line
@@ -1836,7 +1872,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Married:** Ryfka Klipstein (`ryfkak`)
 - **Children:** Lazar Klipstein (`leon`), Salomon Klipstein (`salomonk`), Sara Klipstein (`sarak`)
 - **Parents:** none recorded
-- **Sources:** MyHeritage trees of relatives, December 2026 <https://www.myheritage.com/>; Geni World Family Tree <https://www.geni.com/>; Voice message from Jason Kwalwasser, December 2026; JRI-Poland index, Bochnia births, marriages and deaths (Kraków province) <https://legacy.jri-poland.org/>
+- **Sources:** MyHeritage trees of relatives, December 2026 <https://www.myheritage.com/>; Geni World Family Tree <https://www.geni.com/>; Voice message from Jason Kwalwasser, December 2026; JRI-Poland index, Bochnia births, marriages and deaths (Kraków province) <https://legacy.jri-poland.org/>; Hirschberg family of Kraków, Korngold family, the marriage of Leie Korngold and Mojzesz Klipstein <https://ics.uci.edu/~dhirschb/genealogy/Krakow/Families/Korngold.html>; Kraków expanded vital records, births 1888–1889, act 278 (Mina Klipstein) <https://kehilalinks.jewishgen.org/Krakow/births/evr_births1888-1889.htm>
 
 **Story:**
 
@@ -1845,6 +1881,10 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > He had a brother, also of Bochnia, whose grandson Bernard Stone was born in Germany and settled in New York. The brother’s name has not come down to us yet. Finding it would join the two halves of the family that met again in Washington Heights.
 >
 > The Bochnia register records a daughter Sara, who died in 1878 at three months, parents written Moses and Rifke — the only entry of his own household yet found.
+>
+> A warning for anyone searching the Kraków registers for him. They hold a second Mojzesz Klipstein, and he is not this man: born in Tarnów in December 1861, married in Kraków on July 7, 1887 to Leie Korngold, with daughters Mina, born May 14, 1888, and Rachel or Rozalia, born July 10, 1892 at Podgórze. Our Mojzesz was already a father by 1869 and cannot have been born in 1861. The two must be kept apart.
+>
+> The resemblance runs deeper than the name, which is why it is written down here. Relatives' trees give our Mojzesz a wife Ryfka née Korngut; the Kraków man's wife was a Korngold. Both surnames are genuinely indexed at Bochnia, so one is not simply a misreading of the other, and nothing found so far shows whether the trees took Korngut from a record of this family or from the other household. The Ryfka is on firmer ground than the Korngut: a Bochnia register entry for a daughter Sara who died in 1878 writes the parents as Moses and Rifke, with no surname for her.
 
 ## Mordechai Klipstein  ·  `mordechaik`
 
@@ -1860,6 +1900,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > A tenth child of Lazar and Rosa, named in two relatives’ trees. Nothing else is known of him yet.
 >
 > He is on firmer ground than before. The note above called him a tenth child named in two relatives’ trees; the match page shows מרדכי among Lazar and Rosa’s children in the family’s own tree and in six others besides. He is still marked probable, because those trees may all descend from one another rather than from a record, but he is no longer a name standing on its own.
+>
+> One more place he is not. The Kraków genealogy database, which carries this family in detail, lists five children of Lazar and Rosa — Izak Dawid, Sinai, Josef, Wolf and Helena — and no Mordechai. That proves very little on its own: the site has nine children for this couple from other sources, so the database's list is plainly partial and its silence is not evidence against him. It is noted only so that the next person who looks there does not read the absence as a finding.
 
 ## Natalie Myerson  ·  `nataliemy`
 

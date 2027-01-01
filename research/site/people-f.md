@@ -1,4 +1,4 @@
-# People: Friedlander line (127)
+# People: Friedlander line (144)
 
 Every person filed under this family line, oldest first, exactly as the site holds them. Side: Wajsbort & Newman.
 
@@ -321,7 +321,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Yerachmiel Friedlander (`yer`), Leah Friedlander (`leahp`)
 - **Married:** Malka Friedlander (`malkal`)
-- **Children:** Josef Moskop (`josefm`), Frieda Yehudit Tyerstein (`frieda`), Sarah Devorah Laneil (`sarahl`), Mala Mindel Friedlander (`malaf`), Sinai Friedlander (`sinais`), Moshe Friedlander (`moshefn`), Rachel Friedlander (`rachelfn`)
+- **Children:** Josef Moskop (`josefm`), Frieda Yehudit Tyerstein (`frieda`), Sarah Devorah Laneil (`sarahl`), Mala Mindel Friedlander (`malaf`), Sinai Friedlander (`sinais`), Moshe Friedlander (`moshefn`), Rachel Friedlander (`rachelfn`), Yosef Friedlander (`yoseffr`)
 - **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-shabtai.jpg · title "Shabtai Friedlander" · caption "Shabtai Friedlander of Tomaszów Lubelski" · no credit line
 - **Sources:** Yad Vashem: Shabtai Friedlander <https://collections.yadvashem.org/en/names/13555812>; Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; MyHeritage export, December 28, 2026; Yad Vashem photo archive <https://collections.yadvashem.org/>
 
@@ -337,17 +337,19 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Profile heading:** full name line "Malka Friedlander, née Laneil"; tags: Murdered in the Holocaust
 - **Facts:** Born 1875; Died October 13, 1942; Places Tomaszów Lubelski; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Shimon Aryeh Laneil (`shimonaryel`), Zlata Laneil (`zlatalaneil`)
 - **Married:** Shabtai Friedlander (`shabtai`)
-- **Children:** Josef Moskop (`josefm`), Frieda Yehudit Tyerstein (`frieda`), Sarah Devorah Laneil (`sarahl`), Mala Mindel Friedlander (`malaf`), Sinai Friedlander (`sinais`), Moshe Friedlander (`moshefn`), Rachel Friedlander (`rachelfn`)
-- **Parents:** none recorded
+- **Children:** Josef Moskop (`josefm`), Frieda Yehudit Tyerstein (`frieda`), Sarah Devorah Laneil (`sarahl`), Mala Mindel Friedlander (`malaf`), Sinai Friedlander (`sinais`), Moshe Friedlander (`moshefn`), Rachel Friedlander (`rachelfn`), Yosef Friedlander (`yoseffr`)
 - **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-malka.jpg · title "Malka Friedlander" · caption "Malka Friedlander, née Laneil" · no credit line
-- **Sources:** Yad Vashem: Malka Fridlender <https://collections.yadvashem.org/en/names/15013134>; Faces for Names: Malka Friedlender <https://facesfornames.com/person/100527570>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Yad Vashem photo archive <https://collections.yadvashem.org/>
+- **Sources:** Yad Vashem: Malka Fridlender <https://collections.yadvashem.org/en/names/15013134>; Faces for Names: Malka Friedlender <https://facesfornames.com/person/100527570>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Yad Vashem photo archive <https://collections.yadvashem.org/>; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
 
 **Story:**
 
 > Murdered in Bełżec. Her parents were Aryeh Shimon and Zlata Laneil.
 >
 > Her photograph sits in the Yad Vashem archive beside her husband’s — their file numbers run consecutively, 14216142 and 14216143, so the two prints were given in together by whoever remembered them. Hers is the coarser copy of the two, a halftone taken off a printed page: an elderly woman in a dark dress and a white collar, looking straight out. Between them the couple now have faces on this site, which until today neither did.
+>
+> Her father is now named by two separate books. The 1972 necrology has “Friedlander Malka bat Shimon Aryeh Laneil, his wife”, and the older register has her as Malka, father Shimon Arieh, maiden name Laniel, wife of Shabtai. Her husband's own memorial page calls her “Malka bar R’ Shimon Ary’ Laneil, killed in Bełżec”.
 
 ## Pesia Telca Friedlander  ·  `pesiat`
 
@@ -368,11 +370,13 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born about 1880; Died about 1942; Places Warsaw; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Yerachmiel Friedlander (`yer`), Leah Friedlander (`leahp`)
-- **Sources:** Geni: Idesa Frydlender <https://www.geni.com/people/Idesa-Frydlender/6000000188225209898>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Neuman Family tree on MyHeritage; MyHeritage export, December 28, 2026
+- **Sources:** Geni: Idesa Frydlender <https://www.geni.com/people/Idesa-Frydlender/6000000188225209898>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Neuman Family tree on MyHeritage; MyHeritage export, December 28, 2026; Tomaszów memorial book (1972), memorial pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>
 
 **Story:**
 
 > Had a butter business in Warsaw. He kept a grocery.
+>
+> His niece Mal'ya Mindl, Shabtai's eldest daughter, came to Warsaw as a young girl and worked with him there before the illness that killed her.
 
 ## Sarah Leah Brand  ·  `sarahe`
 
@@ -514,11 +518,13 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born 1896; Died March 31, 1917; Places Tomaszów Lubelski; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Shabtai Friedlander (`shabtai`), Malka Friedlander (`malkal`)
-- **Sources:** Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Neuman Family tree on MyHeritage
+- **Sources:** Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Neuman Family tree on MyHeritage; Tomaszów memorial book (1972), memorial pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>
 
 **Story:**
 
 > Died of tuberculosis at 21.
+>
+> Her memorial page says she went to Warsaw as a young girl and worked there with her uncle Moshe, and that she died of tuberculosis at twenty-one in the Tomaszów hospital.
 
 ## Avraham Elbaum  ·  `avrahame`
 
@@ -605,15 +611,18 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born 1909; Died October 23, 1941; Places Tomaszów Lubelski; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Shabtai Friedlander (`shabtai`), Malka Friedlander (`malkal`)
+- **Married:** Joseph Laneil (`joseflaneil`)
 - **Picture (document):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/d-sarahdevorah-yizkor.jpg · title "שרה דבורה, daughter of R’ Shabtai" · caption "A memorial-book notice in Yiddish with her portrait set into it: she fled the Germans to Rawa Ruska, married Yosef Lanail there, and both were killed there. Signed by her sister Rachel and her brothers Yosef and Moshe." · no credit line
 - **Picture (photograph):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/p-sarahl.jpg · title "Sarah Devorah Laneil" · caption "Sarah Devorah Laneil, née Friedlander" · no credit line
-- **Sources:** Yad Vashem: Sarah Devora Lanail <https://collections.yadvashem.org/en/names/13450654>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Yad Vashem photo archive <https://collections.yadvashem.org/>
+- **Sources:** Yad Vashem: Sarah Devora Lanail <https://collections.yadvashem.org/en/names/13450654>; Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Yad Vashem photo archive <https://collections.yadvashem.org/>; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail) <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
 
 **Story:**
 
 > Fled to Rawa Ruska, where she and her husband Joseph Laneil were murdered.
 >
 > Two things came up under her name. The first is a clear studio portrait — a young woman with dark waved hair and a wide round collar, looking slightly to one side. The second is a page from a memorial book, headed שרה דבורה בת ר׳ שבתי פרידלענדער, with the same portrait set into the Yiddish text. It says she fled the Germans to Rawa Ruska, married Yosef Lanail there, and that both of them were killed there. It is signed by those who were left: her sister Rachel and her children, her brother Yosef and his family, her brother Moshe and his family. Everything in it matches what this site already had, which is the point — the account we were working from and the notice her own family printed agree, down to the town and the husband’s name.
+>
+> Her husband is in both registers under his own name. The 1972 necrology has “Laneil Joseph Ben Meir (Rawa Ruska)” immediately before her own entry, and the older register gives him as Yosef, son of Meir, died in Rawa Ruska. He is added to the site with this batch.
 
 ## Moshe Handelsman  ·  `mosheh`
 
@@ -1013,6 +1022,50 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > Azriel Elbaum, his grandson, was born four years after he died.
 
+## Baila Friedlander  ·  `bailafr`
+
+- **Card on the tree:** name "Baila Friedlander"; no dates; initials only, no portrait; memorial mark; marker "Probable link"
+- **Profile heading:** tags: Murdered in the Holocaust, Probable link
+- **Facts:** Places Lubycza; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Sinai Friedlander (`sinaib`)
+- **Parents:** none recorded
+- **Sources:** Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> Both Tomaszów martyr registers list a Baila Friedlander who died at Lubycza, entered directly after Sinai ben Yerachmiel of the same place and directly before a Fraida, daughter of Sinai. The books say nothing of how the three were related. The order and the shared place make it likely she was his wife.
+
+## Balt’cheh Putter  ·  `baltchehput`
+
+- **Card on the tree:** name "Balt’cheh Putter"; living (no dates shown); initials only, no portrait; marker "Open question"
+- **Profile heading:** tags: Open question
+- **Facts:** Places Tomaszów Lubelski, then Lakewood, New Jersey; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Shmuel Putter (`shmuelp`), Chaya Putter (`chayaput`)
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
+
+**Story:**
+
+> A daughter of Shmuel and Chaya Putter. She survived the war. When the memorial book was printed in 1972 she was living in Lakewood, New Jersey, with her husband, who is not named there.
+>
+> Nothing further is recorded here. Whether she is still alive is not known, and this page keeps to her name, her place and her parents for that reason.
+
+## Baylah Shapiro  ·  `baylahput`
+
+- **Card on the tree:** name "Baylah Shapiro"; no dates; initials only, no portrait; memorial mark; marker "Probable link"
+- **Profile heading:** full name line "Baylah Shapiro, née Putter"; second line "Known in the town as Baylah Putter"; tags: Murdered in the Holocaust, Probable link
+- **Facts:** Died Murdered in the Holocaust; Places Tomaszów Lubelski; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Yossl Putter (`yossl`)
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
+
+**Story:**
+
+> A sister of Shmuel Putter. The memorial book says she was called Baylah Putter in the town although her married name was Shapiro, and that she was murdered. Her husband is not named.
+>
+> Her only son, Yoss’l, moved to Lemberg with his whole family. She had daughters too: the book names three of her sons-in-law, R’ Sholom Zilberman, R’ Yekhezkiel Hochman and Rabbi Sholom Joseph Engelsberg. She is placed here as Yoss’l’s daughter rather than R’ Sinai’s because of how one sentence of the book reads, and that sentence can be read the other way.
+
 ## Bracha Friedlander  ·  `brachaf`
 
 - **Card on the tree:** name "Bracha Friedlander"; living (no dates shown); initials only, no portrait
@@ -1052,6 +1105,22 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Sources:** Berri’s family tree on MyHeritage
 - **Story:** none
 
+## Chava Friedlander  ·  `chavafr`
+
+- **Card on the tree:** name "Chava Friedlander"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** tags: Murdered in the Holocaust
+- **Facts:** Places Tomaszów Lubelski, then Tyszowce; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Sinai Friedlander (`sinais`)
+- **Parents:** none recorded
+- **Sources:** Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>
+
+**Story:**
+
+> Sinai Friedlander's wife. Both Tomaszów martyr registers enter her immediately after him: the older book as Chava, husband's name Sinai, died at Tyszowce in Poland, and the 1972 necrology as “Friedlander Chava his wife, and a girl”, with the Hebrew date 2 Cheshvan 5703, which is 13 October 1942.
+>
+> She and her small daughter were killed in Poland, at Tyszowce, about thirty kilometres north of Tomaszów, while Sinai himself had already died in Soviet Kazakhstan a year before. The daughter's name is not given in either book. The older register has her as an entry with no first name at all: a girl, daughter of Sinai, died at Tyszowce. She is not added to this site as a person, because a person needs a name, but she should not be forgotten either.
+
 ## Chava Rachel Grosman  ·  `chavae`
 
 - **Card on the tree:** name "Chava Rachel Grosman"; no dates; initials only, no portrait; memorial mark
@@ -1080,6 +1149,23 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > Lejzor was a small boy when she died. Szymon then married Etla Libel.
 
+## Chaya Putter  ·  `chayaput`
+
+- **Card on the tree:** name "Chaya Putter"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** tags: Murdered in the Holocaust
+- **Facts:** Died Murdered in the Holocaust; Places Tomaszów Lubelski, then Lwów; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Shmuel Putter (`shmuelp`)
+- **Children:** Yehoshua Putter (`yehoshuaput`), Joseph Putter (`josefput`), Hirsch’l Putter (`hirschlput`), Balt’cheh Putter (`baltchehput`)
+- **Parents:** none recorded
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> The memorial book calls her a good-hearted, genteel soul. It says her father was a brother-in-law of Rabbi David Halberstam of Chrzanów, a son of R’ Chaim of Sanz — a connection by marriage, not by descent, and her own father is not named there.
+>
+> She was murdered at Lemberg with her husband and with their sons Yehoshua and Joseph. Neither register gives a date. Her maiden name is not known.
+
 ## Chezkil Brand  ·  `brchezkil`
 
 - **Card on the tree:** name "Chezkil Brand"; no dates; initials only, no portrait
@@ -1092,13 +1178,18 @@ Every person filed under this family line, oldest first, exactly as the site hol
 ## David Tyerstein  ·  `davidt`
 
 - **Card on the tree:** name "David Tyerstein"; no dates; initials only, no portrait
-- **Facts:** Places Tomaszów Lubelski; Family line Friedlander
+- **Facts:** Places Tomaszów Lubelski, Rawa Ruska, then Samarkand; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Married:** Frieda Yehudit Tyerstein (`frieda`)
 - **Children:** Rezl Alte Tyerstein (`rezlt`), Shlomo Elazar Tyerstein (`shlomot`), Zlata Tyerstein (`zlatat`)
 - **Parents:** none recorded
-- **Sources:** Yad Vashem: Shlomo Elazar Teierstein <https://collections.yadvashem.org/en/names/984488>
-- **Story:** none
+- **Sources:** Yad Vashem: Shlomo Elazar Teierstein <https://collections.yadvashem.org/en/names/984488>; Tomaszów memorial book (1972), memorial pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>
+
+**Story:**
+
+> What became of him is in the memorial page his wife's family wrote for Frieda in the Tomaszów book. He fled to Rawa Ruska, was sent from there to the forests of Siberia, and died alone in Samarkand. Frieda stayed behind in Tomaszów with the two children. The 1972 necrology files him among the martyrs with the one word “Russia” beside his name, which is the same story in shorter form.
+>
+> So the household died in two places: the father in Soviet Central Asia, the mother and children in Bełżec.
 
 ## Etla Libel  ·  `etlalib`
 
@@ -1111,6 +1202,19 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** none recorded
 - **Sources:** Elbaum trees of relatives on MyHeritage and Geni
 - **Story:** none
+
+## Fraida Friedlander  ·  `fraidafr`
+
+- **Card on the tree:** name "Fraida Friedlander"; no dates; initials only, no portrait; memorial mark; marker "Probable link"
+- **Profile heading:** tags: Murdered in the Holocaust, Probable link
+- **Facts:** Places Lubycza; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Sinai Friedlander (`sinaib`)
+- **Sources:** Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> Entered in both Tomaszów martyr registers as Fraida, daughter of Sinai, who died at Lubycza. The Sinai she is placed beside in the lists is Sinai ben Yerachmiel of Lubycza, so she was most likely his daughter.
 
 ## Hadassa Elboym  ·  `hadassak`
 
@@ -1132,6 +1236,34 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Avraham Elbaum (`avrahame`), Lea Rachel Elboym (`leare`)
 - **Sources:** MyHeritage trees of relatives, December 2026 <https://www.myheritage.com/>; Geni World Family Tree <https://www.geni.com/>
 - **Story:** none
+
+## Helya Putter  ·  `helyaput`
+
+- **Card on the tree:** name "Helya Putter"; no dates; initials only, no portrait; memorial mark; marker "Probable link"
+- **Profile heading:** tags: Murdered in the Holocaust, Probable link
+- **Facts:** Died Murdered in the Holocaust; Places Lwów; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Yehoshua Putter (`yehoshuaput`)
+- **Parents:** none recorded
+- **Sources:** Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> Both martyr registers carry her in the Putter family’s Lemberg block, immediately after Yehoshua, with two children who are not named. Neither register says whose wife she was. The memorial book says Yehoshua was executed with his wife and child but does not name her, so the link between the two rests on where her name stands in the list rather than on anything written. Her maiden name is not known.
+>
+> The two sources also differ on the children: the registers say two, the chapter says one.
+
+## Hirsch’l Putter  ·  `hirschlput`
+
+- **Card on the tree:** name "Hirsch’l Putter"; no dates; initials only, no portrait
+- **Facts:** Places Tomaszów Lubelski, then Israel; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Shmuel Putter (`shmuelp`), Chaya Putter (`chayaput`)
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
+
+**Story:**
+
+> The eldest son of Shmuel and Chaya Putter. He learned with the Rebbe of Cieszanów and went to Israel with his family, where the memorial book has him settled. He was no longer alive when the book was printed in 1972. No dates are known, and neither martyr register carries him, which fits a man who was out of Poland.
 
 ## Idis Brand  ·  `bridis`
 
@@ -1172,6 +1304,46 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Sources:** Geni: Idesa Frydlender <https://www.geni.com/people/Idesa-Frydlender/6000000188225209898>
 - **Story:** none
 
+## Joseph Laneil  ·  `joseflaneil`
+
+- **Card on the tree:** name "Joseph Laneil"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** full name line "Joseph (Yosef) Laneil"; tags: Murdered in the Holocaust
+- **Facts:** Places Tomaszów Lubelski, then Rawa Ruska; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Sarah Devorah Laneil (`sarahl`)
+- **Parents:** none recorded
+- **Sources:** Tomaszów memorial book (1972), memorial pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail) <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> He married Sarah Devorah Friedlander at Rawa Ruska, where she had fled from the Germans, and both of them were killed there. Her memorial page in the Tomaszów book tells it that way. The martyr registers enter him separately, as Yosef son of Meir Lanail, died at Rawa Ruska — the only Laneil in either register with that place beside his name apart from Sarah Devorah herself.
+
+## Joseph Putter  ·  `josefbsinai`
+
+- **Card on the tree:** name "Joseph Putter"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** full name line "Joseph Putter, son of Sinai"; tags: Murdered in the Holocaust
+- **Facts:** Died Murdered in the Holocaust; Places Lwów; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Sinai Putter (`sinaiput2`), Sarah Putter (`sarahput`)
+- **Sources:** Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> One of the two children of Sinai and Sarah Putter, shot with his parents at Lemberg. The memorial book speaks of the two children without naming them; the martyr registers name them. His age is not recorded. Both registers name him in the Lemberg block and neither gives a date.
+
+## Joseph Putter  ·  `josefput`
+
+- **Card on the tree:** name "Joseph Putter"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** tags: Murdered in the Holocaust
+- **Facts:** Died Murdered in the Holocaust; Places Tomaszów Lubelski, then Lwów; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Shmuel Putter (`shmuelp`), Chaya Putter (`chayaput`)
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> A son of Shmuel and Chaya Putter, murdered at Lemberg with his parents and his brother Yehoshua. He was very likely named for his grandfather Yoss’l. Both registers name him in the Lemberg block and neither gives a date.
+
 ## Kalonymus  ·  `kalonymus`
 
 - **Card on the tree:** name "Kalonymus"; ?–1769; initials only, no portrait; marker "Probable link"
@@ -1189,11 +1361,14 @@ Every person filed under this family line, oldest first, exactly as the site hol
 ## Leibush Friedlander  ·  `leibush`
 
 - **Card on the tree:** name "Leibush Friedlander"; no dates; initials only, no portrait
-- **Facts:** Places Tomaszów Lubelski; Family line Friedlander
+- **Facts:** Places Tomaszów Lubelski, then New York; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Yerachmiel Friedlander (`yer`), Leah Friedlander (`leahp`)
-- **Sources:** Geni: Idesa Frydlender <https://www.geni.com/people/Idesa-Frydlender/6000000188225209898>; Wajsbort tree on MyHeritage
-- **Story:** none
+- **Sources:** Geni: Idesa Frydlender <https://www.geni.com/people/Idesa-Frydlender/6000000188225209898>; Wajsbort tree on MyHeritage; Moshe Friedlander, “My Father, R’ Shabtai”, Tomaszów memorial book pages 317 to 321 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
+
+**Story:**
+
+> He went to America. His nephew Moshe, writing about his father Shabtai in the memorial book, mentions a letter his father sent “to his brother Leibusz ע״ה in New York” — which places him there, and, from the ע״ה beside his name, has him dead by the time the chapter was written.
 
 ## Machla Elbaum  ·  `machlae`
 
@@ -1210,13 +1385,15 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Places Tomaszów Lubelski; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Married:** R’ Sinai Putter (`sinaip`)
-- **Children:** Leah Friedlander (`leahp`), Yossl Putter (`yossl`)
+- **Children:** Leah Friedlander (`leahp`), Yossl Putter (`yossl`), R’ Mendl Putter (`mendlput`)
 - **Parents:** none recorded
-- **Sources:** Family papers; Neuman Family tree on MyHeritage
+- **Sources:** Family papers; Neuman Family tree on MyHeritage; Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
 
 **Story:**
 
 > The family papers say Mala Mindel was named after her great-grandmother Mala Putter. That fits Sinai’s wife. The MyHeritage tree also names Sinai and Mala as Leah’s parents.
+>
+> Something worth setting beside the family papers’ claim that Mala Mindel was named for her. The name runs through the Putter descent again and again. The martyr registers carry a Malia Mindel, daughter of Sinai Putter, murdered at Lemberg; the memorial book names a Mal’ya Mindl who was the wife of R’ Sholom Zilberman and a granddaughter of this house; and the Friedlanders of Tomaszów named two more, Mala Mindel Friedlander, who died in 1917, and Mala Mindel Wajsbort. Four women of the name in four branches of one family is not proof of who the first Mala was, but it is the kind of pattern a shared namesake leaves.
 
 ## Mala Rechla Elbaum  ·  `malarech`
 
@@ -1228,6 +1405,19 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** none recorded
 - **Sources:** Elbaum trees of relatives on MyHeritage and Geni
 - **Story:** none
+
+## Malya Mindl Putter  ·  `malyamindlput`
+
+- **Card on the tree:** name "Malya Mindl Putter"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** tags: Murdered in the Holocaust
+- **Facts:** Died Murdered in the Holocaust; Places Lwów; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Sinai Putter (`sinaiput2`), Sarah Putter (`sarahput`)
+- **Sources:** Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> The other of the two children of Sinai and Sarah Putter, shot with her parents at Lemberg. She carried the name of the family’s great-grandmother, Mala Putter, as several girls in this family did. Her age is not recorded. Both registers name him in the Lemberg block and neither gives a date.
 
 ## Meir  ·  `meirg`
 
@@ -1318,8 +1508,11 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Places Tomaszów Lubelski, then Toronto; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Shabtai Friedlander (`shabtai`), Malka Friedlander (`malkal`)
-- **Sources:** Neuman Family tree on MyHeritage; MyHeritage export, December 28, 2026
-- **Story:** none
+- **Sources:** Neuman Family tree on MyHeritage; MyHeritage export, December 28, 2026; Tomaszów memorial book (1972), memorial pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>
+
+**Story:**
+
+> Toronto is confirmed by the family's own memorial pages. Three of them — for her father Shabtai and her mother Malka, for her sister Sarah Dvora and for her brother Sinai — are signed by “his daughter Rechil and her sons, Toronto”, alongside her brother Joseph in New York and her brother Moshe in Netanya. So she survived the war, reached Canada, and had sons.
 
 ## Rezl Alte Tyerstein  ·  `rezlt`
 
@@ -1360,19 +1553,36 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > The memorial book says that Yerachmiel’s mother was the Maharal’s daughter. The MyHeritage tree names Yerachmiel’s parents as Shabtai and Rochel. Together they give her name.
 
+## R’ Mendl Putter  ·  `mendlput`
+
+- **Card on the tree:** name "R’ Mendl Putter"; no dates; initials only, no portrait; memorial mark; marker "Probable link"
+- **Profile heading:** tags: Murdered in the Holocaust, Probable link
+- **Facts:** Died Murdered in the Holocaust; Places Tomaszów Lubelski, then Tarnogród; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** R’ Sinai Putter (`sinaip`), Mala Putter (`malap`)
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
+
+**Story:**
+
+> The youngest son of R’ Sinai Putter. He lived at Tarnogród, about forty kilometres west of Tomaszów, and the memorial book calls him a great scholar. He was murdered in the Holocaust. No dates are known, and he is not in either martyr register of Tomaszów, which is what you would expect of a man who died as a Tarnogród Jew.
+
 ## R’ Sinai Putter  ·  `sinaip`
 
 - **Card on the tree:** name "R’ Sinai Putter"; no dates; initials only, no portrait
 - **Facts:** Places Tomaszów Lubelski; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Married:** Mala Putter (`malap`)
-- **Children:** Leah Friedlander (`leahp`), Yossl Putter (`yossl`)
+- **Children:** Leah Friedlander (`leahp`), Yossl Putter (`yossl`), R’ Mendl Putter (`mendlput`)
 - **Parents:** none recorded
-- **Sources:** Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
+- **Sources:** Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
 
 **Story:**
 
 > A leader of the community and of its Chevra Kadisha. The memorial book calls the Kotzker Rebbe his uncle.
+>
+> The chapter written about him says he stood between the poor and the tax farmers, opposing the indirect taxes that fell hardest on them and keeping watch on what the butchers charged. The Rebbe of Belz would seat him beside himself at his tisch. So many families in the town named sons Sinai after him that the book makes a joke of it on the opening line of Pirkei Avot.
+>
+> Four of his children can be named from the book: Yoss’l, who had seven sons and a daughter; Leah, who married Yerachmiel Friedlander; R’ Mendl, the youngest, a scholar at Tarnogród; and, on one reading of the passage, Baylah. The book says others settled in various cities without naming them.
 
 ## Sam Brand  ·  `brsam`
 
@@ -1392,6 +1602,21 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Sources:** Melbourne Chevra Kadisha, monument photographs <https://www.mck.org.au/search>
 - **Story:** none
 
+## Sarah Putter  ·  `sarahput`
+
+- **Card on the tree:** name "Sarah Putter"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** tags: Murdered in the Holocaust
+- **Facts:** Died Murdered in the Holocaust; Places Lwów; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Sinai Putter (`sinaiput2`)
+- **Children:** Joseph Putter (`josefbsinai`), Malya Mindl Putter (`malyamindlput`)
+- **Parents:** none recorded
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> The wife of Sinai Putter, son of Yoss’l. The memorial book calls her Sarah’leh and says she was shot with her husband and their two children at Lemberg. Her maiden name is not known. Both registers name him in the Lemberg block and neither gives a date.
+
 ## Shabtai Friedlander  ·  `shabtaio`
 
 - **Card on the tree:** name "Shabtai Friedlander"; no dates; initials only, no portrait
@@ -1410,26 +1635,37 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 - **Card on the tree:** name "Shmuel Putter"; no dates; initials only, no portrait; memorial mark
 - **Profile heading:** tags: Murdered in the Holocaust
-- **Facts:** Died Murdered in the Holocaust; Places Tomaszów Lubelski; Family line Friedlander
+- **Facts:** Died Murdered in the Holocaust; Places Tomaszów Lubelski, then Lwów; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Yossl Putter (`yossl`)
-- **Sources:** Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
+- **Married:** Chaya Putter (`chayaput`)
+- **Children:** Yehoshua Putter (`yehoshuaput`), Joseph Putter (`josefput`), Hirsch’l Putter (`hirschlput`), Balt’cheh Putter (`baltchehput`)
+- **Sources:** Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
 
 **Story:**
 
 > Brought modern farm machinery to the region. He was murdered with his wife Chaya and sons Yehoshua and Joseph.
+>
+> The memorial book gives him a chapter of his own, written by his cousin Leah Moskop, née Friedlander. He kept a modern shop lit by gas, sold and imported machinery — Singer sewing machines and agricultural equipment — and ran a flour mill. He was one of the town’s three Dozors, the elected wardens of the Jewish community, and he founded a loan bank that carried the poorer storekeepers. In the first war the family left for Russia. Afterwards he rebuilt the firm in Lemberg, where he was known as the King of the Machines. The chapter also remembers that he arranged medical care for the ailing Rabbi Nachman Neuhaus.
+>
+> His wife was Chaya, and the book names four of their children: Hirsch’l, who settled in Israel, Yehoshua and Joseph, who were murdered with their parents, and a daughter, Balt’cheh, who survived. The killing was at Lemberg, not at Tomaszów: both martyr registers mark him and his household “Lemberg”, and the older of the two writes it out as Lwów.
 
 ## Sinai Friedlander  ·  `sinais`
 
 - **Card on the tree:** name "Sinai Friedlander"; ?–1941; initials only, no portrait
-- **Facts:** Died 2 Cheshvan 5702, October 1941; Places Tomaszów Lubelski; Family line Friedlander
+- **Facts:** Died 2 Cheshvan 5702, October 23, 1941; Places Tomaszów Lubelski, then Lenger, Kazakhstan; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Shabtai Friedlander (`shabtai`), Malka Friedlander (`malkal`)
-- **Sources:** Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; MyHeritage export, December 28, 2026
+- **Married:** Chava Friedlander (`chavafr`)
+- **Sources:** Tomaszów memorial book, pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>; MyHeritage export, December 28, 2026; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
 
 **Story:**
 
 > Deported to forced labor in the Soviet north. He died in Kazakhstan at 38. He froze to death after forced labor in the forest.
+>
+> Both Tomaszów martyr registers carry him. The 1972 necrology has “Friedlander Sinai ben Shabtai (Russia, 2 Heshvan 5702)”; the older book's register gives the same death as a civil date, 23 October 1941, in Russia. The two agree exactly: 2 Cheshvan 5702 is 23 October 1941. The memorial page his family wrote says he was sent to the Russian north for forced labour in the summer of 1940 and died at thirty-eight at Lenger, in the Chimkent oblast of Kazakhstan.
+>
+> The same registers show that he left a wife and a small daughter, neither of whom the family here had recorded. They are added to the site with this batch.
 
 ## Sinai Friedlander  ·  `sinaib`
 
@@ -1438,11 +1674,32 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Died Murdered in the Holocaust; Places Lubycza; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Yerachmiel Friedlander (`yer`), Leah Friedlander (`leahp`)
-- **Sources:** Geni: Idesa Frydlender <https://www.geni.com/people/Idesa-Frydlender/6000000188225209898>; Tomaszów list of martyrs <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+- **Married:** Baila Friedlander (`bailafr`)
+- **Children:** Fraida Friedlander (`fraidafr`)
+- **Sources:** Geni: Idesa Frydlender <https://www.geni.com/people/Idesa-Frydlender/6000000188225209898>; Tomaszów list of martyrs <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>; Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, pages 854 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
 
 **Story:**
 
 > The memorial book lists Sinai ben Yerachmiel, of Lubycza, among the martyrs.
+>
+> He was not alone at Lubycza. Both registers put two more Friedlanders there, directly after him: a Baila, and a Fraida described as a daughter of Sinai. Neither entry states how they were related to him, but their place, their order in the list and her patronymic make them very likely his wife and his daughter. Both are added to the site with this batch, marked as probable.
+
+## Sinai Putter  ·  `sinaiput2`
+
+- **Card on the tree:** name "Sinai Putter"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** full name line "Sinai Putter, son of Yoss’l"; tags: Murdered in the Holocaust
+- **Facts:** Died Murdered in the Holocaust; Places Tomaszów Lubelski, then Lwów; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Yossl Putter (`yossl`)
+- **Married:** Sarah Putter (`sarahput`)
+- **Children:** Joseph Putter (`josefbsinai`), Malya Mindl Putter (`malyamindlput`)
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> A brother of Shmuel Putter, and like him at Lemberg by the war. The memorial book says that he killed a member of the Gestapo, and that he was then shot with his wife Sarah’leh and their two children.
+>
+> He was named for his grandfather, R’ Sinai Putter, as many boys in the town were. Both registers name him in the Lemberg block and neither gives a date.
 
 ## Sol Brand  ·  `brsol`
 
@@ -1545,6 +1802,20 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Sources:** Berri’s family tree on MyHeritage
 - **Story:** none
 
+## Yehoshua Putter  ·  `yehoshuaput`
+
+- **Card on the tree:** name "Yehoshua Putter"; no dates; initials only, no portrait; memorial mark
+- **Profile heading:** tags: Murdered in the Holocaust
+- **Facts:** Died Murdered in the Holocaust; Places Tomaszów Lubelski, then Lwów; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Shmuel Putter (`shmuelp`), Chaya Putter (`chayaput`)
+- **Married:** Helya Putter (`helyaput`)
+- **Sources:** Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, necrology, pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów memorial book, register of martyrs, pages 852 to 855 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> A son of Shmuel and Chaya Putter. He is in the photograph on page 311 of the memorial book with his parents and his wife. He was murdered at Lemberg with his wife and children. Both registers name him in the Lemberg block and neither gives a date.
+
 ## Yehudis Glicksberg  ·  `yehudis`
 
 - **Card on the tree:** name "Yehudis Glicksberg"; living (no dates shown); initials only, no portrait
@@ -1582,18 +1853,35 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > The memorial book says his mother was a daughter of Rabbi Aryeh Leibush Charif of Płock.
 
+## Yosef Friedlander  ·  `yoseffr`
+
+- **Card on the tree:** name "Yosef Friedlander"; no dates; initials only, no portrait
+- **Profile heading:** full name line "Yosef (Yoss'l) Friedlander"
+- **Facts:** Places Tomaszów Lubelski, Warsaw, Rawa Ruska, then New York; Family line Friedlander
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Shabtai Friedlander (`shabtai`), Malka Friedlander (`malkal`)
+- **Sources:** Moshe Friedlander, “My Father, R’ Shabtai”, Tomaszów memorial book pages 317 to 321 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book (1972), memorial pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>
+
+**Story:**
+
+> The sixth child of Shabtai and Malka, and one of the three who lived. His brother Moshe's chapter on their father says Yoss'l broke with the family's traditional life in a way that hurt the old man, and that the two brothers came together from Warsaw to Rawa Ruska in October 1939, ahead of the Germans.
+>
+> He survived the war and settled in New York. Three of the family's memorial pages in the Tomaszów book — for his parents, for his sister Sarah Devorah and for his brother Sinai — are signed by him from there, “his son Joseph and family, New York”, beside his sister Rechil in Toronto and his brother Moshe in Netanya.
+
 ## Yossl Putter  ·  `yossl`
 
 - **Card on the tree:** name "Yossl Putter"; no dates; initials only, no portrait
 - **Facts:** Places Tomaszów Lubelski; Family line Friedlander
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** R’ Sinai Putter (`sinaip`), Mala Putter (`malap`)
-- **Children:** Shmuel Putter (`shmuelp`)
-- **Sources:** Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
+- **Children:** Shmuel Putter (`shmuelp`), Sinai Putter (`sinaiput2`), Baylah Shapiro (`baylahput`)
+- **Sources:** Tomaszów memorial book, pages 298 to 326 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>; Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html>
 
 **Story:**
 
 > Had seven sons and a daughter.
+>
+> The memorial book names the daughter: Baylah Shapiro, called Baylah Putter in the town. Two of the seven sons can now be named as well — Shmuel, who has his own chapter in the book, and Sinai, who was shot at Lemberg. The other five are not named anywhere in the book.
 
 ## Zipora Reitzfeld  ·  `ziporap`
 

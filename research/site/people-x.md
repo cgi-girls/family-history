@@ -1,4 +1,4 @@
-# People: Family today line (48)
+# People: Family today line (51)
 
 Every person filed under this family line, oldest first, exactly as the site holds them. Side: Nesenoff & Weiss + Wajsbort & Newman.
 
@@ -254,6 +254,19 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Eli Wajsbort (`eli`), Shira Wajsbort (`shira`)
 - **Story:** none
 
+## Meir Laneil  ·  `meirlaneil`
+
+- **Card on the tree:** name "Meir Laneil"; no dates; initials only, no portrait; memorial mark; marker "Probable link"
+- **Profile heading:** tags: Murdered in the Holocaust, Probable link
+- **Facts:** Places Tomaszów Lubelski; Family line Family today
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Parents:** Shimon Aryeh Laneil (`shimonaryel`)
+- **Sources:** Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail) <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>
+
+**Story:**
+
+> Both Tomaszów registers list a Meir Lanail, son of Shimon Arieh, among the martyrs. If that is the same Shimon Aryeh Laneil who was Malka Friedlander's father, he was her brother. The registers also carry a Yosef son of Meir Lanail who died at Rawa Ruska, which is where Malka's daughter Sarah Dvora fled and married a Joseph Laneil — so this Meir may well be that Joseph's father, and the marriage one between first cousins. Neither step is stated by the books.
+
 ## Mendy Fischweicher  ·  `mendyf`
 
 - **Card on the tree:** name "Mendy Fischweicher"; living (no dates shown); initials only, no portrait
@@ -418,6 +431,20 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Eli Wajsbort (`eli`), Shira Wajsbort (`shira`)
 - **Story:** none
 
+## Shimon Aryeh Laneil  ·  `shimonaryel`
+
+- **Card on the tree:** name "Shimon Aryeh Laneil"; no dates; initials only, no portrait
+- **Facts:** Places Tomaszów Lubelski; Family line Family today
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Zlata Laneil (`zlatalaneil`)
+- **Children:** Malka Friedlander (`malkal`), Meir Laneil (`meirlaneil`)
+- **Parents:** none recorded
+- **Sources:** Tomaszów memorial book (1972), necrology pages 509 to 527 <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html>; Tomaszów Lubelski memorial book, register of martyrs, page 848 (Lanail) <https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html>; Tomaszów memorial book (1972), memorial pages 528 to 575 <https://www.jewishgen.org/Yizkor/Tomaszow-Lubelski2/tom528.html>
+
+**Story:**
+
+> Malka Friedlander's father. He is named in the Tomaszów martyr registers only as the father of his children — Malka, who married Shabtai Friedlander, and the Meir, Mendl and Abba Lanail who are each entered there as a son of Shimon Arieh. Nothing else about him is recorded: no dates, no trade, and no entry of his own among the martyrs, which suggests he died before the war.
+
 ## Shira Wajsbort  ·  `shira`
 
 - **Card on the tree:** name "Shira Wajsbort"; living (no dates shown); portrait https://raw.githubusercontent.com/cgi-girls/family-history/main/faces/x-shira.jpg
@@ -522,3 +549,17 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** none recorded
 - **Sources:** Family papers
 - **Story:** none
+
+## Zlata Laneil  ·  `zlatalaneil`
+
+- **Card on the tree:** name "Zlata Laneil"; no dates; initials only, no portrait; marker "Probable link"
+- **Profile heading:** tags: Probable link
+- **Facts:** Places Tomaszów Lubelski; Family line Family today
+- **Shown on:** Wajsbort & Newman site and the joined site
+- **Married:** Shimon Aryeh Laneil (`shimonaryel`)
+- **Children:** Malka Friedlander (`malkal`)
+- **Parents:** none recorded
+
+**Story:**
+
+> Named on this site as Malka's mother. Neither Tomaszów memorial book names her.

@@ -1,6 +1,36 @@
-# People: Gotlib line (48)
+# People: Gotlib line (49)
 
 Every person filed under this family line, oldest first, exactly as the site holds them. Side: Nesenoff & Weiss.
+
+## Menakhem Mendel Kalisky  ·  `n_mendelkalisky`
+
+- **Card on the tree:** name "Menakhem Mendel Kalisky"; 1865–1941; initials only, no portrait; memorial mark
+- **Profile heading:** second line "Ruth's father"; tags: Murdered in the Holocaust
+- **Facts:** Born 1865; Died 1941; Places Sierpc, then Drobin; Family line Gotlib
+- **Shown on:** Nesenoff & Weiss site and the joined site
+- **Parents:** Hersh Kalisky (`n_hershkal`), Sara Reisel Kalisky (`n_sarareisel`)
+- **Married:** Dvora Kalisky (`n_dvorakalisky`)
+- **Children:** Zvi Harry Kalisky (`n_zviharry`), Esther Sarna (`n_estherkal`), Sarah Reshotko (`n_sarahkal`), Miriam Sarna (`n_miriamkal`), Ruth Gotlib (`n_ruth`), Yehuda Elkoshi (`n_yelk`)
+- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/grave-reshotko-hebrew.jpg · title "The line that proved the chart" · caption "A close view of the Hebrew on Sarah's half of the stone: שרה בת ר׳ מנחם מנדל, Sarah daughter of R’ Menakhem Mendel, above the date of her death. Until this was read, Mendel's fatherhood of these children rested on Meyer Reshotko's charts alone." · credit "Find a Grave, photograph by dalya d"
+- **Sources:** Yad Vashem, Page of Testimony for Menachem Kaliski, item 13985566 <https://collections.yadvashem.org/en/names/13985566>
+
+**Story:**
+
+> His parents were Hersh Kalisky and Sara Reisel Kalisky — read off the Kalisky Dynasty chart, where the line from their box runs down to his and to his brother Shaya Mordecai's.
+>
+> He and Dvora had six children on the chart: Harry (m. Esther Lask), Esther (m. Favel Sarna), Sarah (m. Max Reshotko), Ruth (m. Nathan Gotlib), Miriam (m. Morris Sarna), and a sixth entered as Yehuda Elkoshi (m. Brana Ponfiel) — a Hebraised name, and the one entry on the chart we cannot place.
+>
+> Named on his daughter's gravestone: רבקה בת מנחם מנדל — Rivka daughter of Menakhem Mendel.
+>
+> He and Dvora appear together on the Drobin memorial at United Hebrew Cemetery, Staten Island — 249 plaques in Block 104.
+>
+> His sister married into the Rosenfelds, which is the Rosenfeld connection on Goldie's side.
+>
+> His own Page of Testimony, filed by his son Yehuda Alkushi, gives him born in Sierpc in 1865 — not Drobin, where he later lived — and his trade as merchant. His father was Tzvi and his mother Ester.
+>
+> He was a widower by the time of the war, which places Dvora's death before 1941 and outside the killing.
+>
+> He was murdered at Piotrków in 1941.
 
 ## Sarah Reshotko  ·  `n_sarahkal`
 
@@ -22,6 +52,28 @@ Every person filed under this family line, oldest first, exactly as the site hol
 >
 > Buried Cedar Park Cemetery, Paramus — the same cemetery as her sister Ruth and Ruth's husband Nathan Gotlib.
 
+## Esther Sarna  ·  `n_estherkal`
+
+- **Card on the tree:** name "Esther Sarna"; 1903–?; initials only, no portrait; memorial mark
+- **Profile heading:** full name line "Ester Sarne, née Kaliski"; second line "Ruth's sister"; tags: Murdered in the Holocaust
+- **Facts:** Born 1903; Died Murdered in the Holocaust; Places Drobin, Poland; Family line Gotlib
+- **Shown on:** Nesenoff & Weiss site and the joined site
+- **Parents:** Menakhem Mendel Kalisky (`n_mendelkalisky`), Dvora Kalisky (`n_dvorakalisky`)
+- **Married:** Favel Sarna (`n_favelsarna`)
+- **Sources:** Yad Vashem, Page of Testimony for Ester Sarne, item 1971610 <https://collections.yadvashem.org/en/names/1971610>
+
+**Story:**
+
+> Married Favel Sarna; their children were Miriam Brana, Chaya and Hershel Sarna.
+>
+> Not yet found. Her sister Miriam and brother-in-law Morris are in the Drobiner plot at United Hebrew, but no Esther or Favel Sarna is buried there.
+>
+> She never left Poland. Her Page of Testimony at Yad Vashem gives her born in Drobin in 1903, a housewife, living in Drobin, married to Feibel. Her father is named as Menakhem and her mother as Dvora — which is this family, set down in a document rather than read off a chart.
+>
+> She was murdered at Najsztat, now Naumiestis in the Šakiai district of Lithuania. Why she was in Lithuania at all is not explained anywhere in the record, and it is a long way from Drobin.
+>
+> The Page was filed by her brother, Yehuda Alkushi.
+
 ## Ruth Gotlib  ·  `n_ruth`
 
 - **Card on the tree:** name "Ruth Gotlib"; 1903–1968; initials only, no portrait
@@ -39,6 +91,22 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > The Germans took it on 5 September 1939 and renamed it Reichenfeld; the deportation came in March 1941. Fifty or sixty survived.
 >
 > Buried Cedar Park Cemetery, Paramus.
+
+## Favel Sarna  ·  `n_favelsarna`
+
+- **Card on the tree:** name "Favel Sarna"; 1905–?; initials only, no portrait; memorial mark
+- **Profile heading:** full name line "Fajwel (Favel) Sarna"; tags: Murdered in the Holocaust
+- **Facts:** Born 1905; Died Murdered in the Holocaust; Places Drobin, Poland; Family line Gotlib
+- **Shown on:** Nesenoff & Weiss site and the joined site
+- **Married:** Esther Sarna (`n_estherkal`)
+- **Parents:** none recorded
+- **Sources:** Yad Vashem, Pages of Testimony, Fajwel Sarna of Drobin, born 1905 <https://collections.yadvashem.org/en/names/search-results?s_last_name_search_en=Sarna&s_place_birth_search_en=Drobin>
+
+**Story:**
+
+> Esther Kalisky's husband. Born in Drobin in 1905 and murdered in the Shoah; Yad Vashem holds a Page of Testimony for him.
+>
+> His wife's Page names her husband as Feibel, which is the same name. The Kalisky chart writes him as Favel.
 
 ## Max Reshotko  ·  `n_maxreshotko`
 
@@ -255,7 +323,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Places Poland; Family line Gotlib
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Married:** Shaya Mordecai Kalisky (`n_shayamordecai`)
-- **Children:** Esther Hollander (`n_esthh`), Levia Gutglass (`n_levg`), Lewis Kalisky (`n_lewk`), Sara Raisel Rosen (`n_sarr`), Nathan Kaye (`n_natk`)
+- **Children:** Minnie Kalisky Pfeffer (`n_minniepfeffer`), Esther Hollander (`n_esthh`), Levia Gutglass (`n_levg`), Lewis Kalisky (`n_lewk`), Sara Raisel Rosen (`n_sarr`), Nathan Kaye (`n_natk`)
 - **Parents:** none recorded
 - **Sources:** Meyer Reshotko's Kalisky charts, April 1998 and 5 November 2001, photographed by David Nesenoff; handwriting read from enhanced scans
 
@@ -313,7 +381,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Parents:** Nathan Weichenberg (`n_nathanweich`), Chaya Weichenberg (`n_chayaweich`)
 - **Married:** Menakhem Mendel Kalisky (`n_mendelkalisky`)
-- **Children:** Zvi Harry Kalisky (`n_zviharry`), Esther Kalisky (`n_estherkal`), Sarah Reshotko (`n_sarahkal`), Miriam Sarna (`n_miriamkal`), Ruth Gotlib (`n_ruth`), Yehuda Elkoshi (`n_yelk`)
+- **Children:** Zvi Harry Kalisky (`n_zviharry`), Esther Sarna (`n_estherkal`), Sarah Reshotko (`n_sarahkal`), Miriam Sarna (`n_miriamkal`), Ruth Gotlib (`n_ruth`), Yehuda Elkoshi (`n_yelk`)
+- **Sources:** Yad Vashem, Page of Testimony for Menachem Kaliski, item 13985566 <https://collections.yadvashem.org/en/names/13985566>
 
 **Story:**
 
@@ -322,6 +391,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > Named beside Mendel on the Drobin memorial.
 >
 > Two of David's four great-grandmothers were called Dvora or Dvosya — she is the other one.
+>
+> Her husband is recorded as a widower on his 1941 Page of Testimony, so she died before the war reached them. Whatever took her, it was not the camps. No date and no burial place is known.
 
 ## Elias Melech Kaliski  ·  `n_eliaskal`
 
@@ -382,20 +453,6 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > Outlived Harry by six years. Grave 5, beside his, in the Drobiner plot at United Hebrew Cemetery.
 
-## Esther Kalisky  ·  `n_estherkal`
-
-- **Card on the tree:** name "Esther Kalisky"; no dates; initials only, no portrait; marker "Probable link"
-- **Profile heading:** second line "Ruth's sister"; tags: Probable link
-- **Facts:** Places Drobin, then America; Family line Gotlib
-- **Shown on:** Nesenoff & Weiss site and the joined site
-- **Parents:** Menakhem Mendel Kalisky (`n_mendelkalisky`), Dvora Kalisky (`n_dvorakalisky`)
-
-**Story:**
-
-> Married Favel Sarna; their children were Miriam Brana, Chaya and Hershel Sarna.
->
-> Not yet found. Her sister Miriam and brother-in-law Morris are in the Drobiner plot at United Hebrew, but no Esther or Favel Sarna is buried there.
-
 ## Harry Sarna  ·  `n_harrysarna`
 
 - **Card on the tree:** name "Harry Sarna"; ?–2018; initials only, no portrait; marker "Open question"
@@ -431,18 +488,21 @@ Every person filed under this family line, oldest first, exactly as the site hol
 ## Hersh Kalisky  ·  `n_hershkal`
 
 - **Card on the tree:** name "Hersh Kalisky"; no dates; initials only, no portrait; marker "Probable link"
-- **Profile heading:** second line "Mendel's father"; tags: Probable link
+- **Profile heading:** full name line "Tzvi (Hersh) Kalisky"; second line "Mendel's father"; tags: Probable link
 - **Facts:** Places Poland; Family line Gotlib
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Married:** Sara Reisel Kalisky (`n_sarareisel`)
 - **Children:** Shaya Mordecai Kalisky (`n_shayamordecai`), Menakhem Mendel Kalisky (`n_mendelkalisky`)
 - **Parents:** none recorded
+- **Sources:** Yad Vashem, Page of Testimony for Menachem Kaliski, item 13985566 <https://collections.yadvashem.org/en/names/13985566>
 
 **Story:**
 
 > At the head of the Kalisky Dynasty chart. He and Sara Reisel are the couple every branch of it descends from.
 >
 > Their sons included Menakhem Mendel, who married Dvora Weichenberg, and Shaya Mordecai, who married Cypra Migdal.
+>
+> Confirmed by his grandson's testimony: Menakhem Mendel's Page of Testimony names his father as Tzvi. Hersh is the Yiddish for Tzvi, so the chart's 'Hersh Kalisky' and this Tzvi are one man, now attested in a document rather than on a chart alone.
 
 ## Hinda Weichenberg  ·  `n_hindaweich`
 
@@ -511,36 +571,13 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 > Listed among Shaya Mordecai's children, paired on the chart with the name Fitterman. For the daughters on this chart a bracketed surname is the husband's, so for a son it most likely marks the family he married into — but that is an inference from the pattern, not something the chart states.
 
-## Menakhem Mendel Kalisky  ·  `n_mendelkalisky`
-
-- **Card on the tree:** name "Menakhem Mendel Kalisky"; no dates; initials only, no portrait
-- **Profile heading:** second line "Ruth's father"
-- **Facts:** Places Drobin, Poland; Family line Gotlib
-- **Shown on:** Nesenoff & Weiss site and the joined site
-- **Parents:** Hersh Kalisky (`n_hershkal`), Sara Reisel Kalisky (`n_sarareisel`)
-- **Married:** Dvora Kalisky (`n_dvorakalisky`)
-- **Children:** Zvi Harry Kalisky (`n_zviharry`), Esther Kalisky (`n_estherkal`), Sarah Reshotko (`n_sarahkal`), Miriam Sarna (`n_miriamkal`), Ruth Gotlib (`n_ruth`), Yehuda Elkoshi (`n_yelk`)
-- **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/n/grave-reshotko-hebrew.jpg · title "The line that proved the chart" · caption "A close view of the Hebrew on Sarah's half of the stone: שרה בת ר׳ מנחם מנדל, Sarah daughter of R’ Menakhem Mendel, above the date of her death. Until this was read, Mendel's fatherhood of these children rested on Meyer Reshotko's charts alone." · credit "Find a Grave, photograph by dalya d"
-
-**Story:**
-
-> His parents were Hersh Kalisky and Sara Reisel Kalisky — read off the Kalisky Dynasty chart, where the line from their box runs down to his and to his brother Shaya Mordecai's.
->
-> He and Dvora had six children on the chart: Harry (m. Esther Lask), Esther (m. Favel Sarna), Sarah (m. Max Reshotko), Ruth (m. Nathan Gotlib), Miriam (m. Morris Sarna), and a sixth entered as Yehuda Elkoshi (m. Brana Ponfiel) — a Hebraised name, and the one entry on the chart we cannot place.
->
-> Named on his daughter's gravestone: רבקה בת מנחם מנדל — Rivka daughter of Menakhem Mendel.
->
-> He and Dvora appear together on the Drobin memorial at United Hebrew Cemetery, Staten Island — 249 plaques in Block 104.
->
-> His sister married into the Rosenfelds, which is the Rosenfeld connection on Goldie's side.
-
 ## Minnie Kalisky Pfeffer  ·  `n_minniepfeffer`
 
 - **Card on the tree:** name "Minnie Kalisky Pfeffer"; ?–1960; initials only, no portrait; marker "Probable link"
 - **Profile heading:** second line "the chart's Mindel"; tags: Probable link
 - **Facts:** Died 15 Apr 1960; Places Drobin → New York; Family line Gotlib
 - **Shown on:** Nesenoff & Weiss site and the joined site
-- **Parents:** Shaya Mordecai Kalisky (`n_shayamordecai`)
+- **Parents:** Shaya Mordecai Kalisky (`n_shayamordecai`), Cypra Kalisky (`n_cypra`)
 
 **Story:**
 
@@ -707,19 +744,20 @@ Every person filed under this family line, oldest first, exactly as the site hol
 
 ## Yehuda Elkoshi  ·  `n_yelk`
 
-- **Card on the tree:** name "Yehuda Elkoshi"; no dates; initials only, no portrait; marker "Probable link"
-- **Profile heading:** tags: Probable link
+- **Card on the tree:** name "Yehuda Elkoshi"; no dates; initials only, no portrait
 - **Facts:** Family line Gotlib
 - **Shown on:** Nesenoff & Weiss site and the joined site
 - **Parents:** Menakhem Mendel Kalisky (`n_mendelkalisky`), Dvora Kalisky (`n_dvorakalisky`)
 - **Married:** Brana Elkoshi (`n_branp`)
-- **Sources:** Meyer Reshotko's Kalisky charts, April 1998 and 5 November 2001, photographed by David Nesenoff; handwriting read from enhanced scans
+- **Sources:** Meyer Reshotko's Kalisky charts, April 1998 and 5 November 2001, photographed by David Nesenoff; handwriting read from enhanced scans; Yad Vashem, Page of Testimony for Menachem Kaliski, item 13985566 <https://collections.yadvashem.org/en/names/13985566>; Yad Vashem, Page of Testimony for Ester Sarne, item 1971610 <https://collections.yadvashem.org/en/names/1971610>
 
 **Story:**
 
 > The chart places him among Menakhem Mendel and Dvora's children, with Brana Ponfiel as his wife — which would make him a brother of Ruth, Sarah, Miriam, Esther and Harry.
 >
-> The surname does not match, and I have never been able to explain it. Elkoshi is a Hebraised name of a kind many took on reaching Israel, so a son born Kalisky who changed it there would account for both the placing and the difference. That is a reading of the evidence and nothing more; it should not be treated as established.
+> The surname is no longer a puzzle. Two Pages of Testimony at Yad Vashem, one for Menakhem Mendel Kalisky and one for Ester Sarne, were filed by Yehuda Alkushi, who gives himself as Mendel’s son and Ester’s brother. He is the Yehuda Elkoshi of the chart.
+>
+> He survived, and it is through his testimony that the fate of his father and his sister is recorded at all.
 
 ## Zvi Harry Kalisky  ·  `n_zviharry`
 

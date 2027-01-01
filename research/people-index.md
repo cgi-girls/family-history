@@ -1,6 +1,6 @@
 # Everyone on the site right now
 
-Rebuilt automatically every time the site is published. 712 people, sorted by surname.
+Rebuilt automatically every time the site is published. 735 people, sorted by surname.
 Each line: id | full name | card name | dates | places | side (w = Wajsbort & Newman, n = Nesenoff & Weiss) | parents | married | other names.
 The full record for a person, with story and sources, is the line in `family.json` that starts `{"id":"<their id>"`.
 
@@ -23,7 +23,9 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `berl` | Berl (Bernat, Albert) Baum | card: Berl Baum | b. about 1870 | Svidník | side w | married: Malka Baum | has story
 - `malkah` | Malka (Malvina) Baum, née Hellinger | card: Malka Baum | b. about 1871, d. 1910 | Michalovce | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger | married: Berl Baum | has story
 - `chajae` | Chaja Hudes Berland, née Elbaum | card: Chaja Hudes Berland | b. November 1, 1866 | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum
-- `eidel` | Eidel Bibelmann, née Hirschberg | card: Eidel Bibelmann | b. July 5, 1864, d. June 7, 1906 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg | married: Noe Bibelmann
+- `chajadoba` | Chaja Doba Bibelmann | b. July 11, 1892, d. March 9, 1893 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann | has story
+- `eidel` | Eidel Bibelmann, née Hirschberg | card: Eidel Bibelmann | b. July 5, 1864, d. June 7, 1906 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg | married: Noe Bibelmann | has story
+- `eidelb06` | Eidel Bibelmann | b. June 3, 1906, d. June 22, 1906 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann | has story
 - `noe` | Noe Bibelmann | b. October 16, 1862, d. August 8, 1927 | Tarnów and Kraków | side w | married: Eidel Bibelmann
 - `wolfb` | Wolf Hirsch Bibelmann | b. October 31, 1889, d. September 28, 1918 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann
 - `belab` | Bela Blau | dates unknown | side w | married: Magda Blau | has story | 1 pictures/papers
@@ -126,14 +128,17 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `alonf` | Alon Friedlander | living | Israel | side w | parents: Yerachmiel Friedlander, Masha Friedlander
 - `aron` | Aron Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
 - `aryehf` | Aryeh Leib Friedlander | dates unknown | side w | has story
+- `bailafr` | Baila Friedlander | murdered in the Holocaust | Lubycza | side w | married: Sinai Friedlander | has story
 - `brachaf` | Bracha Friedlander | living | Israel | side w | parents: Yerachmiel Friedlander, Masha Friedlander
 - `chanaf` | Chana Friedlander | living | Israel | side w | married: Sinai Friedlander
+- `chavafr` | Chava Friedlander | murdered in the Holocaust | Tomaszów Lubelski, then Tyszowce | side w | married: Sinai Friedlander | has story
+- `fraidafr` | Fraida Friedlander | murdered in the Holocaust | Lubycza | side w | parents: Sinai Friedlander | has story
 - `idesa` | Idesa Friedlander | b. March 25, 1867, d. November 26, 1890 | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
 - `josefb` | Josef Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
 - `leahp` | Leah Friedlander, née Putter | card: Leah Friedlander | b. 1846 | Tomaszów Lubelski | side w | parents: R’ Sinai Putter, Mala Putter | married: Yerachmiel Friedlander | has story
-- `leibush` | Leibush Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
+- `leibush` | Leibush Friedlander | dates unknown | Tomaszów Lubelski, then New York | side w | parents: Yerachmiel Friedlander, Leah Friedlander | has story
 - `malaf` | Mala Mindel Friedlander | b. 1896, d. March 31, 1917 | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | has story
-- `malkal` | Malka Friedlander, née Laneil | card: Malka Friedlander | b. 1875, d. October 13, 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | married: Shabtai Friedlander | has story | portrait | 1 pictures/papers
+- `malkal` | Malka Friedlander, née Laneil | card: Malka Friedlander | b. 1875, d. October 13, 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Shimon Aryeh Laneil, Zlata Laneil | married: Shabtai Friedlander | has story | portrait | 1 pictures/papers
 - `mashaf` | Masha Friedlander, née Szpisajzen | card: Masha Friedlander | b. November 15, 1928, d. August 7, 2008 | Tomaszów Lubelski, then Tel Aviv | side w | married: Yerachmiel Friedlander | has story | portrait
 - `meir` | Meir Friedlander | b. about 1889, d. 1937 | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander | married: Rivka Esther Friedlander | has story | portrait
 - `meirj` | Meir Friedlander | b. August 6, 1947, d. November 3, 2014 | Germany, then Tel Aviv | side w | parents: Yerachmiel Friedlander, Masha Friedlander | has story | portrait
@@ -142,21 +147,22 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `moshefn` | Moshe Friedlander | b. 1905, d. August 10, 1992 | Tomaszów Lubelski, then Netanya | side w | parents: Shabtai Friedlander, Malka Friedlander | has story | portrait
 - `mosheb` | Moshe Friedlander | b. about 1880, d. about 1942 | Warsaw | side w | parents: Yerachmiel Friedlander, Leah Friedlander | has story
 - `pesiat` | Pesia Telca Friedlander, née Elbaum | card: Pesia Telca Friedlander | b. 1877, d. about 1942, murdered in the Holocaust | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story | portrait
-- `rachelfn` | Rachel Friedlander | dates unknown | Tomaszów Lubelski, then Toronto | side w | parents: Shabtai Friedlander, Malka Friedlander
+- `rachelfn` | Rachel Friedlander | dates unknown | Tomaszów Lubelski, then Toronto | side w | parents: Shabtai Friedlander, Malka Friedlander | has story
 - `rivka` | Rivka Esther Friedlander, née Elbaum | card: Rivka Esther Friedlander | b. 1894, d. September 7, 1979 | Krasnobród, Tomaszów Lubelski, then Israel | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | married: Meir Friedlander | has story | portrait
 - `rochelz` | Rochel Friedlander, née Zuenz | card: Rochel Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Rabbi Aryeh Leib Zuenz, the Maharal Tzintz | married: Shabtai Friedlander | has story
 - `shabtai` | Shabtai Friedlander | b. 1869, d. March 28, 1940, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander | married: Malka Friedlander | has story | portrait | 1 pictures/papers
 - `shabtaio` | Shabtai Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Aryeh Leib Friedlander | married: Rochel Friedlander | has story
 - `shabj` | Shabtai Shepsel Friedlander | b. October 14, 1929, d. September 3, 2018 | Tomaszów Lubelski, then Israel | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Tziporah Friedlander | has story | portrait
 - `sinaij` | Sinai Friedlander | b. August 8, 1930, d. January 18, 2007 | Tomaszów Lubelski, then Tel Aviv | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Chana Friedlander | has story | portrait
-- `sinais` | Sinai Friedlander | d. 2 Cheshvan 5702, October 1941 | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | has story
-- `sinaib` | Sinai Friedlander | d. Murdered in the Holocaust, murdered in the Holocaust | Lubycza | side w | parents: Yerachmiel Friedlander, Leah Friedlander | has story
+- `sinais` | Sinai Friedlander | d. 2 Cheshvan 5702, October 23, 1941 | Tomaszów Lubelski, then Lenger, Kazakhstan | side w | parents: Shabtai Friedlander, Malka Friedlander | married: Chava Friedlander | has story
+- `sinaib` | Sinai Friedlander | d. Murdered in the Holocaust, murdered in the Holocaust | Lubycza | side w | parents: Yerachmiel Friedlander, Leah Friedlander | married: Baila Friedlander | has story
 - `tzipf` | Tziporah Friedlander | living | Israel | side w | married: Shabtai Shepsel Friedlander
 - `tziporahf` | Tziporah Friedlander, daughter of Yerachmiel | card: Tziporah Friedlander | living | Israel | side w | parents: Yerachmiel Friedlander, Masha Friedlander
 - `yaacovf` | Yaacov Friedlander | living | Israel | side w | parents: Shabtai Shepsel Friedlander, Tziporah Friedlander
 - `yehuditb` | Yehudit Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
 - `yerj` | Yerachmiel Friedlander | b. July 19, 1920, d. May 18, 2005 | Tomaszów Lubelski, then Tel Aviv | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Masha Friedlander | has story | portrait
 - `yer` | Yerachmiel Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Rochel Friedlander | married: Leah Friedlander | has story
+- `yoseffr` | Yosef (Yoss'l) Friedlander | card: Yosef Friedlander | dates unknown | Tomaszów Lubelski, Warsaw, Rawa Ruska, then New York | side w | parents: Shabtai Friedlander, Malka Friedlander | has story
 - `rywkaw` | Rywka Garbarska, née Wajsbort | card: Rywka Garbarska | b. about 1825 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord, Dyszka Wajsbort | married: Maier Garbarski | has story
 - `maierg` | Maier Garbarski | dates unknown | Zaręby Kościelne | side w | married: Rywka Garbarska | has story
 - `n_dvosya` | Dvosya Gilburg | d. Killed 1941, murdered in the Holocaust | Babi Yar, Kyiv | side n | married: Zalman Ber Gilburg | aka: Milly's mother | has story
@@ -312,11 +318,10 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `n_devg` | Devora Kalisky, née Goodstadt | card: Devora Kalisky | dates unknown | Poland | side n | married: Shlomo Kalisky | has story
 - `n_dvorakalisky` | Dvora (Deborah) Kalisky, née Weichenberg | card: Dvora Kalisky | dates unknown | Drobin, Poland | side n | parents: Nathan Weichenberg, Chaya Weichenberg | married: Menakhem Mendel Kalisky | aka: née Weichenberg · Ruth's mother | has story
 - `n_estherlask` | Esther Kalisky | d. 26 Jan 1980 | New York | side n | married: Zvi Harry Kalisky | aka: née Lask · Harry's wife | has story
-- `n_estherkal` | Esther Kalisky | dates unknown | Drobin, then America | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | aka: Ruth's sister | has story
-- `n_hershkal` | Hersh Kalisky | dates unknown | Poland | side n | married: Sara Reisel Kalisky | aka: Mendel's father | has story
+- `n_hershkal` | Tzvi (Hersh) Kalisky | card: Hersh Kalisky | dates unknown | Poland | side n | married: Sara Reisel Kalisky | aka: Mendel's father | has story
 - `n_levk` | Levi Yitzchak Kalisky | dates unknown | Poland | side n | married: Chaya Leah Kalisky | has story
 - `n_lewk` | Lewis Kalisky | dates unknown | Poland | side n | parents: Shaya Mordecai Kalisky, Cypra Kalisky | has story
-- `n_mendelkalisky` | Menakhem Mendel Kalisky | dates unknown | Drobin, Poland | side n | parents: Hersh Kalisky, Sara Reisel Kalisky | married: Dvora Kalisky | aka: Ruth's father | has story | 1 pictures/papers
+- `n_mendelkalisky` | Menakhem Mendel Kalisky | b. 1865, d. 1941, murdered in the Holocaust | Sierpc, then Drobin | side n | parents: Hersh Kalisky, Sara Reisel Kalisky | married: Dvora Kalisky | aka: Ruth's father | has story | 1 pictures/papers
 - `n_sarareisel` | Sara Reisel Kalisky | dates unknown | Poland | side n | married: Hersh Kalisky | aka: Mendel's mother | has story
 - `n_shayamordecai` | Shaya Mordecai Kalisky | dates unknown | Poland | side n | parents: Hersh Kalisky, Sara Reisel Kalisky | married: Cypra Kalisky | aka: Mendel's brother | has story
 - `n_shlk` | Shlomo Kalisky | dates unknown | Poland | side n | married: Devora Kalisky | has story
@@ -351,7 +356,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `chajafg` | Chaja Feiga Klipstein, née Grünhut | card: Chaja Feiga Klipstein | dates unknown | Bochnia, then Kraków | side w | married: Salomon Klipstein | has story
 - `chajaszg` | Chaja Sara Klipstein, née Zeughäuser | card: Chaja Sara Klipstein | dates unknown | Dąbrówka, near Bochnia | side w | married: Simon Klipstein | has story
 - `chajehf` | Chaje Hene Klipstein, née Feder | card: Chaje Hene Klipstein | dates unknown | Bochnia | side w | married: Pejsech Aron Klipstein | has story
-- `danuta` | Daniela (Danuta) Klipstein | card: Daniela Klipstein | b. 1926, d. July 31, 1944, murdered in the Holocaust | Kraków | side w | parents: Izak Dawid Klipstein, Frania Klipstein | has story | portrait | 1 pictures/papers
+- `danuta` | Daniela (Danuta) Klipstein | card: Daniela Klipstein | b. February 19, 1926, d. July 31, 1944, murdered in the Holocaust | Kraków | side w | parents: Izak Dawid Klipstein, Frania Klipstein | has story | portrait | 1 pictures/papers
 - `davidkl` | David Klipstein | living | side w | parents: Emil Klipstein, Leone Klipstein
 - `dawidk04` | Dawid Klipstein | b. July 22, 1904 | Kraków | side w | parents: Salomon Klipstein, Chaja Feiga Klipstein | has story
 - `efraimk09` | Efraim Klipstein | b. October 28, 1909 | Kraków | side w | parents: Salomon Klipstein, Chaja Feiga Klipstein | married: Lola Klipstein | has story
@@ -401,7 +406,11 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `avikw` | Avi Kwalwasser | living | Pound Ridge, New York | side w | married: Danielle Kwalwasser | has story
 - `daniellekw` | Danielle Kwalwasser | living | Pound Ridge, New York | side w | married: Avi Kwalwasser | has story
 - `jasonkw` | Jason Kwalwasser | living | Pound Ridge, New York | side w | parents: Avi Kwalwasser, Danielle Kwalwasser | has story
-- `sarahl` | Sarah Devorah Laneil, née Friedlander | card: Sarah Devorah Laneil | b. 1909, d. October 23, 1941, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | has story | portrait | 2 pictures/papers
+- `joseflaneil` | Joseph (Yosef) Laneil | card: Joseph Laneil | murdered in the Holocaust | Tomaszów Lubelski, then Rawa Ruska | side w | married: Sarah Devorah Laneil | has story
+- `meirlaneil` | Meir Laneil | murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Shimon Aryeh Laneil | has story
+- `sarahl` | Sarah Devorah Laneil, née Friedlander | card: Sarah Devorah Laneil | b. 1909, d. October 23, 1941, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | married: Joseph Laneil | has story | portrait | 2 pictures/papers
+- `shimonaryel` | Shimon Aryeh Laneil | dates unknown | Tomaszów Lubelski | side w | married: Zlata Laneil | has story
+- `zlatalaneil` | Zlata Laneil | dates unknown | Tomaszów Lubelski | side w | married: Shimon Aryeh Laneil | has story
 - `lealn` | Lea Langleben, née Nozik | card: Lea Langleben | dates unknown | Łomża | side w | has story
 - `brakhal` | Brakha Laska, née Danziger | card: Brakha Laska | dates unknown | Łomża | side w | married: Yosef Laska | has story
 - `yosefl` | Yosef Laska | d. 1942, murdered in the Holocaust | Łomża | side w | married: Brakha Laska | has story
@@ -526,7 +535,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `zeligpal` | Zelig Paltanovitz | dates unknown | Łomża | side w | has story
 - `claudette` | Claudette Bouton Pate | living | side w | parents: Henri Bouton, Melanie Bouton
 - `estherp` | Esther Peltz, née Pshetizki | card: Esther Peltz | b. February 4, 1926, d. February 11, 2017 | Wyszków, then Mevaseret Zion | side w | parents: Yehuda Aryeh Leibush Pshetizki, Henia Dacha Nagel
-- `n_minniepfeffer` | Minnie Kalisky Pfeffer | d. 15 Apr 1960 | Drobin → New York | side n | parents: Shaya Mordecai Kalisky | aka: the chart's Mindel | has story
+- `n_minniepfeffer` | Minnie Kalisky Pfeffer | d. 15 Apr 1960 | Drobin → New York | side n | parents: Shaya Mordecai Kalisky, Cypra Kalisky | aka: the chart's Mindel | has story
 - `barbarap` | Barbara Picker, née Saipe | card: Barbara Picker | living | side w | parents: Louis Saipe, Rose Saipe | has story
 - `lejaw2` | Leja Piętnica, née Wajsbort | card: Leja Piętnica | b. about 1838 | Zaręby Kościelne, then Ostrów Mazowiecka | side w | parents: Szmul Wajsbort of Zaręby, Dysla Wajsbort | married: Zelman Piętnica | has story
 - `zelmanp` | Zelman Piętnica | b. about 1829 | Ostrów Mazowiecka | side w | married: Leja Piętnica | has story
@@ -536,9 +545,20 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `sarahd` | Sarah Devorah Pshetizki, née Friedlander | card: Sarah Devorah Pshetizki | b. December 15, 1927, d. February 14, 1991 | Tomaszów Lubelski, then Tel Aviv | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Israel Pshetizki | has story | portrait | 1 pictures/papers
 - `yehudap` | Yehuda Aryeh Leibush Pshetizki | b. 1893, d. September 13, 1939, murdered in the Holocaust | Wyszków | side w | married: Henia Dacha Nagel | has story
 - `yosefp` | Yosef Avraham Pshetizki | b. February 19, 1930, d. September 3, 2013 | Wyszków, Ramat Gan, buried Tel Aviv | side w | parents: Yehuda Aryeh Leibush Pshetizki, Henia Dacha Nagel | has story
+- `baltchehput` | Balt’cheh Putter | living | Tomaszów Lubelski, then Lakewood, New Jersey | side w | parents: Shmuel Putter, Chaya Putter | has story
+- `chayaput` | Chaya Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski, then Lwów | side w | married: Shmuel Putter | has story
+- `helyaput` | Helya Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Lwów | side w | married: Yehoshua Putter | has story
+- `hirschlput` | Hirsch’l Putter | dates unknown | Tomaszów Lubelski, then Israel | side w | parents: Shmuel Putter, Chaya Putter | has story
+- `josefbsinai` | Joseph Putter, son of Sinai | card: Joseph Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Lwów | side w | parents: Sinai Putter, Sarah Putter | has story
+- `josefput` | Joseph Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski, then Lwów | side w | parents: Shmuel Putter, Chaya Putter | has story
 - `malap` | Mala Putter | dates unknown | Tomaszów Lubelski | side w | married: R’ Sinai Putter | has story
+- `malyamindlput` | Malya Mindl Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Lwów | side w | parents: Sinai Putter, Sarah Putter | has story
+- `mendlput` | R’ Mendl Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski, then Tarnogród | side w | parents: R’ Sinai Putter, Mala Putter | has story
 - `sinaip` | R’ Sinai Putter | dates unknown | Tomaszów Lubelski | side w | married: Mala Putter | has story
-- `shmuelp` | Shmuel Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Yossl Putter | has story
+- `sarahput` | Sarah Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Lwów | side w | married: Sinai Putter | has story
+- `shmuelp` | Shmuel Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski, then Lwów | side w | parents: Yossl Putter | married: Chaya Putter | has story
+- `sinaiput2` | Sinai Putter, son of Yoss’l | card: Sinai Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski, then Lwów | side w | parents: Yossl Putter | married: Sarah Putter | has story
+- `yehoshuaput` | Yehoshua Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski, then Lwów | side w | parents: Shmuel Putter, Chaya Putter | married: Helya Putter | has story
 - `yossl` | Yossl Putter | dates unknown | Tomaszów Lubelski | side w | parents: R’ Sinai Putter, Mala Putter | has story
 - `rachelw` | Rachel | living | New York | side w | parents: Shmuel Wajsbort | has story
 - `cRivki` | Rivki Rashi | living | Israel | side w | parents: Bentzi Kaplan, Rae Kaplan
@@ -591,6 +611,8 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `tzilad` | Tzila Salomon, née Daum | card: Tzila Salomon | living | Israel | side w | married: Lior Salomon
 - `cYoni` | Yoni Salomon | living | Israel | side w | parents: Moshe Salomon, Betty Salomon
 - `sarahw2` | Sarah | living | Deerfield Beach, Florida | side w | has story
+- `n_estherkal` | Ester Sarne, née Kaliski | card: Esther Sarna | b. 1903, d. Murdered in the Holocaust, murdered in the Holocaust | Drobin, Poland | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Favel Sarna | aka: Ruth's sister | has story
+- `n_favelsarna` | Fajwel (Favel) Sarna | card: Favel Sarna | b. 1905, d. Murdered in the Holocaust, murdered in the Holocaust | Drobin, Poland | side n | married: Esther Sarna | has story
 - `n_harrysarna` | Harry Sarna | d. October 1, 2018 | New York | side n | married: Shoshana Sarna | has story
 - `n_miriamkal` | Miriam Sarna, née Kalisky | card: Miriam Sarna | d. 28 Aug 2008 | Drobin → New York | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Morris Sarna | aka: née Kalisky · Ruth's sister | has story
 - `n_morrissarna` | Morris Sarna | d. 22 Jun 1999 | New York | side n | married: Miriam Sarna | aka: Miriam's husband | has story
@@ -609,6 +631,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `sory` | Sory Schwartz | b. about 1783 | Kraków | side w | married: Leibl Schwartz
 - `viviennem` | Vivienne Schwartz, née Meisels | card: Vivienne Schwartz | living | side w | parents: Ervin Meisels, Jeanette Meisels
 - `rakhelsh` | Rakhel Shaft, née Wajsbort | card: Rakhel Shaft | dates unknown | Łomża | side w | has story
+- `baylahput` | Baylah Shapiro, née Putter | card: Baylah Shapiro | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Yossl Putter | aka: Known in the town as Baylah Putter | has story
 - `n_gilburgsibs` | The Gilburg siblings | dates unknown | Ukraine | side n | aka: Milly's brothers and sisters | has story
 - `dorak` | Dora (Devorah) Sichel, née Klipstein | card: Dora Sichel | b. 1905, d. Murdered in the Holocaust, murdered in the Holocaust | Bochnia | side w | parents: Lazar Klipstein, Rosa Klipstein | married: Yechezkel Sichel | has story
 - `yehezkels` | Yechezkel Sichel | d. Murdered in the Holocaust, murdered in the Holocaust | side w | married: Dora Sichel
@@ -618,7 +641,7 @@ The full record for a person, with story and sources, is the line in `family.jso
 - `sarat` | Sara Taubenfeld, née Hirschberg | card: Sara Taubenfeld | b. January 13, 1890, d. 1970 | Kraków and Neve Eitan | side w | parents: Mozes Israel Isser Hirschberg, Elka Rywka Hirschberg | has story
 - `n_abrt` | Abraham Joshua Twerski | dates unknown | side n | married: Devorah Golda Twerski | has story
 - `n_devf` | Devorah Golda Twerski, née Flusberg | card: Devorah Golda Twerski | dates unknown | side n | married: Abraham Joshua Twerski | has story
-- `davidt` | David Tyerstein | dates unknown | Tomaszów Lubelski | side w | married: Frieda Yehudit Tyerstein
+- `davidt` | David Tyerstein | dates unknown | Tomaszów Lubelski, Rawa Ruska, then Samarkand | side w | married: Frieda Yehudit Tyerstein | has story
 - `frieda` | Frieda Yehudit Tyerstein, née Friedlander | card: Frieda Yehudit Tyerstein | b. 1899, d. October 13, 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | married: David Tyerstein | has story | 1 pictures/papers
 - `rezlt` | Rezl Alte Tyerstein | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: David Tyerstein, Frieda Yehudit Tyerstein | has story
 - `shlomot` | Shlomo Elazar Tyerstein | b. 1935, d. 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: David Tyerstein, Frieda Yehudit Tyerstein | has story

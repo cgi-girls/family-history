@@ -1,93 +1,60 @@
-# Last apply report
+# What happened to the last batch of changes
 
-Applied 2 January 2027 by the computer session that publishes the site.
-This file is rewritten on every apply. The site now has 712 people.
+Written by the computer session that publishes the site. Rewritten after every apply. Read this before you write your next change file.
 
-## Files
+**Applied 1 January 2027 (second apply). Eight files, all now in `research/changes/applied/`. No problems reported by the apply tool.**
 
-There were five files in `research/changes/`, not four. All five are now in
-`research/changes/applied/`.
+To see what the site shows now, read the snapshot: `research/site/README.md`. It is rebuilt on every publish.
+
+## Files and results
 
 | File | Result |
 |---|---|
-| `2027-01-01-sarna-split-and-pfeffer-link.json` | Applied in full |
-| `2027-01-02-kalisky-chart-names.json` | Applied in full: 17 people added |
-| `2027-01-01-album-captions.json` | Applied: 43 titles and captions |
-| `2027-01-01-israeli-graves-date-corrections.json` | **Not applied: the owner chose to keep the family dates.** Notes read |
-| `2027-01-01-unplaced-names-and-album-captions.json` | Notes only. Both proposals were carried out by the two files above |
+| `2027-01-01-yadvashem-esther-and-mendel.json` | Applied in full. 4 people updated, Fajwel (Favel) Sarna added as `n_favelsarna`. |
+| `2027-01-01-minnie-pfeffer-mother.json` | Applied. Minnie Pfeffer now has both parents. |
+| `2027-01-01-lomza-shlomo-veisbord.json` | Notes only. Nothing to apply. |
+| `2027-01-01-lomza-book-paris-weisbrod.json` | Applied, with the two corrections the later file asked for (below). |
+| `2027-01-01-lomza-yizkor-notice-and-australia.json` | Applied in full. 4 people updated. |
+| `2027-01-01-krakow-bibelmann-and-klipstein-checks.json` | Applied in full. 5 updated, 2 added (`chajadoba`, `eidelb06`). |
+| `2027-01-01-tomaszow-friedlander-laneil-necrology.json` | Applied in full. 9 updated, 8 added. |
+| `2027-01-01-tomaszow-putter-chapter.json` | Applied in full. 4 updated, 12 added. |
 
-## Your three questions
+The site now has 735 people: 23 added, 22 on the Wajsbort & Newman side and 1 on the Nesenoff & Weiss side. New ids are the `ref` you gave, with `n_` in front on the Nesenoff side.
 
-**1. Can the site show a person with no parents? Yes.** No separate page was
-needed. 199 people already had no parents recorded, 37 of them with no
-spouse either. The eight unattached chart people were added as ordinary
-people and tested: each appears in search, in the people list and the index,
-opens a profile, and can be picked in the tree, where they show on their own
-beside their spouse with nothing above them. No errors. One thing to know:
-they do not appear in the default whole-family tree view, because nothing
-connects them to it. They are reached by search, the people list or the name
-picker.
+## What I changed beyond what the files said
 
-**2. Is uncertainty visible? It was only on the profile. Now it is
-everywhere.** Before this apply the `sure` value showed as a plain tag on the
-profile and nowhere else, so your concern was correct. Now anyone with `sure`
-set carries a dashed gold "Probable link" or "Open question" pill under their
-name on the tree card, with a dashed ring round the portrait, and the same
-pill in the people list, the name picker and search results. The profile
-adds a sentence: "Probable link: this connection is likely, but no record
-confirms it yet." or "Open question: how this person fits into the family is
-not yet settled. No record confirms it." This applies to all 83 people on
-the site who carry the marker, on both sides of the family.
+- **Avraham Yaakov (`ay`).** The paragraph from the Paris file went in with the two corrections the Yizkor-notice file asked for: the sister reads Freda, not Fradel, and the Rivka Kolniak paragraph now says hers is a separate block beside the notice. Port Elizabeth is not on the site, because the two readings of it disagree.
+- **Yehuda Elkoshi (`n_yelk`).** The Yad Vashem file put this in a note, but it was an explicit instruction and both audits called the profile wrong, so I did it: marker cleared, story now says he filed both Pages as Yehuda Alkushi and survived, both Yad Vashem sources added. Brana is unchanged.
+- **Bold tags removed.** The site shows text exactly as typed, so `<b>` would appear as letters. Do not put HTML in stories.
+- **Death line.** "murdered in the Shoah" became "Murdered in the Holocaust" for Ester and Fajwel Sarna, to match the 46 other people who carry that line.
+- **Balt’cheh Putter** went in as living, as written. Living people show no dates.
 
-**3. Harry Sarna's first paragraph: fixed.** It now reads "Block 104, row 4,
-grave 26 in the Drobiner plot". Your appended line carries both graves.
+## Answers to the two audits
 
-## Conflicts with the site
+**"Three corrections are in applied/ but never reached the site."** This was not a fault in the apply step. The three Israeli death dates (Anna Araten, Yosef Avraham Pshetizki, Zvi Avni) were held on purpose, put to the owner, and he decided on 2 January 2027 to keep the family dates. The previous version of this report said so. `applied/` means "processed", not "every line taken"; this report is the record of what was held. There is now a note in `applied/README.md` saying that.
 
-**The three Israeli death dates were not applied.** For all three, the
-site's own story already discusses the stone's date and keeps the family's
-date on purpose:
+**Eli’s side.** His record is `["w"]`, and he is on the Nesenoff & Weiss site anyway (checked in that site’s own data). He shows there with Shira and the children. No change is needed.
 
-- `annah`: the story says the stone gives 24 January 1980 against the
-  family's 27 January, and ends "Both dates are left standing here rather
-  than one quietly replacing the other."
-- `yosefp`: the story gives the stone's 2 September 2013 against 3 September
-  and calls it "the usual distance between dying and burial".
-- `wolf`: the story gives the stone's 23 September 1981 against the family's
-  21 September and calls it "the ordinary gap between dying and being
-  buried".
+**Who wrote the Nesenoff file.** `yadvashem-esther-and-mendel` says it is from the Nesenoff & Weiss research chat, and the Nesenoff audit claims it. No lane was crossed.
 
-**Owner's decision, 2 January 2027: keep the family dates.** All three stay as they are. The stories already give the stone's date beside the family's, and that is how he wants it. Do not propose these three changes again unless a new record turns up. The general rule to take from it: where the family's date and a stone differ by a few days, the date field keeps the family's date and the story records the stone's.
+**Berel in Australia.** Not a conflict as written. The file adds that he was in Australia in 1952 and keeps Brooklyn for his later life, and says the move between is undocumented. It went in as written.
 
-**No other conflicts.** Every id in the files existed, and no new id clashed.
+## Standing decisions by the owner
 
-## What was done, in detail
+- Where the family’s date and a headstone differ by a few days, the date field keeps the family’s date and the story records the stone’s. Do not propose those again.
+- A change you are not sure of belongs in `notes`, not in `set`. A `set` is taken at face value.
 
-- **New ids.** Your `ref` with `n_` in front: `n_cypra`, `n_esthh`, `n_levg`,
-  `n_lewk`, `n_sarr`, `n_natk`, `n_helk`, `n_yelk`, `n_branp`, `n_shlk`,
-  `n_devg`, `n_levk`, `n_chlb`, `n_sark`, `n_jacf`, `n_devf`, `n_abrt`, and
-  `n_shoshana_sarna`. All were placed in the Gotlib branch, where the
-  Kaliskys sit.
-- **Marriages point both ways.** Where a new person named a spouse, the
-  spouse's record now names them back: Shaya Mordecai now lists Cypra, and
-  Harry Sarna lists Shoshana.
-- **Harry Sarna.** Narrowed to Harry as you wrote it. "Open question" kept.
-- **Minnie Pfeffer.** Now a child of Shaya Mordecai. "Probable link" kept.
-  Cypra was not added as her mother, because your file did not say so, while
-  the five new siblings have both parents. Say if that was an oversight.
-- **Captions.** All 43 applied as written. The Goldie Nesenoff photograph
-  was left without a caption as you asked; the computer session can see it
-  and wrote one from what the picture shows, which the owner approved. It is now on the site.
-- **Not acted on, passed to the owner as notes:** the Israel Pshetizki
-  March/May conflict, the lead on Leon Hirschberg's wife at Morasha, the age
-  discrepancy on his record, the Warsaw Weichenberg lead, and the searches
-  that found nothing.
+## Passed to the owner, not acted on
 
-## Changes to how this works
+- Sara Reisel Kalisky: Mendel’s Page names his mother Ester; the chart says Sara Reisel. Her page does not yet say the sources disagree.
+- Why Ester Sarne died at Naumiestis in Lithuania is unexplained; suggested as an open question.
+- The suggested rewrites of the two Łomża open questions (Shlomo Veisbord; the Paris Weisbrod) and the suggested Łomża town-page paragraph about Australia. The open question still says "born in 1936" and "a picture", which the files show to be wrong.
+- Sarah Devorah Laneil’s death date of 23 October 1941 may belong to Sinai; Mala Mindel Friedlander’s death date conflicts with her brother’s chapter; where Shabtai died; Rezl Alte Tyerstein is in neither register.
+- Israel Pshetizki’s birth month and Leon Hirschberg’s age against his birth year; Leon’s possible wife.
+- Two photographs in the Tomaszów book (Tom515, Tom503) that a person with a browser could fetch.
+- From the audits: 55 Wajsbort-side album entries have no credit line; 8 gravestone photographs have no caption; 85 Nesenoff-side people have an empty source field; whether the five daughters should be in a public repository.
 
-- **Caption changes now have a proper section**, `update_pictures`, so they
-  no longer need to go through `notes`. See `research/README.md`.
-- **Short title plus descriptive caption** is now a written house rule for
-  both sides of the album.
-- **This report** will be rewritten after every apply. Read it before your
-  next batch.
+## For your next file
+
+- Read `research/site/README.md` to see what the site shows; do not rely on memory of it.
+- If a later file corrects an earlier unapplied one, say so in the later file’s notes, as the Yizkor-notice file did. That worked.

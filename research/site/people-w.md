@@ -286,7 +286,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Yehuda Dov Wajsbort (`yd`), Lea Wajsbort (`leav`)
 - **Married:** Rochel Wajsbort (`rochel`)
 - **Children:** Rabbi Moshe Yehuda Wajsbort (`zaide`), Eliezer Yitzchak Wajsbort (`lazer`), Zelig Wajsbort (`zelig`), Berel Wajsbort (`berel`), Freda Wajsbort (`freda`), Menachem Mendel Wajsbort (`mendelw`), Lea Wajsbort (`leaw`)
-- **Sources:** Yad Vashem: Avraham Yaakov Veisbord <https://collections.yadvashem.org/en/names/8591006>; Yad Vashem: Jankel Weisbort <https://collections.yadvashem.org/en/names/1542041>; Moshe Yehuda’s gravestone; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Yad Vashem: Yaakov Veisbord, from the Łomża yizkor book list <https://collections.yadvashem.org/en/names/10909510>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Yad Vashem: Jankel (Yaakov) Weisbort, baker of Łomża <https://collections.yadvashem.org/en/names/1542041>
+- **Sources:** Yad Vashem: Avraham Yaakov Veisbord <https://collections.yadvashem.org/en/names/8591006>; Yad Vashem: Jankel Weisbort <https://collections.yadvashem.org/en/names/1542041>; Moshe Yehuda’s gravestone; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Yad Vashem: Yaakov Veisbord, from the Łomża yizkor book list <https://collections.yadvashem.org/en/names/10909510>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Yad Vashem: Jankel (Yaakov) Weisbort, baker of Łomża <https://collections.yadvashem.org/en/names/1542041>; Sefer zikaron li-kehilat Lomzah, ed. Yom-Tov Lewinsky, Tel Aviv 1952 — full scan, Yizkor section <https://archive.org/details/nybc313862>
 
 **Story:**
 
@@ -297,6 +297,10 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > The book’s index lists the whole household together on page 369: “Yakob and Rachel”, then “Frieda”, then “Mendel”, then “Moshe and Zelig and Berl and Leiser” — the parents and the two children who were murdered, remembered by the four brothers who lived.
 >
 > A separate page of testimony, filed under Jankel Weisbort, gives the same man: born at Zaremb — Zaręby Kościelne — a baker, husband of Rakhel, of Łomża, murdered at Auschwitz in 1942. It settles where he was born, and it is why no birth of his brother Eliyahu Meir turns up in the Zambrów registers: by then the family was in Zaręby.
+>
+> The memorial entry his sons placed has now been read in the book itself rather than through the English index. It stands in the Yizkor section, which the book's own contents page gives as pages 363 to 377, under the heading "A monument to precious souls". The notice remembers "our dear father, Reb Yaakov", "our dear mother Rachel", "our dear brother Mendel" and "our dear sister Freda", and says of them that they were burned in the crematoria of Auschwitz. It is signed by Moshe, Zelig, Berl and Leizer and their families, in Australia. The surname is set in Hebrew as וויסברוד — Weisbrod — which is the spelling the book uses for the family throughout.
+>
+> Rivka Kolniak, the second submitter, did not sign this notice. Hers is a separate memorial block printed beside it, under its own heading.
 
 ## Khaim Volf Ze’ev Wajsbort  ·  `khaim`
 
@@ -443,7 +447,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Avraham Yaakov Wajsbort (`ay`), Rochel Wajsbort (`rochel`)
 - **Married:** Fania Wajsbort (`fania`)
 - **Picture (gravestone):** https://raw.githubusercontent.com/cgi-girls/family-history/main/pics/g-lazer.jpg · title "Lazer" · caption "Compartment 05, Row R, Grave 25. “Eliezer Yitzchak son of Avraham Yaakov Weisbord.” The register had anglicised him to Les Waisbort, which is why he was lost; his father’s name on the stone settles it." · no credit line
-- **Sources:** Family papers; Wajsbort tree on MyHeritage; Neuman Family tree on MyHeritage; Australian World War II Nominal Roll; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>
+- **Sources:** Family papers; Wajsbort tree on MyHeritage; Neuman Family tree on MyHeritage; Australian World War II Nominal Roll; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Melbourne Jewish burial register, JewishGen Worldwide Jewish Burial Registry <https://billiongraves.com/cemetery/Werribee-Park-Pioneer-Cemetery/163809>; Melbourne Chevra Kadisha, Find a grave <https://www.mck.org.au/search>; Sefer zikaron li-kehilat Lomzah, ed. Yom-Tov Lewinsky, Tel Aviv 1952 — full scan, Yizkor section, Weisbrod notice <https://archive.org/details/nybc313862>
 
 **Story:**
 
@@ -454,6 +458,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > A possible trace, not yet a certainty: the Melbourne Jewish burial register holds a Les Waisbort, died 21 January 1982. Lazer shortens to Les easily enough, and Wajsbort to Waisbort, and a family year of 1981 would square with a death in Tevet. But no Wajsbort of that spelling is in the register at all, so this is a lead to test, not a fact to rest on.
 >
 > Confirmed, and the lead was right. His stone at MCK Cemetery Springvale, Compartment 05, Row R, Grave 25, reads ר׳ אליעזר יצחק בר אברהם יעקב ויסברד — Eliezer Yitzchak son of Avraham Yaakov Weisbord — his own name and his father’s, exactly as the tree has them. The register anglicised him to Les Waisbort, which is why he had been hiding. It also corrects the date: he died on the 26th of Teveth 5742, which is 21 January 1982, not 1981, and was buried the next day. Beside him in Grave 26 lies Frances Waisbort, who died 3 Sep 1984 — his wife Fania under her English name.
+>
+> He is one of the four signatures on the family's memorial notice in the Lomza memorial book, placed from Australia, where the book writes him as Leizer: Moshe Weisbrod, Zelig, Berl and Leizer, and their families. The notice remembers their father, their mother, their brother Mendel and their sister Freda, and says they were burned in the crematoria of Auschwitz.
 
 ## Berel Wajsbort  ·  `berel`
 
@@ -462,7 +468,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Avraham Yaakov Wajsbort (`ay`), Rochel Wajsbort (`rochel`)
 - **Children:** Shmuel Wajsbort (`shmuelw`)
-- **Sources:** Family papers; Wajsbort tree on MyHeritage; Neuman Family tree on MyHeritage; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Find a Grave, Wajsbort records <https://www.findagrave.com/memorial/search?lastname=Wajsbort>
+- **Sources:** Family papers; Wajsbort tree on MyHeritage; Neuman Family tree on MyHeritage; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Find a Grave, Wajsbort records <https://www.findagrave.com/memorial/search?lastname=Wajsbort>; Sefer zikaron li-kehilat Lomzah, ed. Yom-Tov Lewinsky, Tel Aviv 1952 — full scan, Yizkor section, Weisbrod notice <https://archive.org/details/nybc313862>
 
 **Story:**
 
@@ -475,6 +481,10 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > He is not in Find a Grave. Thirty-one Wajsbort graves are recorded there, in Argentina, Poland, France, Australia and Switzerland, and not one of them is in New York. So his Brooklyn grave is either under a different spelling of the name, or in a cemetery whose records have not been put online. The New York Jewish burial societies keep their own registers, and that is where to ask next.
 >
 > Four spellings tried now — Wajsbort, Wajsbord, Weisbort, Weissbort — and he is in none of them. The only New York graves in the whole set are Maurice and Blanche Weisbort at New Montefiore in West Babylon, buried in the plot of the American Polotzker society, which points to Polotsk rather than Łomża and so is almost certainly another family. So his grave is not in any online index under a spelling we can guess. What would find it is a New York death record for 1991, or the burial society his shul used.
+>
+> In 1952 he was in Australia. The memorial notice his family placed in the Lomza memorial book is signed by Moshe Weisbrod, Zelig, Berl and Leizer and their families, and the word that follows the signatures is אוסטרליה, Australia. The notices around it in the book are grouped by the country they were sent from.
+>
+> So all four surviving brothers were together in Australia when the book was compiled, and the move to Brooklyn came later. When he went, why, and whether he went alone are not known, and no record of the crossing has been found.
 
 ## Freda Wajsbort  ·  `freda`
 
@@ -483,13 +493,17 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Facts:** Born February 15, 1921; Died Murdered in the Holocaust; Places Łomża; Family line Wajsbort
 - **Shown on:** Wajsbort & Newman site and the joined site
 - **Parents:** Avraham Yaakov Wajsbort (`ay`), Rochel Wajsbort (`rochel`)
-- **Sources:** Yad Vashem: Frida Veisbord <https://collections.yadvashem.org/en/names/14949734>; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>
+- **Sources:** Yad Vashem: Frida Veisbord <https://collections.yadvashem.org/en/names/14949734>; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Sefer zikaron li-kehilat Lomzah, ed. Yom-Tov Lewinsky, Tel Aviv 1952 — full scan, Yizkor section, Weisbrod notice <https://archive.org/details/nybc313862>
 
 **Story:**
 
 > Moshe Yehuda submitted her name as her brother. The record gives Auschwitz as the place of death.
 >
 > Named on page 369 of the Łomża memorial book’s memorial section.
+>
+> Her brothers remembered her by name. The memorial notice the surviving sons placed in the Lomza memorial book, in the Yizkor section among the notices sent from Australia, remembers their father Yaakov, their mother Rachel, their brother Mendel and their sister — and the Hebrew of that last name is פרידה, Frida, which is the Freda of this page. The notice says of them that they were burned in the crematoria of Auschwitz.
+>
+> So the one line her brothers were able to set in print for her, seven years after, names her among her parents and her brother.
 
 ## Menachem Mendel Wajsbort  ·  `mendelw`
 
@@ -1092,7 +1106,7 @@ Every person filed under this family line, oldest first, exactly as the site hol
 - **Parents:** Avraham Yaakov Wajsbort (`ay`), Rochel Wajsbort (`rochel`)
 - **Married:** Genia Wajsbort (`genia`)
 - **Children:** Helen Wajsbort (`helenw`)
-- **Sources:** Family papers; Wajsbort tree on MyHeritage; Neuman Family tree on MyHeritage; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Melbourne Chevra Kadisha, monument photographs <https://www.mck.org.au/search>
+- **Sources:** Family papers; Wajsbort tree on MyHeritage; Neuman Family tree on MyHeritage; Łomża memorial book, Yizkor section index <https://www.jewishgen.org/Yizkor/lomza/Lom909.html>; Łomża memorial book, name index <https://www.jewishgen.org/yizkor/lomza/lom909.html>; Melbourne Chevra Kadisha, monument photographs <https://www.mck.org.au/search>; Sefer zikaron li-kehilat Lomzah, ed. Yom-Tov Lewinsky, Tel Aviv 1952 — full scan, Yizkor section, Weisbrod notice <https://archive.org/details/nybc313862>
 
 **Story:**
 
@@ -1101,6 +1115,8 @@ Every person filed under this family line, oldest first, exactly as the site hol
 > One of the four brothers named together on page 369 of the Łomża memorial book.
 >
 > Not in the Melbourne Chevra Kadisha register, and the search for him was thorough rather than casual: eight spellings of the surname — Wajsbort, Waisbort, Weisbort, Wajsbord, Weisbord, Vajsbort, Waisbord, Wasbort and more — and then a sweep by first name across the whole register for Zelig, Genia, Chaya, Rochel and Freda, looking for any surname of this shape. Nothing. His brother Moshe Yehuda and his sister-in-law Mala Mindel are both in that register, so the family did use the Chevra Kadisha; Zelig’s household evidently did not. The likeliest answer is the Adass Israel cemetery at Springvale, which is run by its own trust and keeps records that this index does not reach. That would need an approach to Adass Israel directly.
+>
+> He is one of the four signatures on the family's memorial notice in the Lomza memorial book, placed from Australia: Moshe Weisbrod, Zelig, Berl and Leizer, and their families. The notice remembers their father, their mother, their brother Mendel and their sister Freda, and says they were burned in the crematoria of Auschwitz.
 
 ## Zelman Węgierko  ·  `zelmanw2`
 

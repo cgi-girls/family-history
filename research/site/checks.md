@@ -23,7 +23,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 
 ## Album pictures attached to someone not on the site: none
 
-## Living people who carry a date or a note (the rule is name and place only; read each note and say if it goes further): 42
+## Living people who carry a date or a note (the rule is name and place only; read each note and say if it goes further): 43
 
 - Shira Wajsbort (`shira`)
 - Berri Wajsbort (`berri`)
@@ -37,6 +37,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Susan Newman (`nSusan`)
 - Robert Newman (`nRobert`)
 - Yehudis Glicksberg (`yehudis`)
+- Balt’cheh Putter (`baltchehput`)
 - Ervin Meisels (`ervin`)
 - Shmuel Newman (`eu0`)
 - Rachayl Newman (`eu1`)
@@ -68,7 +69,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Perry Nesenoff (`n_perry`)
 - David Nesenoff (`n_david`)
 
-## People whose card name differs from their full name: 273
+## People whose card name differs from their full name: 281
 
 - Shira Wajsbort (`shira`) — full: Shira Wajsbort, née Nesenoff
 - Berri Wajsbort (`berri`) — full: Dovber (Berri) Wajsbort
@@ -93,6 +94,10 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Malka Friedlander (`malkal`) — full: Malka Friedlander, née Laneil
 - Frieda Yehudit Tyerstein (`frieda`) — full: Frieda Yehudit Tyerstein, née Friedlander
 - Sarah Devorah Laneil (`sarahl`) — full: Sarah Devorah Laneil, née Friedlander
+- Joseph Laneil (`joseflaneil`) — full: Joseph (Yosef) Laneil
+- Sinai Putter (`sinaiput2`) — full: Sinai Putter, son of Yoss’l
+- Baylah Shapiro (`baylahput`) — full: Baylah Shapiro, née Putter
+- Joseph Putter (`josefbsinai`) — full: Joseph Putter, son of Sinai
 - Rochel Friedlander (`rochelz`) — full: Rochel Friedlander, née Zuenz
 - Moshe Tzvi Newman (`ernie`) — full: Moshe Tzvi (Ernie) Newman
 - Yitzchok Aharon Neumann (`ignac`) — full: Yitzchok Aharon (Ignac) Neumann
@@ -174,6 +179,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Pessy Wajsbort (`pessy`) — full: Pessy Wajsbort, née Bacher
 - Dina Rosenbaum (`dinar`) — full: Dina Rosenbaum, née Wajsbort
 - Helen Wajsbort (`helenw`) — full: Helen (Chaya Rochel) Wajsbort
+- Yosef Friedlander (`yoseffr`) — full: Yosef (Yoss'l) Friedlander
 - Masha Friedlander (`mashaf`) — full: Masha Friedlander, née Szpisajzen
 - Israel Pshetizki (`israelp`) — full: Israel Pshetizki (Przetycki)
 - Henia Dacha Nagel (`heniap`) — full: Henia Dacha Nagel, née Joskowicz
@@ -314,8 +320,11 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Rachel Wilhelm (`rachelpo`) — full: Rachel Wilhelm, née Popper
 - Leon Araten (`leona`) — full: Leon (Aryeh Leib) Araten
 - Milly Nesenoff (`n_milly`) — full: Milly Nesenoff, née Gilburg
+- Hersh Kalisky (`n_hershkal`) — full: Tzvi (Hersh) Kalisky
 - Cypra Kalisky (`n_cypra`) — full: Cypra Kalisky, née Migdal
 - Dvora Kalisky (`n_dvorakalisky`) — full: Dvora (Deborah) Kalisky, née Weichenberg
+- Esther Sarna (`n_estherkal`) — full: Ester Sarne, née Kaliski
+- Favel Sarna (`n_favelsarna`) — full: Fajwel (Favel) Sarna
 - Sarah Reshotko (`n_sarahkal`) — full: Sarah Reshotko, née Kalisky
 - Miriam Sarna (`n_miriamkal`) — full: Miriam Sarna, née Kalisky
 - Ruth Gotlib (`n_ruth`) — full: Ruth (Rivka) Gotlib, née Kalisky
@@ -344,10 +353,18 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Sarah Raisel Flusberg (`n_sark`) — full: Sarah Raisel Flusberg, née Kalisky
 - Devorah Golda Twerski (`n_devf`) — full: Devorah Golda Twerski, née Flusberg
 
-## People marked as uncertain: 83
+## People marked as uncertain: 90
 
+- Meir Laneil (`meirlaneil`) — Probable link
+- Fraida Friedlander (`fraidafr`) — Probable link
+- Baila Friedlander (`bailafr`) — Probable link
+- R’ Mendl Putter (`mendlput`) — Probable link
+- Baylah Shapiro (`baylahput`) — Probable link
+- Balt’cheh Putter (`baltchehput`) — Open question
+- Helya Putter (`helyaput`) — Probable link
 - Rabbi Moshe Eibeshitz (`moshee`) — Probable link
 - Estera Neumann (`estera`) — Probable link
+- Eidel Bibelmann (`eidelb06`) — Probable link
 - Malka Weinberger (`malkaw`) — Probable link
 - Matyu Hellinger (`matyu`) — Probable link
 - Rabbi Yaakov Koppel Likover (`yaakovkop`) — Probable link
@@ -391,6 +408,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Babette Schulz (`babette`) — Probable link
 - Israel Wilhelm (`israelwi`) — Probable link
 - Rachel Wilhelm (`rachelpo`) — Probable link
+- Zlata Laneil (`zlatalaneil`) — Probable link
 - Noach Nesenoff (`n_noach`) — Probable link
 - Zalman Ber Gilburg (`n_zalmanber`) — Probable link
 - Fanny Nesenoff (`n_fanny`) — Open question
@@ -401,9 +419,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Cypra Kalisky (`n_cypra`) — Probable link
 - Nathan Weichenberg (`n_nathanweich`) — Probable link
 - Chaya Weichenberg (`n_chayaweich`) — Probable link
-- Esther Kalisky (`n_estherkal`) — Probable link
 - Deborah Gotlib (`n_deborahgotlib`) — Probable link
-- Yehuda Elkoshi (`n_yelk`) — Probable link
 - Brana Elkoshi (`n_branp`) — Probable link
 - László “Louis” Weisz (`n_laszlo`) — Probable link
 - Zena Levitsky (`n_zena`) — Open question
@@ -451,17 +467,23 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Rabbi Yosef Chaim HaKohen Rosenfeld (`n_rosenfeld`)
 - Natan Feffer & Brucha Rzezak (`n_natanfeffer`)
 
-## Not living, with no dates at all: 192
+## Not living, with no dates at all: 199
 
 - Nachum Bachrach (`nachum`)
 - Yosef Bachrach (`yosefb`)
 - Yerachmiel Friedlander (`yer`)
+- Meir Laneil (`meirlaneil`)
+- Joseph Laneil (`joseflaneil`)
+- Chava Friedlander (`chavafr`)
 - Leibush Friedlander (`leibush`)
 - Josef Friedlander (`josefb`)
 - Aron Friedlander (`aron`)
+- Fraida Friedlander (`fraidafr`)
+- Baila Friedlander (`bailafr`)
 - R’ Sinai Putter (`sinaip`)
 - Mala Putter (`malap`)
 - Yossl Putter (`yossl`)
+- Hirsch’l Putter (`hirschlput`)
 - Rochel Friedlander (`rochelz`)
 - Estera Neumann (`estera`)
 - Chankel Newman (`chankel`)
@@ -487,6 +509,7 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Aryeh Leib Friedlander (`aryehf`)
 - Yehudit Friedlander (`yehuditb`)
 - Rachel Friedlander (`rachelfn`)
+- Yosef Friedlander (`yoseffr`)
 - Mendel Neumann (`mendel0`)
 - Frimeth Neumann (`frimeth`)
 - Naftali Neumann (`naftali0`)
@@ -604,6 +627,8 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Pola Brand (`brpola`)
 - Chezkil Brand (`brchezkil`)
 - Sam Brand (`brsam`)
+- Shimon Aryeh Laneil (`shimonaryel`)
+- Zlata Laneil (`zlatalaneil`)
 - Noach Nesenoff (`n_noach`)
 - Zalman Ber Gilburg (`n_zalmanber`)
 - Fanny Nesenoff (`n_fanny`)
@@ -613,11 +638,9 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Sara Reisel Kalisky (`n_sarareisel`)
 - Shaya Mordecai Kalisky (`n_shayamordecai`)
 - Cypra Kalisky (`n_cypra`)
-- Menakhem Mendel Kalisky (`n_mendelkalisky`)
 - Dvora Kalisky (`n_dvorakalisky`)
 - Nathan Weichenberg (`n_nathanweich`)
 - Chaya Weichenberg (`n_chayaweich`)
-- Esther Kalisky (`n_estherkal`)
 - Deborah Gotlib (`n_deborahgotlib`)
 - Yehuda Elkoshi (`n_yelk`)
 - Brana Elkoshi (`n_branp`)
@@ -646,10 +669,9 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Devorah Golda Twerski (`n_devf`)
 - Abraham Joshua Twerski (`n_abrt`)
 
-## Not living, with no story: 163
+## Not living, with no story: 159
 
 - Nachum Bachrach (`nachum`)
-- Leibush Friedlander (`leibush`)
 - Josef Friedlander (`josefb`)
 - Aron Friedlander (`aron`)
 - Idesa Friedlander (`idesa`)
@@ -667,7 +689,6 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Jakob Cyna Hirschberg (`jcyna`)
 - Abraham Hirschberg (`abrah`)
 - Rachel Hirschberg (`rachelk`)
-- Eidel Bibelmann (`eidel`)
 - Dawid Leib Hirschberg (`dawidl`)
 - Lazar Hirschberg (`lazar`)
 - Wolf Hirsch Hirschberg (`wolfh`)
@@ -694,7 +715,6 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Lily Neumann (`lilyn`)
 - Rivka Wajsbort (`rivkav`)
 - Noach Wajsbort (`noakhv`)
-- David Tyerstein (`davidt`)
 - Hudessa Hirschberg (`hudessa`)
 - Elka Rywka Hirschberg (`elka`)
 - David Hirschberg (`davidhi`)
@@ -704,7 +724,6 @@ Lists a computer can work out from the data. "none" means the check passed. Long
 - Noe Bibelmann (`noe`)
 - Wolf Hirsch Bibelmann (`wolfb`)
 - Yehudit Friedlander (`yehuditb`)
-- Rachel Friedlander (`rachelfn`)
 - Chawa Grand (`chawae`)
 - Matla Orbuch (`matlae`)
 - Moszko Wolf Elbaum (`moszkoe`)
