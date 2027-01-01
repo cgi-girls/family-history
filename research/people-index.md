@@ -1,0 +1,700 @@
+# Everyone on the site right now
+
+Rebuilt automatically every time the site is published. 694 people, sorted by surname.
+Each line: id | full name | card name | dates | places | side (w = Wajsbort & Newman, n = Nesenoff & Weiss) | parents | married | other names.
+The full record for a person, with story and sources, is the line in `family.json` that starts `{"id":"<their id>"`.
+
+- `annah` | Anna Araten, née Hirschberg | card: Anna Araten | b. January 7, 1908, d. January 27, 1980 | Antwerp and Herzliya | side w | parents: Cyna Hirschberg, Rosa Hirschberg | married: Leon Araten | has story
+- `leona` | Leon (Aryeh Leib) Araten | card: Leon Araten | d. June 29, 1994 | Antwerp and Herzliya | side w | married: Anna Araten | has story
+- `cAvital` | Avital Arnon | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `aliza` | Aliza Augustine, née Klipstein | card: Aliza Augustine | living | side w | parents: Emil Klipstein, Leone Klipstein | has story
+- `leopolda` | Leopold Auslander | dates unknown | side w | married: Regina Auslander
+- `regina` | Regina Auslander, née Hellinger | card: Regina Auslander | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger | married: Leopold Auslander
+- `naomia` | Naomi Avni, née Edelstein | card: Naomi Avni | b. March 27, 1904, d. April 26, 1988 | Petach Tikva | side w | parents: Wolf Eidelstein | married: Zvi Ze’ev Avni | has story
+- `wolf` | Zvi Ze’ev (Wolf Hirsch) Avni, born Klipstein | card: Zvi Ze’ev Avni | b. November 18, 1899, d. September 21, 1981 | Bochnia, then Petach Tikva | side w | parents: Lazar Klipstein, Rosa Klipstein | married: Naomi Avni | has story
+- `avrahamb` | Avraham Bachrach | d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Nachum Bachrach, Tzipa Bachrach | has story
+- `estherb` | Esther Bachrach | d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Nachum Bachrach, Tzipa Bachrach | has story
+- `leab` | Lea Bachrach | d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Nachum Bachrach, Tzipa Bachrach | has story
+- `moshebk` | Moshe Bachrach | d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Nachum Bachrach, Tzipa Bachrach | has story
+- `nachum` | Nachum Bachrach | dates unknown | Łomża | side w | married: Tzipa Bachrach
+- `tzipa` | Tzipa Bachrach, née Wajsbort | card: Tzipa Bachrach | b. September 24, 1879, d. Murdered in the Holocaust, murdered in the Holocaust | Zambrów or Zaręby Kościelne, then Łomża | side w | parents: Yehuda Dov Wajsbort, Lea Wajsbort | married: Nachum Bachrach | has story
+- `yosefb` | Yosef Bachrach | dates unknown | side w | parents: Nachum Bachrach, Tzipa Bachrach | has story
+- `jack` | Jacob (Jack) Band | card: Jacob Band | b. 1916, d. 2011 | side w | married: Melanie Bouton | has story
+- `berl` | Berl (Bernat, Albert) Baum | card: Berl Baum | b. about 1870 | Svidník | side w | married: Malka Baum | has story
+- `malkah` | Malka (Malvina) Baum, née Hellinger | card: Malka Baum | b. about 1871, d. 1910 | Michalovce | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger | married: Berl Baum | has story
+- `chajae` | Chaja Hudes Berland, née Elbaum | card: Chaja Hudes Berland | b. November 1, 1866 | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum
+- `eidel` | Eidel Bibelmann, née Hirschberg | card: Eidel Bibelmann | b. July 5, 1864, d. June 7, 1906 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg | married: Noe Bibelmann
+- `noe` | Noe Bibelmann | b. October 16, 1862, d. August 8, 1927 | Tarnów and Kraków | side w | married: Eidel Bibelmann
+- `wolfb` | Wolf Hirsch Bibelmann | b. October 31, 1889, d. September 28, 1918 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann
+- `belab` | Bela Blau | dates unknown | side w | married: Magda Blau | has story | 1 pictures/papers
+- `magdab` | Magda Blau, née Hellinger | card: Magda Blau | b. August 19, 1916, d. June 29, 2006 | Michalovce, Israel, then Melbourne | side w | parents: Ignac Hellinger, Berta Hellinger | married: Bela Blau | has story | 1 pictures/papers
+- `malib` | Mali Blau, née Hellinger | card: Mali Blau | d. 1944, murdered in the Holocaust | side w | parents: Yisroel Yitzchok Hellinger, Lidi Hellinger | has story
+- `n_rudolfb` | Rudolph Bloomfield | b. 6 Jun 1892, d. May 1963 | Brooklyn, then Yonkers | side n | aka: the witness, and not a relative | has story | 4 pictures/papers
+- `n_reginalang` | Regina Blumenfeld, née Lang | card: Regina Blumenfeld | b. c.1869 | Dolný Moštenec | side n | married: Samuel Blumenfeld | aka: Ben's maternal grandmother | has story
+- `n_samuelb` | Samuel Blumenfeld | b. c.1867, d. before Feb 1918 | Dolný Moštenec | side n | married: Regina Blumenfeld | aka: Ben's maternal grandfather | has story
+- `maryb` | Mary Blumenstein, née Katz | card: Mary Blumenstein | living | side w | parents: Bela Katz, Margaret Katz | married: Sam Blumenstein | has story
+- `samb` | Sam Blumenstein | living | side w | married: Mary Blumenstein
+- `cAvia` | Avia Bochnik | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `hendel` | Hendel Bogler, née Bibelmann | card: Hendel Bogler | b. September 14, 1894 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann | has story
+- `henri` | Henri Bouton | dates unknown | side w | married: Melanie Bouton
+- `melanie` | Melanie (Malka) Bouton, née Klipstein | card: Melanie Bouton | b. August 8, 1929, d. October 29, 2019 | Kraków, Paris, New York and Lake Worth | side w | parents: Sinai Klipstein, Rose Klipstein | married: Henri Bouton, Jacob Band | has story | portrait
+- `william` | William Bouton | b. 1957, d. 1972 | side w | parents: Henri Bouton, Melanie Bouton
+- `brchezkil` | Chezkil Brand | dates unknown | Melbourne | side w | parents: Leibish Brand, Devorah Hinda Brand
+- `devorahh` | Devorah Hinda Brand, née Liberman | card: Devorah Hinda Brand | b. 1865, d. 1947 | Izbica, then Melbourne | side w | parents: Azriel Liberman, Sarah Liberman | married: Leibish Brand | has story | 1 pictures/papers
+- `bridis` | Idis Brand | dates unknown | Melbourne | side w | parents: Leibish Brand, Devorah Hinda Brand
+- `brisaac` | Isaac Brand | dates unknown | Melbourne | side w | parents: Leibish Brand, Devorah Hinda Brand
+- `brisrael` | Israel Brand | dates unknown | Melbourne | side w | parents: Leibish Brand, Devorah Hinda Brand | has story
+- `leibishb` | Leibish (Louis) Brand | card: Leibish Brand | b. about 1864, d. November 28, 1941 | Melbourne | side w | married: Devorah Hinda Brand | has story | 1 pictures/papers
+- `brpola` | Pola Brand | dates unknown | Melbourne | side w | parents: Leibish Brand, Devorah Hinda Brand
+- `brsam` | Sam Brand | dates unknown | Melbourne | side w | parents: Leibish Brand, Devorah Hinda Brand
+- `brsarahb` | Sarah Brand | dates unknown | Melbourne | side w | parents: Leibish Brand, Devorah Hinda Brand
+- `sarahe` | Sarah Leah Brand, née Elbaum | card: Sarah Leah Brand | b. about 1882, d. May 20, 1967 | Krasnobród, then Bnei Brak | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story
+- `brsol` | Sol Brand | dates unknown | Melbourne | side w | parents: Leibish Brand, Devorah Hinda Brand
+- `esterb` | Ester Braus, née Hirschberg | card: Ester Braus | b. September 5, 1887, d. 1943, murdered in the Holocaust | Kraków | side w | parents: Wolf Hirsch Hirschberg, Hudessa Hirschberg | has story
+- `aronb` | Aron Brenner | b. 1782 | Kraków | side w | married: Judes Ester Brenner | has story
+- `fischel` | Fischel Brenner | b. November 6, 1832, d. May 25, 1907 | Kraków | side w | parents: Aron Brenner, Judes Ester Brenner | married: Marya Rachel Brenner
+- `judes` | Judes Ester Brenner, née Pawliger | card: Judes Ester Brenner | b. about 1802, d. May 9, 1869 | Kraków | side w | married: Aron Brenner
+- `marya` | Marya Rachel Brenner, née Bader | card: Marya Rachel Brenner | b. about 1832, d. February 18, 1911 | Kraków | side w | married: Fischel Brenner | has story
+- `sprincza` | Sprincza (Jennie) Brugler, née Hellinger | card: Sprincza Brugler | dates unknown | Michalovce area | side w | parents: Shimon Hellinger, Yuta Hellinger
+- `alicer` | Alice Canick, née Rickel | card: Alice Canick | living | side w | parents: Ben Rickel, Bessie Rickel
+- `alexc` | Alexandria Casen, née Hellinger | card: Alexandria Casen | living | Melbourne | side w | parents: Eugene Hellinger, Lily Hellinger | married: Saul Glanc
+- `abrahamc` | Abraham Ceisler | b. 1941, d. Murdered in the Holocaust, murdered in the Holocaust | Prešov | side w | parents: Eugene Ceisler, Serene Ceisler | has story
+- `eugenec` | Eugene (Yaakov) Ceisler | card: Eugene Ceisler | b. December 4, 1904, d. 1944, murdered in the Holocaust | Prešov | side w | married: Serene Ceisler | has story | portrait
+- `herschlc` | Herschl Ceisler | b. 1935, d. Murdered in the Holocaust, murdered in the Holocaust | Prešov | side w | parents: Eugene Ceisler, Serene Ceisler
+- `leoc` | Leo Ceisler | b. 1939, d. Murdered in the Holocaust, murdered in the Holocaust | Prešov | side w | parents: Eugene Ceisler, Serene Ceisler
+- `meirc` | Meir Ceisler | b. 1933, d. Murdered in the Holocaust, murdered in the Holocaust | Prešov | side w | parents: Eugene Ceisler, Serene Ceisler | has story
+- `serene` | Serene (Sara) Ceisler, née Neumann | card: Serene Ceisler | b. 1907, d. 1942, murdered in the Holocaust | Kvakovce, then Prešov | side w | parents: Moric Neumann, Chana Neumann | married: Eugene Ceisler | has story | portrait | 1 pictures/papers
+- `cDina` | Dina Cohen | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `evad` | Eva Demsky, née Blau | card: Eva Demsky | living | Melbourne | side w | parents: Bela Blau, Magda Blau
+- `bronia` | Bronia Dresner, née Hirschberg | card: Bronia Dresner | b. July 2, 1912, d. September 18, 2011 | Kraków and New York | side w | parents: Cyna Hirschberg, Basia Hirschberg | has story
+- `simched` | Simcha Dresner | b. August 23, 1862, d. Murdered in the Holocaust, murdered in the Holocaust | Kraków | side w | has story | portrait
+- `moshee` | Rabbi Moshe Eibeshitz | b. about 1745 | Pińczów | side w | parents: Rabbi Yehuda Leib Eibeshitz | has story
+- `yehudae` | Rabbi Yehuda Leib Eibeshitz | dates unknown | Prague and Poland | side w | has story
+- `wolfeid` | Wolf Eidelstein | dates unknown | side w
+- `marcusei` | Marcus Isaac Eisenberg | b. about 1758, d. 1836 | Kraków | side w
+- `mosheei` | Moshe Berel Eisenberg | b. 1779, d. July 7, 1843 | Kraków | side w | parents: Marcus Isaac Eisenberg
+- `pinchasei` | Pinchas Eisenberg | b. 1793, d. February 5, 1872 | Kraków | side w | parents: Marcus Isaac Eisenberg
+- `yosefei` | Yosef Yitzchak Eisenberg | b. August 18, 1805, d. March 16, 1877 | Kraków | side w | parents: Marcus Isaac Eisenberg
+- `aryehe` | Aryeh Elbaum | dates unknown | Israel | side w | parents: Avraham Elbaum, Lea Rachel Elboym
+- `avrahame` | Avraham (Avrum) Elbaum | card: Avraham Elbaum | b. 1897, d. February 28, 1975 | Krasnobród, then Israel | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | married: Lea Rachel Elboym | has story | portrait
+- `azriele` | Azriel Elbaum | b. 1885 | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum
+- `bracha` | Bracha Elbaum, née Liberman | card: Bracha Elbaum | b. August 20, 1857, d. about 1942, murdered in the Holocaust | Krasnobród | side w | parents: Azriel Liberman, Sarah Liberman | married: Kalman Aryeh Leib Elbaum | has story
+- `chaimtz` | Chaim Tzvi Elbaum | dates unknown | Israel | side w | parents: Avraham Elbaum, Lea Rachel Elboym
+- `chawalib` | Chawa Chana Ruchla Elbaum, née Libel | card: Chawa Chana Ruchla Elbaum | d. about 1841 | Krasnobród | side w | married: Szymon Elbaum | has story
+- `cyrlae` | Cyrla Elbaum | b. 1889 | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum
+- `grynae` | Gryna Elbaum | b. about 1738 | Krasnobród | side w | married: Shlomo Tzvi Elbaum
+- `josefel` | Josef Elbaum | b. about 1768, d. December 12, 1818 | Krasnobród | side w | parents: Shlomo Tzvi Elbaum, Gryna Elbaum | married: Mala Rechla Elbaum | has story
+- `kalman` | Kalman Aryeh Leib Elbaum | b. March 31, 1857, d. 1911 | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum | married: Bracha Elbaum | has story
+- `lejzore` | Lejzor Elbaum | b. 1835, d. 1885 | Krasnobród | side w | parents: Szymon Elbaum, Chawa Chana Ruchla Elbaum | married: Pesia Telca Elbaum | has story
+- `lejzorb` | Lejzor Elbaum | b. 1887, d. 1888 | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story
+- `machlae` | Machla Elbaum | dates unknown | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum
+- `malarech` | Mala Rechla Elbaum | dates unknown | Krasnobród | side w | married: Josef Elbaum
+- `matlae1` | Matla Elbaum | b. December 26, 1860, d. April 19, 1861 | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum | has story
+- `michlae` | Michla Elbaum | b. about 1749, d. 1825 | Józefów | side w | parents: Rabbi Yaakov Koppel Likover
+- `moszkoe` | Moszko Wolf Elbaum | b. April 28, 1862 | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum
+- `pesiae` | Pesia Telca Elbaum, née Libel | card: Pesia Telca Elbaum | b. about 1830 | Krasnobród | side w | parents: Wolf Libel, Etla Libel | married: Lejzor Elbaum | has story
+- `yisroelj` | Rabbi Yisroel Leibs Elbaum | d. 1812 | Józefów | side w | parents: Rabbi Yaakov Koppel Likover | has story
+- `rivkag` | Rivka Gita Elbaum | dates unknown | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum
+- `rochlk` | Rochl Elbaum | b. about 1765 | side w | parents: Rabbi Yaakov Koppel Likover | has story
+- `shlomotz` | Shlomo Tzvi Elbaum | b. about 1736, d. by 1814 | Krasnobród | side w | parents: Rabbi Yaakov Koppel Likover | married: Gryna Elbaum | has story
+- `szymone` | Szymon Elbaum | b. about 1790, d. October 27, 1869 | Krasnobród | side w | parents: Josef Elbaum, Mala Rechla Elbaum | married: Chawa Chana Ruchla Elbaum | has story
+- `breindele` | Breindel Elboym, née Genzel | card: Breindel Elboym | b. July 19, 1927, d. June 16, 2007 | Jerusalem | side w | married: Yehoshua Elboym | has story | portrait
+- `hadassak` | Hadassa Elboym, née Kosofsky | card: Hadassa Elboym | dates unknown | Pardes Hanna | side w | married: Kalman Leib Elboym
+- `kalmanl` | Kalman Leib Elboym | b. December 7, 1923, d. December 3, 2007 | Krasnobród, then Pardes Hanna | side w | parents: Avraham Elbaum, Lea Rachel Elboym | married: Hadassa Elboym | has story | portrait
+- `leare` | Lea Rachel Elboym, née Tannenbaum | card: Lea Rachel Elboym | b. July 26, 1888 | Krasnobród, then Jerusalem | side w | married: Avraham Elbaum | has story | portrait
+- `yehoshuae` | Yehoshua Elboym | b. November 12, 1925, d. December 2006 | Krasnobród, then Jerusalem | side w | parents: Avraham Elbaum, Lea Rachel Elboym | married: Breindel Elboym | has story | portrait
+- `yosefe` | Yosef Yitzchak Elboym | b. September 4, 1952, d. December 1, 1998 | Israel | side w | parents: Yehoshua Elboym, Breindel Elboym | has story
+- `roslyne` | Roslyn Eldar, née Hellinger | card: Roslyn Eldar | living | Melbourne | side w | parents: Eugene Hellinger, Lily Hellinger | has story
+- `margite` | Margit (Mirl) Eller, née Neumann | card: Margit Eller | b. November 9, 1904, d. 1942, murdered in the Holocaust | Kvakovce, then Prešov | side w | parents: Moric Neumann, Chana Neumann | has story
+- `adolphe` | Adolph Englander | d. about 1944, murdered in the Holocaust | side w | married: Esther Englander | has story
+- `alberte` | Albert Englander | d. about 1944, murdered in the Holocaust | side w | parents: Adolph Englander, Esther Englander | has story
+- `ethel` | Esther (Ethel) Englander, née Baum | card: Esther Englander | b. December 3, 1903, d. April 1944, murdered in the Holocaust | Sabinov | side w | parents: Berl Baum, Malka Baum | married: Adolph Englander | has story
+- `pinchase` | Pinchas Ber (Albert) Englander | card: Pinchas Ber Englander | d. about 1944, murdered in the Holocaust | side w | parents: Adolph Englander, Esther Englander | has story
+- `n_feffer` | Rabbi Avraham David Feffer | b. c.1926, d. 2005 | Drobin, Poland | side n | aka: Drobin cousin | has story
+- `etele` | Etel Feil, née Elbaum | card: Etel Feil | b. 1886, d. about 1942, murdered in the Holocaust | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story
+- `selda` | Selda Feldmaus, née Rickel | card: Selda Feldmaus | b. August 18, 1894 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel | has story
+- `leahf` | Leah Fischweicher, née Wajsbort | card: Leah Fischweicher | living | Florida | side w | parents: Yankel Wajsbort, Devorah Wajsbort | married: Mendy Fischweicher | has story
+- `mendyf` | Mendy Fischweicher | living | side w | married: Leah Fischweicher
+- `hudese` | Hudes Edna Flumenbaum, née Elbaum | card: Hudes Edna Flumenbaum | b. 1895, d. 1942, murdered in the Holocaust | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story
+- `paulina` | Paulina Frei, née Bibelmann | card: Paulina Frei | b. February 28, 1897 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann | has story
+- `rachelf` | Rachel Fried, née Neumann | card: Rachel Fried | d. Murdered in the Holocaust, murdered in the Holocaust | side w | parents: Herman Neumann, Estera Neumann | has story
+- `ahuvaf` | Ahuva Friedlander | living | Israel | side w | parents: Sinai Friedlander, Chana Friedlander
+- `alonf` | Alon Friedlander | living | Israel | side w | parents: Yerachmiel Friedlander, Masha Friedlander
+- `aron` | Aron Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
+- `aryehf` | Aryeh Leib Friedlander | dates unknown | side w | has story
+- `brachaf` | Bracha Friedlander | living | Israel | side w | parents: Yerachmiel Friedlander, Masha Friedlander
+- `chanaf` | Chana Friedlander | living | Israel | side w | married: Sinai Friedlander
+- `idesa` | Idesa Friedlander | b. March 25, 1867, d. November 26, 1890 | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
+- `josefb` | Josef Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
+- `leahp` | Leah Friedlander, née Putter | card: Leah Friedlander | b. 1846 | Tomaszów Lubelski | side w | parents: R’ Sinai Putter, Mala Putter | married: Yerachmiel Friedlander | has story
+- `leibush` | Leibush Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
+- `malaf` | Mala Mindel Friedlander | b. 1896, d. March 31, 1917 | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | has story
+- `malkal` | Malka Friedlander, née Laneil | card: Malka Friedlander | b. 1875, d. October 13, 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | married: Shabtai Friedlander | has story | portrait | 1 pictures/papers
+- `mashaf` | Masha Friedlander, née Szpisajzen | card: Masha Friedlander | b. November 15, 1928, d. August 7, 2008 | Tomaszów Lubelski, then Tel Aviv | side w | married: Yerachmiel Friedlander | has story | portrait
+- `meir` | Meir Friedlander | b. about 1889, d. 1937 | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander | married: Rivka Esther Friedlander | has story | portrait
+- `meirj` | Meir Friedlander | b. August 6, 1947, d. November 3, 2014 | Germany, then Tel Aviv | side w | parents: Yerachmiel Friedlander, Masha Friedlander | has story | portrait
+- `meirs` | Meir Friedlander, son of Sinai | card: Meir Friedlander | living | Israel | side w | parents: Sinai Friedlander, Chana Friedlander
+- `meirsh` | Meir Friedlander, son of Shabtai | card: Meir Friedlander | living | Israel | side w | parents: Shabtai Shepsel Friedlander, Tziporah Friedlander
+- `moshefn` | Moshe Friedlander | b. 1905, d. August 10, 1992 | Tomaszów Lubelski, then Netanya | side w | parents: Shabtai Friedlander, Malka Friedlander | has story | portrait
+- `mosheb` | Moshe Friedlander | b. about 1880, d. about 1942 | Warsaw | side w | parents: Yerachmiel Friedlander, Leah Friedlander | has story
+- `pesiat` | Pesia Telca Friedlander, née Elbaum | card: Pesia Telca Friedlander | b. 1877, d. about 1942, murdered in the Holocaust | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story | portrait
+- `rachelfn` | Rachel Friedlander | dates unknown | Tomaszów Lubelski, then Toronto | side w | parents: Shabtai Friedlander, Malka Friedlander
+- `rivka` | Rivka Esther Friedlander, née Elbaum | card: Rivka Esther Friedlander | b. 1894, d. September 7, 1979 | Krasnobród, Tomaszów Lubelski, then Israel | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | married: Meir Friedlander | has story | portrait
+- `rochelz` | Rochel Friedlander, née Zuenz | card: Rochel Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Rabbi Aryeh Leib Zuenz, the Maharal Tzintz | married: Shabtai Friedlander | has story
+- `shabtai` | Shabtai Friedlander | b. 1869, d. March 28, 1940, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander | married: Malka Friedlander | has story | portrait | 1 pictures/papers
+- `shabtaio` | Shabtai Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Aryeh Leib Friedlander | married: Rochel Friedlander | has story
+- `shabj` | Shabtai Shepsel Friedlander | b. October 14, 1929, d. September 3, 2018 | Tomaszów Lubelski, then Israel | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Tziporah Friedlander | has story | portrait
+- `sinaij` | Sinai Friedlander | b. August 8, 1930, d. January 18, 2007 | Tomaszów Lubelski, then Tel Aviv | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Chana Friedlander | has story | portrait
+- `sinais` | Sinai Friedlander | d. 2 Cheshvan 5702, October 1941 | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | has story
+- `sinaib` | Sinai Friedlander | d. Murdered in the Holocaust, murdered in the Holocaust | Lubycza | side w | parents: Yerachmiel Friedlander, Leah Friedlander | has story
+- `tzipf` | Tziporah Friedlander | living | Israel | side w | married: Shabtai Shepsel Friedlander
+- `tziporahf` | Tziporah Friedlander, daughter of Yerachmiel | card: Tziporah Friedlander | living | Israel | side w | parents: Yerachmiel Friedlander, Masha Friedlander
+- `yaacovf` | Yaacov Friedlander | living | Israel | side w | parents: Shabtai Shepsel Friedlander, Tziporah Friedlander
+- `yehuditb` | Yehudit Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Yerachmiel Friedlander, Leah Friedlander
+- `yerj` | Yerachmiel Friedlander | b. July 19, 1920, d. May 18, 2005 | Tomaszów Lubelski, then Tel Aviv | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Masha Friedlander | has story | portrait
+- `yer` | Yerachmiel Friedlander | dates unknown | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Rochel Friedlander | married: Leah Friedlander | has story
+- `rywkaw` | Rywka Garbarska, née Wajsbort | card: Rywka Garbarska | b. about 1825 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord, Dyszka Wajsbort | married: Maier Garbarski | has story
+- `maierg` | Maier Garbarski | dates unknown | Zaręby Kościelne | side w | married: Rywka Garbarska | has story
+- `n_dvosya` | Dvosya Gilburg | d. Killed 1941, murdered in the Holocaust | Babi Yar, Kyiv | side n | married: Zalman Ber Gilburg | aka: Milly's mother | has story
+- `n_zalmanber` | Zalman Ber Gilburg | dates unknown | Horodnitsa, Ukraine | side n | married: Dvosya Gilburg | aka: Milly's father | has story
+- `estherg` | Esther Glanc | living | side w | parents: Saul Glanc, Alexandria Casen
+- `robertg` | Robert Glanc | living | side w | parents: Saul Glanc, Alexandria Casen
+- `saulg` | Saul Glanc | dates unknown | side w | married: Alexandria Casen
+- `yehudis` | Yehudis Glicksberg, née Friedlander | card: Yehudis Glicksberg | living | Ramat Gan | side w | parents: Meir Friedlander, Rivka Esther Friedlander | has story
+- `juliah` | Julia Goldfinger, née Hellinger | card: Julia Goldfinger | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
+- `hadassag` | Hadassa Rosenthal Gostinsky, née Elbaum | card: Hadassa Rosenthal Gostinsky | dates unknown | Israel | side w | parents: Avraham Elbaum, Lea Rachel Elboym
+- `n_deborahgotlib` | Deborah Gotlib | dates unknown | New York | side n | parents: Nathan Ikhiel Gotlibowski, Ruth Gotlib | aka: Goldie's sister | has story
+- `n_helene` | Helene (Chaya) Gotlib | card: Helene Gotlib | b. 1937, d. 1939 | New York | side n | parents: Nathan Ikhiel Gotlibowski, Ruth Gotlib | has story
+- `n_ruth` | Ruth (Rivka) Gotlib, née Kalisky | card: Ruth Gotlib | b. 1903, d. 24 Mar 1968 | Drobin, Poland | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Nathan Ikhiel Gotlibowski | has story
+- `n_borukhmendel` | Borukh Mendel Gotlibowski | dates unknown | Sierpc, Poland | side n | aka: Nathan's father | has story
+- `n_nathan` | Nathan Ikhiel Gotlibowski | b. 14 Dec 1906, d. 6 Oct 1969 | Sierpc, Poland | side n | parents: Borukh Mendel Gotlibowski | married: Ruth Gotlib | aka: Gotlib · יחיאל נתן | has story
+- `chawae` | Chawa Grand, née Elbaum | card: Chawa Grand | b. November 1, 1853 | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum
+- `cChani` | Chani Greenfeld | living | Israel | side w | parents: Bentzi Kaplan, Rae Kaplan
+- `chavae` | Chava Rachel Grosman, née Elbaum | card: Chava Rachel Grosman | d. Murdered in the Holocaust, murdered in the Holocaust | Krasnobród | side w | parents: Kalman Aryeh Leib Elbaum, Bracha Elbaum | has story
+- `bettyn` | Betty Hahn, née Neumann | card: Betty Hahn | living | side w | parents: Eugene Newman, Rose Newman | married: Jonathan David Hahn
+- `jonhahn` | Jonathan David Hahn | living | side w | married: Betty Hahn
+- `levihahn` | Levi Hahn | living | side w | parents: Jonathan David Hahn, Betty Hahn
+- `shaindyh` | Shaindy Hahn | living | side w | parents: Jonathan David Hahn, Betty Hahn
+- `shimmyh` | Shimmy Hahn | living | side w | parents: Jonathan David Hahn, Betty Hahn
+- `yehudahh` | Yehuda Hahn | living | side w | parents: Jonathan David Hahn, Betty Hahn
+- `meirh` | Meir Handelsman | living | Israel | side w | parents: Moshe Handelsman, Rachel Handelsman
+- `mosheh` | Moshe Handelsman | b. 1915, d. June 21, 2004 | Jerusalem | side w | married: Rachel Handelsman | has story | portrait
+- `rachelh` | Rachel Handelsman, née Friedlander | card: Rachel Handelsman | b. 1918, d. September 17, 2002 | Tomaszów Lubelski, then Jerusalem | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Moshe Handelsman | has story | portrait
+- `yaacovh` | Yaakov Dovid Handelsman | living | Israel | side w | parents: Moshe Handelsman, Rachel Handelsman
+- `yaelhan` | Yael Handelsman | living | Israel | side w | parents: Yechiel Handelsman | has story
+- `yechielh` | Yechiel Handelsman | living | Israel | side w | parents: Moshe Handelsman, Rachel Handelsman
+- `ayelethei` | Ayelet Gila Heimowitz | living | side w | parents: David Shlomo Heimowitz, Jenny Heimowitz
+- `davidsh` | David Shlomo Heimowitz | living | side w | married: Jenny Heimowitz
+- `ilanhei` | Ilan Aaron Heimowitz | living | side w | parents: David Shlomo Heimowitz, Jenny Heimowitz
+- `jeffhei` | Jeff Michael Heimowitz | living | side w | parents: David Shlomo Heimowitz, Jenny Heimowitz
+- `jennyn` | Jenny Heimowitz, née Neumann | card: Jenny Heimowitz | living | side w | parents: Eugene Newman, Rose Newman | married: David Shlomo Heimowitz
+- `yaelhei` | Yael Devorah Heimowitz | living | side w | parents: David Shlomo Heimowitz, Jenny Heimowitz
+- `yaaron` | Aaron Hellinger, child of Yossel | card: Aaron Hellinger | dates unknown | Michalovce | side w | parents: Yossel Hellinger, Esther Hellinger
+- `adolfh` | Adolf Hellinger | dates unknown | Michalovce area | side w | parents: Heinrik Hellinger, Rosalia Hellinger
+- `andreah` | Andrea Hellinger, née Halperin | card: Andrea Hellinger | living | Melbourne | side w | married: Tom Hellinger
+- `aronh` | Aron Hellinger | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
+- `aronh2` | Aron Hellinger, son of Heinrik | card: Aron Hellinger | dates unknown | Michalovce area | side w | parents: Heinrik Hellinger, Rosalia Hellinger
+- `arturh2` | Artur Aryeh Hellinger | b. May 10, 1927, d. 1942, murdered in the Holocaust | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story
+- `arturh` | Artur Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger
+- `ashah` | Asha Hellinger | living | side w | parents: John Juda Hellinger, Elsa Hellinger
+- `avrahamjo` | Avraham Josef Hellinger | b. 1865 | Michalovce area | side w | parents: Yisroel Yitzchok Hellinger, Lidi Hellinger
+- `benh` | Ben Hellinger | living | Melbourne | side w | parents: Tom Hellinger, Andrea Hellinger
+- `benjaminh` | Benjamin Hellinger | b. 1860 | Michalovce area | side w | parents: Samuel Hellinger
+- `bertah` | Berta (Bracha) Hellinger, née Burger | card: Berta Hellinger | b. January 31, 1893, d. 1942, murdered in the Holocaust | Upor, then Michalovce | side w | married: Ignac Hellinger | has story | 1 pictures/papers
+- `carolinem` | Caroline Hellinger, née Majtlis | card: Caroline Hellinger | living | Melbourne | side w | married: Tom Hellinger
+- `chaimh` | Chaim Hellinger | dates unknown | side w | parents: David Hellinger, Eva Hellinger | married: Ella Hellinger | has story
+- `chanahe` | Chana Hellinger | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
+- `davidh` | David Hellinger | dates unknown | side w | parents: Yisroel Yitzchok Hellinger, Lidi Hellinger | married: Eva Hellinger | has story
+- `edoh` | Edo Eduard Hellinger | dates unknown | Michalovce area | side w | parents: Moishe Mendel Hellinger | married: Kato Hellinger | has story | 1 pictures/papers
+- `ella` | Ella Hellinger, née Weis | card: Ella Hellinger | dates unknown | side w | married: Chaim Hellinger
+- `elsa` | Elsa Hellinger, née Newman | card: Elsa Hellinger | b. February 11, 1919 | Michalovce, then Budapest | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | married: John Juda Hellinger | has story | 1 pictures/papers
+- `emilyh` | Emily Hellinger | living | Melbourne | side w | parents: Tom Hellinger, Andrea Hellinger
+- `ernesth` | Ernest Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story | 1 pictures/papers
+- `estherh` | Esther Hellinger, née Neumann | card: Esther Hellinger | b. 1876, d. December 13, 1944, murdered in the Holocaust | Kvakovce, then Michalovce | side w | married: Yossel Hellinger | has story | 1 pictures/papers
+- `eugenij` | Eugen Jacob Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story
+- `eugeneh` | Eugene (Shimon Chaim) Hellinger | card: Eugene Hellinger | b. October 13, 1918, d. June 21, 1976 | Košice, then Melbourne | side w | parents: Heinrik Hellinger, Rosalia Hellinger | married: Lily Hellinger | has story | portrait | 1 pictures/papers
+- `eugenei` | Eugene Hellinger, son of Ignac | card: Eugene Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger
+- `eva` | Eva (Chava) Hellinger, née Lowy | card: Eva Hellinger | dates unknown | side w | married: David Hellinger
+- `hayleyh` | Hayley Hellinger | living | Melbourne | side w | parents: Tom Hellinger, Caroline Hellinger
+- `heinrikh` | Heinrik (Shimon Chaim) Hellinger | card: Heinrik Hellinger | b. July 3, 1882, d. about 1944, murdered in the Holocaust | Michalovce, then Auschwitz | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger | married: Rosalia Hellinger | has story
+- `ignach` | Ignac (Yitzchak) Hellinger | card: Ignac Hellinger | b. December 4, 1885, d. 1942, murdered in the Holocaust | Michalovce | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger | married: Berta Hellinger | has story | 1 pictures/papers
+- `yitsu` | Itsu Hellinger, child of Yossel | card: Itsu Hellinger | dates unknown | Michalovce | side w | parents: Yossel Hellinger, Esther Hellinger
+- `jacobh` | Jacob Hellinger | dates unknown | side w | parents: Heinrik Hellinger, Rosalia Hellinger
+- `yudly` | John Juda (Yudly) Hellinger | card: John Juda Hellinger | b. April 1, 1920, d. September 10, 2004 | Košice, then Melbourne | side w | parents: Heinrik Hellinger, Rosalia Hellinger | married: Elsa Hellinger | has story | 1 pictures/papers
+- `yjolana` | Jolana Hellinger, child of Yossel | card: Jolana Hellinger | dates unknown | Michalovce | side w | parents: Yossel Hellinger, Esther Hellinger
+- `katoh` | Kato (Kayla) Hellinger | card: Kato Hellinger | d. October 6, 2005 | Melbourne | side w | married: Edo Eduard Hellinger | has story
+- `lajos` | Lajos Hellinger | b. 1893, d. 1915 | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger | has story
+- `lidi` | Lidi Hellinger, née Schiff | card: Lidi Hellinger | dates unknown | side w | married: Yisroel Yitzchok Hellinger
+- `lilyh` | Lily Hellinger, née Rutner | card: Lily Hellinger | b. November 29, 1925, d. January 2, 2006 | Tyachiv, then Melbourne | side w | married: Eugene Hellinger | has story | portrait | 1 pictures/papers
+- `magdolnah` | Magdolna Hellinger | dates unknown | Michalovce area | side w | parents: Heinrik Hellinger, Rosalia Hellinger
+- `ymarcel` | Marcel Hellinger, child of Yossel | card: Marcel Hellinger | dates unknown | Michalovce | side w | parents: Yossel Hellinger, Esther Hellinger
+- `margith` | Margit Hellinger | dates unknown | Michalovce area | side w | parents: Heinrik Hellinger, Rosalia Hellinger
+- `markh` | Mark Hellinger | living | Melbourne | side w | parents: Tom Hellinger, Caroline Hellinger
+- `markush` | Markus Hellinger | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
+- `matyu` | Matyu Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story
+- `maxh` | Maximilian (Max) Hellinger | card: Maximilian Hellinger | dates unknown | Michalovce, then Palestine | side w | parents: Ignac Hellinger, Berta Hellinger | married: Vera Hellinger | has story | 1 pictures/papers
+- `moishem` | Moishe Mendel Hellinger | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
+- `morrish` | Morris Hellinger | dates unknown | side w | parents: Heinrik Hellinger, Rosalia Hellinger
+- `nettih` | Netti (Necha) Hellinger, née Gluck | card: Netti Hellinger | b. 1846, d. September 1914 | Michalovce | side w | married: Samuel Hellinger
+- `oizer` | Oizer Hellinger | dates unknown | Michalovce | side w | parents: Ignac Hellinger, Berta Hellinger | has story
+- `pesl` | Pesl (Pepi) Hellinger, née Weinberger | card: Pesl Hellinger | b. about 1852, d. April 18, 1926 | Kravany, then Michalovce | side w | parents: Eliyahu Mordechai Weinberger, Malka Weinberger | married: Yaakov Dov Hellinger
+- `rosaliah` | Rosalia Hellinger, née Grunbaum | card: Rosalia Hellinger | dates unknown | side w | married: Heinrik Hellinger
+- `samuelh` | Samuel (Shmuel) Hellinger | card: Samuel Hellinger | b. 1835, d. August 10, 1924 | Michalovce | side w | parents: Shimon Hellinger, Yuta Hellinger | married: Netti Hellinger
+- `samuely` | Samuel Hellinger | b. 1862 | Michalovce area | side w | parents: Yisroel Yitzchok Hellinger, Lidi Hellinger
+- `yserena` | Serena Hellinger, child of Yossel | card: Serena Hellinger | dates unknown | Michalovce | side w | parents: Yossel Hellinger, Esther Hellinger
+- `shimon` | Shimon Hellinger | dates unknown | Michalovce area | side w | married: Yuta Hellinger
+- `yshimon` | Shimon Hellinger, child of Yossel | card: Shimon Hellinger | dates unknown | Michalovce | side w | parents: Yossel Hellinger, Esther Hellinger
+- `shlomoz` | Shlomo Zalman Hellinger | dates unknown | Michalovce area | side w | parents: Moishe Mendel Hellinger
+- `tomh` | Tom Hellinger | living | side w | parents: John Juda Hellinger, Elsa Hellinger | married: Caroline Hellinger, Andrea Hellinger
+- `verah` | Vera Hellinger | b. about 1923, d. June 29, 1999 | Melbourne | side w | married: Maximilian Hellinger | has story
+- `yaakovd` | Yaakov Dov Hellinger | b. November 18, 1849, d. December 11, 1921 | Stretava, then Michalovce | side w | parents: Shimon Hellinger, Yuta Hellinger | married: Pesl Hellinger | has story
+- `yidis` | Yidis Hellinger | dates unknown | side w | parents: Chaim Hellinger, Ella Hellinger | has story
+- `yisroely` | Yisroel Yitzchok Hellinger | d. before 1912 | Michalovce area | side w | parents: Shimon Hellinger, Yuta Hellinger | married: Lidi Hellinger | has story
+- `yossel` | Yossel (Joseph Eliyahu) Hellinger | card: Yossel Hellinger | b. 1874, d. December 11, 1944, murdered in the Holocaust | Michalovce | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger | married: Esther Hellinger | has story | 1 pictures/papers
+- `yutah` | Yuta (Juli) Hellinger | card: Yuta Hellinger | dates unknown | Michalovce area | side w | married: Shimon Hellinger
+- `hirsch` | Hirsch Hendlowicz | dates unknown | Kraków | side w | married: Rachel, wife of Hirsch Hendlowicz
+- `rachel0` | Rachel, wife of Hirsch Hendlowicz | dates unknown | Kraków | side w | married: Hirsch Hendlowicz
+- `abrah` | Abraham Hirschberg | b. April 22, 1859 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg
+- `baila` | Baila Gitl Hirschberg, née Schonker | card: Baila Gitl Hirschberg | b. December 10, 1830, d. October 6, 1912 | Kraków | side w | parents: Cyna Schonker, Chaja Doba Schonker | married: Markus Hirschberg
+- `basia` | Basia Hirschberg, née Lichtig | card: Basia Hirschberg | b. May 1, 1884, d. 1943, murdered in the Holocaust | Kraków and Brussels | side w | married: Cyna Hirschberg | has story
+- `sigmund` | Cyna (Sigmund) Hirschberg | card: Cyna Hirschberg | b. December 22, 1884, d. January 15, 1943, murdered in the Holocaust | Kraków and Brussels | side w | parents: Wolf Hirsch Hirschberg, Hudessa Hirschberg | married: Basia Hirschberg | has story | portrait
+- `cyna2` | Cyna Hirschberg | b. November 18, 1879, d. January 25, 1942 | Kraków and Antwerp | side w | parents: Mozes Israel Isser Hirschberg, Elka Rywka Hirschberg | married: Rosa Hirschberg | has story
+- `danh` | Dan Hirschberg | living | California | side w | parents: Emanuel Hirschberg | has story
+- `davidhi` | David Hirschberg | b. April 30, 1883, d. Murdered in the Holocaust, murdered in the Holocaust | Kraków | side w | parents: Mozes Israel Isser Hirschberg, Elka Rywka Hirschberg | married: Selda Hirschberg
+- `dawidl` | Dawid Leib Hirschberg | b. January 25, 1867 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg
+- `elka` | Elka Rywka Hirschberg, née Schenker | card: Elka Rywka Hirschberg | b. about 1858, d. August 12, 1929 | Kraków | side w | married: Mozes Israel Isser Hirschberg
+- `emanuelh` | Emanuel Hirschberg | b. August 24, 1912, d. August 14, 1972 | Antwerp and Brooklyn | side w | parents: Cyna Hirschberg, Rosa Hirschberg | has story | portrait
+- `hudessa` | Hudessa (Hedwig) Hirschberg, née Glazer | card: Hudessa Hirschberg | b. December 22, 1849, d. December 9, 1933 | Kraków | side w | married: Wolf Hirsch Hirschberg
+- `jcyna` | Jakob Cyna Hirschberg | b. May 15, 1855 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg
+- `jakob` | Jakob Hirschberg | b. about 1760, d. January 12, 1819 | Kazimierz, Kraków | side w | parents: Hirsch Hendlowicz, Rachel, wife of Hirsch Hendlowicz | married: Rebeka Hirschberg | has story
+- `jetty` | Jetty (Ida) Hirschberg | card: Jetty Hirschberg | b. September 26, 1881, d. after 1938 | Kraków, Antwerp and Brazil | side w | parents: Abraham Hirschberg
+- `lazar` | Lazar Hirschberg | b. October 5, 1874 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg
+- `leonh` | Leon Hirschberg (Yehuda Bar-Sinai) | card: Leon Hirschberg | b. March 25, 1915, d. June 29, 1988 | Scheveningen and Israel | side w | parents: Cyna Hirschberg, Rosa Hirschberg | has story | portrait | 2 pictures/papers
+- `markus` | Markus Hirschberg | b. March 5, 1827, d. June 14, 1900 | Kraków | side w | parents: Wolf Hirsch Hirschberg, Rozy Hirschberg | married: Baila Gitl Hirschberg | has story
+- `matylda2` | Matylda Hirschberg | b. about 1924, d. Murdered in the Holocaust, murdered in the Holocaust | Kraków | side w | parents: David Hirschberg, Selda Hirschberg
+- `mozesi` | Mozes Israel Isser Hirschberg | b. October 8, 1852, d. June 1, 1920 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg | married: Elka Rywka Hirschberg
+- `rachelk` | Rachel Hirschberg | b. November 16, 1861 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg
+- `rebeka` | Rebeka Hirschberg | d. after 1819 | Kraków | side w | parents: Nattan | married: Jakob Hirschberg
+- `rosah` | Rosa (Shoshanah) Hirschberg, née Aronsfrau | card: Rosa Hirschberg | b. April 25, 1882, d. January 25, 1942 | Kraków and Antwerp | side w | married: Cyna Hirschberg | has story
+- `rozy` | Rozy Hirschberg, née Izenberg | card: Rozy Hirschberg | b. about 1796, d. October 7, 1866 | Kraków | side w | parents: Moshe Berel Eisenberg | married: Wolf Hirsch Hirschberg
+- `salomonj` | Salomon Joseph Hirschberg | b. April 6, 1890, d. May 28, 1962 | Kraków and Israel | side w | parents: Wolf Hirsch Hirschberg, Hudessa Hirschberg | has story | portrait | 1 pictures/papers
+- `seldah` | Selda Hirschberg, née Hollender | card: Selda Hirschberg | b. 1887, d. Murdered in the Holocaust, murdered in the Holocaust | Bobowa and Kraków | side w | married: David Hirschberg
+- `wolfz` | Wolf Hirsch (Ze’ev) Hirschberg | card: Wolf Hirsch Hirschberg | b. October 25, 1850, d. August 26, 1926 | Kraków | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg | married: Hudessa Hirschberg | has story
+- `wolfh` | Wolf Hirsch Hirschberg | b. about 1794, d. October 14, 1849 | Kraków | side w | parents: Jakob Hirschberg, Rebeka Hirschberg | married: Rozy Hirschberg
+- `cNoah` | Noah Hodedi | living | Israel | side w | parents: Bentzi Kaplan, Rae Kaplan
+- `matylda` | Matylda Hollender, née Hirschberg | card: Matylda Hollender | b. April 13, 1878, d. 1940 | Kraków | side w | parents: Mozes Israel Isser Hirschberg, Elka Rywka Hirschberg | has story
+- `dennish` | Dennis Honig | living | Melbourne | side w | parents: Tuvia Honig, Magda Honig | married: Ida Honig
+- `idah` | Ida Honig, née Goldenshtein | card: Ida Honig | living | Melbourne | side w | married: Dennis Honig
+- `katieh` | Katie Honig | living | Melbourne | side w | parents: Tuvia Honig, Magda Honig
+- `magdah` | Magda Honig, née Englander | card: Magda Honig | b. July 24, 1926, d. December 13, 1995 | Košice, then Melbourne | side w | parents: Adolph Englander, Esther Englander | married: Tuvia Honig | has story | 1 pictures/papers
+- `tobiash` | Tuvia (Tibor) Honig | card: Tuvia Honig | d. August 22, 2000 | Melbourne | side w | married: Magda Honig | has story | 1 pictures/papers
+- `matilh` | Matil Horowitz, née Elbaum | card: Matil Horowitz | b. about 1725 | Józefów | side w | parents: Rabbi Yaakov Koppel Likover | has story
+- `lynnh` | Lynn Hunter, née Neumann | card: Lynn Hunter | living | side w | parents: Nandor Neumann, Bessie Neumann
+- `leibi` | Leib Ismach | dates unknown | Ostrołęka | side w | has story
+- `rivkii` | Rivki Ismach, née Tehilim | card: Rivki Ismach | dates unknown | Ostrołęka | side w | has story
+- `blumaj` | Bluma Jakubowitz | d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Yehoshua Jakubowitz, Rivka Yakubovitz | has story
+- `moshej` | Moshe Jakubowitz | d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Yehoshua Jakubowitz, Rivka Yakubovitz | has story
+- `yehoshuaj` | Yehoshua (Shiye) Jakubowitz | card: Yehoshua Jakubowitz | dates unknown | Łomża | side w | married: Rivka Yakubovitz | has story
+- `cAdi` | Adi Kachtan | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `n_branakal` | Brana Kaliski | b. 1919, murdered in the Holocaust | Drobin → Brussels | side n | parents: Elias Melech Kaliski, Sojcha Kaliski | aka: Elias's daughter | has story | portrait | 1 pictures/papers
+- `n_chanakal` | Chana Kaliski | b. 1910, murdered in the Holocaust | Drobin → Brussels | side n | parents: Elias Melech Kaliski, Sojcha Kaliski | aka: Elias's daughter | has story | portrait | 1 pictures/papers
+- `n_eliaskal` | Elias Melech Kaliski | murdered in the Holocaust | Drobin, Poland | side n | married: Sojcha Kaliski | aka: Estera, Chana and Brana's father | has story
+- `n_esterakal` | Estera Kaliski | b. 1908, murdered in the Holocaust | Drobin → Brussels | side n | parents: Elias Melech Kaliski, Sojcha Kaliski | aka: Elias's daughter | has story | portrait | 1 pictures/papers
+- `n_sojchakal` | Sojcha Kaliski | dates unknown | Drobin, Poland | side n | married: Elias Melech Kaliski | aka: Elias's wife | has story
+- `n_dvorakalisky` | Dvora (Deborah) Kalisky, née Weichenberg | card: Dvora Kalisky | dates unknown | Drobin, Poland | side n | parents: Nathan Weichenberg, Chaya Weichenberg | married: Menakhem Mendel Kalisky | aka: née Weichenberg · Ruth's mother | has story
+- `n_estherlask` | Esther Kalisky | d. 26 Jan 1980 | New York | side n | married: Zvi Harry Kalisky | aka: née Lask · Harry's wife | has story
+- `n_estherkal` | Esther Kalisky | dates unknown | Drobin, then America | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | aka: Ruth's sister | has story
+- `n_hershkal` | Hersh Kalisky | dates unknown | Poland | side n | married: Sara Reisel Kalisky | aka: Mendel's father | has story
+- `n_mendelkalisky` | Menakhem Mendel Kalisky | dates unknown | Drobin, Poland | side n | parents: Hersh Kalisky, Sara Reisel Kalisky | married: Dvora Kalisky | aka: Ruth's father | has story | 1 pictures/papers
+- `n_sarareisel` | Sara Reisel Kalisky | dates unknown | Poland | side n | married: Hersh Kalisky | aka: Mendel's mother | has story
+- `n_shayamordecai` | Shaya Mordecai Kalisky | dates unknown | Poland | side n | parents: Hersh Kalisky, Sara Reisel Kalisky | aka: Mendel's brother | has story
+- `n_zviharry` | Zvi Harry Kalisky | d. 11 Apr 1974 | Drobin → New York | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Esther Kalisky | aka: Ruth's brother | has story
+- `kalonymus` | Kalonymus | d. by 1769 | side w | has story
+- `davidkane` | David Kane | b. 1928, d. 2002 | Toulouse, then the United States | side w | parents: Marcus Klipstein, Manya Klipstein | has story
+- `jackiek` | Jackie Kane | living | side w | parents: David Kane
+- `sybilk` | Sybil Kane | living | side w | parents: David Kane
+- `bentzi` | Bentzi Kaplan | living | Jerusalem | side w | married: Rae Kaplan
+- `cItamar` | Itamar Kaplan | living | Israel | side w | parents: Bentzi Kaplan, Rae Kaplan
+- `cNetanel` | Netanel Kaplan | living | Israel | side w | parents: Bentzi Kaplan, Rae Kaplan
+- `rae` | Rae Kaplan, née Wajsbort | card: Rae Kaplan | living | Jerusalem | side w | parents: Rabbi Moshe Yehuda Wajsbort, Mala Mindel Wajsbort | married: Bentzi Kaplan | has story
+- `annat` | Ann Katz, née Atkinson | card: Ann Katz | living | Melbourne | side w | married: George Katz
+- `katz` | Bela (Albert) Katz | card: Bela Katz | b. 1913 | Melbourne | side w | married: Margaret Katz
+- `georgek` | George Katz | living | side w | parents: Bela Katz, Margaret Katz | married: Ann Katz
+- `jodiek` | Jodie Katz | living | Melbourne | side w | parents: George Katz, Ann Katz
+- `margaret` | Margaret Katz, née Newman | card: Margaret Katz | b. October 3, 1922 | Michalovce, Budapest and Melbourne | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | married: Bela Katz | has story
+- `melissak` | Melissa Katz | living | Melbourne | side w | parents: George Katz, Ann Katz
+- `cDvir` | Dvir Kirshenbaum | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `cEviatar` | Eviatar Kirshenbaum | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `cHodea` | Hodea Kirshenbaum | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `leahk` | Leah Kirshenbaum, née Wajsbort | card: Leah Kirshenbaum | living | Beit Shemesh | side w | parents: Rabbi Moshe Yehuda Wajsbort, Mala Mindel Wajsbort | married: Yukki Kirshenbaum | has story
+- `cNaomi` | Naomi Kirshenbaum | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `cTair` | Tair Kirshenbaum | living | Israel | side w | parents: Yukki Kirshenbaum, Leah Kirshenbaum
+- `yukki` | Yukki Kirshenbaum | living | Beit Shemesh | side w | married: Leah Kirshenbaum
+- `zeldak` | Zelda Klipper, née Hirschberg | card: Zelda Klipper | b. August 29, 1798 | Kraków | side w | parents: Jakob Hirschberg, Rebeka Hirschberg
+- `aronk49` | Aron Klipstein | b. about 1849 | Bochnia, then Nowy Sącz | side w | parents: Efroim Klipstein, Hinde Klipstein | has story
+- `asher` | Asher Klipstein | b. January 30 or 31, 1924, d. October 28, 1942, murdered in the Holocaust | Kraków | side w | parents: Izak Dawid Klipstein, Frania Klipstein | has story | portrait | 1 pictures/papers
+- `rumek` | Avraham (Rumek) Klipstein | card: Avraham Klipstein | b. January 28, 1910, d. 1976 | Bochnia, then Paris | side w | parents: Lazar Klipstein, Rosa Klipstein | has story
+- `chajafg` | Chaja Feiga Klipstein, née Grünhut | card: Chaja Feiga Klipstein | dates unknown | Bochnia, then Kraków | side w | married: Salomon Klipstein | has story
+- `chajaszg` | Chaja Sara Klipstein, née Zeughäuser | card: Chaja Sara Klipstein | dates unknown | Dąbrówka, near Bochnia | side w | married: Simon Klipstein | has story
+- `chajehf` | Chaje Hene Klipstein, née Feder | card: Chaje Hene Klipstein | dates unknown | Bochnia | side w | married: Pejsech Aron Klipstein | has story
+- `danuta` | Daniela (Danuta) Klipstein | card: Daniela Klipstein | b. 1926, d. July 31, 1944, murdered in the Holocaust | Kraków | side w | parents: Izak Dawid Klipstein, Frania Klipstein | has story | portrait | 1 pictures/papers
+- `davidkl` | David Klipstein | living | side w | parents: Emil Klipstein, Leone Klipstein
+- `dawidk04` | Dawid Klipstein | b. July 22, 1904 | Kraków | side w | parents: Salomon Klipstein, Chaja Feiga Klipstein | has story
+- `efraimk09` | Efraim Klipstein | b. October 28, 1909 | Kraków | side w | parents: Salomon Klipstein, Chaja Feiga Klipstein | married: Lola Klipstein | has story
+- `efroimk` | Efroim Klipstein | dates unknown | Bochnia | side w | married: Hinde Klipstein | has story
+- `emilek` | Emil Klipstein | b. January 24, 1933, d. December 11, 2012 | Toulouse, then New York and Florida | side w | parents: Marcus Klipstein, Manya Klipstein | married: Leone Klipstein | has story
+- `ethankl` | Ethan Klipstein | living | side w | parents: Jonathan Klipstein, Jean Klipstein
+- `fela` | Fela Klipstein, née Langer | card: Fela Klipstein | b. 1895 | Krynica, then Kraków | side w | married: Josef Klipstein
+- `frania` | Frania Klipstein, née Dresner | card: Frania Klipstein | b. January 16, 1892, d. August 27, 1935 | Kraków | side w | parents: Simcha Dresner | married: Izak Dawid Klipstein
+- `hindek` | Hinde Klipstein, née Reich | card: Hinde Klipstein | b. about 1814, d. 1884 | Bochnia | side w | parents: Lipman Reich, Beile Reich | married: Efroim Klipstein | has story
+- `isadork` | Isador Klipstein | dates unknown | side w
+- `izak` | Izak Dawid Klipstein | b. April 14, 1895, d. December 31, 1959 | Bochnia and Kraków | side w | parents: Lazar Klipstein, Rosa Klipstein | married: Frania Klipstein, Rozalia Klipstein | has story
+- `jeanmy` | Jean Klipstein, née Myerson | card: Jean Klipstein | living | side w | parents: Sam Myerson, Natalie Myerson | married: Jonathan Klipstein
+- `jerzy` | Jerzy Brauner Klipstein | b. July 23, 1926, d. after 1947 | Kraków | side w | parents: Izak Dawid Klipstein, Rozalia Klipstein | has story
+- `jonathank` | Jonathan Klipstein | living | side w | parents: Emil Klipstein, Leone Klipstein | married: Jean Klipstein
+- `josefk` | Josef Klipstein | b. June 27, 1898 | Bochnia, then Kraków | side w | parents: Lazar Klipstein, Rosa Klipstein | married: Fela Klipstein | has story
+- `leon` | Lazar (Leon) Klipstein | card: Lazar Klipstein | b. March 15, 1869, d. Murdered in the Holocaust, murdered in the Holocaust | Bochnia, then Kraków | side w | parents: Mojzesz Klipstein, Ryfka Klipstein | married: Rosa Klipstein | has story | portrait
+- `leones` | Leone Klipstein, née Saipe | card: Leone Klipstein | living | side w | parents: Louis Saipe, Rose Saipe | married: Emil Klipstein
+- `lolak` | Lola Klipstein, née Kluger | card: Lola Klipstein | dates unknown | Kraków | side w | married: Efraim Klipstein | has story
+- `lowellk` | Lowell Klipstein | living | side w | parents: Jonathan Klipstein, Jean Klipstein
+- `manya` | Manya (Miriam) Klipstein, née Sledz | card: Manya Klipstein | b. 1905, d. 1973 | Toulouse and New Rochelle | side w | married: Marcus Klipstein | has story
+- `marcusk` | Marcus Klipstein | b. February 16, 1904, d. October 24, 1994 | Bochnia, Toulouse and New Rochelle | side w | parents: Lazar Klipstein, Rosa Klipstein | married: Manya Klipstein | has story
+- `maurycyk` | Maurycy Klipstein | b. January 7, 1940 | Kraków | side w | parents: Efraim Klipstein, Lola Klipstein | has story
+- `mojzeszk` | Mojzesz Klipstein | dates unknown | Bochnia | side w | married: Ryfka Klipstein | has story
+- `mordechaik` | Mordechai Klipstein | dates unknown | Bochnia, then Kraków | side w | parents: Lazar Klipstein, Rosa Klipstein | has story
+- `nussenk` | Nüssen Klipstein | dates unknown | Bochnia | side w | married: Ryfka Klipstein | has story
+- `pejsechk` | Pejsech Aron Klipstein | dates unknown | Bochnia | side w | married: Chaje Hene Klipstein | has story
+- `rachellk` | Rachel Lea Klipstein | b. 1900 | Kraków | side w | parents: Salomon Klipstein, Chaja Feiga Klipstein | has story
+- `rosa` | Rosa Klipstein, née Hirschberg | card: Rosa Klipstein | b. February 20, 1869, d. Murdered in the Holocaust, murdered in the Holocaust | Kraków and Bochnia | side w | parents: Markus Hirschberg, Baila Gitl Hirschberg | married: Lazar Klipstein | has story
+- `rose` | Rose (Shoshana) Klipstein, née Rickel | card: Rose Klipstein | b. April 19, 1904, d. June 9, 1996 | Kraków, Paris and Lake Worth | side w | parents: Wolf Rickel, Liebe Keile Rickel | married: Sinai Klipstein | has story
+- `rozalia` | Rozalia Klipstein, née Brauner | card: Rozalia Klipstein | b. October 17, about 1896, d. after 1947 | Kraków | side w | married: Izak Dawid Klipstein | has story
+- `ryfkak` | Ryfka Klipstein, née Korngut | card: Ryfka Klipstein | dates unknown | Bochnia | side w | married: Mojzesz Klipstein
+- `ryfkaros` | Ryfka Klipstein, née Rosner | card: Ryfka Klipstein | dates unknown | Bochnia | side w | married: Nüssen Klipstein | has story
+- `salomonk` | Salomon Klipstein | dates unknown | Bochnia | side w | parents: Mojzesz Klipstein, Ryfka Klipstein | married: Chaja Feiga Klipstein | has story
+- `samanthak` | Samantha Rose Klipstein | living | side w | parents: Jonathan Klipstein, Jean Klipstein
+- `sarak` | Sara Klipstein | dates unknown | Bochnia | side w | parents: Mojzesz Klipstein, Ryfka Klipstein | has story
+- `sarak02` | Sara Klipstein | b. 1902 | Kraków | side w | parents: Salomon Klipstein, Chaja Feiga Klipstein | has story
+- `simonkl` | Simon Klipstein | dates unknown | Dąbrówka, near Bochnia | side w | married: Chaja Sara Klipstein | has story
+- `sinaik` | Sinai Klipstein | b. January 30, 1897, d. March 25, 1993 | Bochnia, Kraków, Paris and Lake Worth | side w | parents: Lazar Klipstein, Rosa Klipstein | married: Rose Klipstein | has story | 1 pictures/papers
+- `rivkakol` | Rivka Kolniak | dates unknown | South Africa | side w | has story
+- `chanek` | Chane Korn, née Klipstein | card: Chane Korn | dates unknown | Bochnia | side w | married: Simon Korn | has story
+- `efroimk10` | Efroim Korn | b. March 19, 1910 | Bochnia | side w | parents: Simon Korn, Chane Korn | has story
+- `hindek08` | Hinde Korn | b. May 30, 1908 | Bochnia | side w | parents: Simon Korn, Chane Korn
+- `leakorn` | Lea Korn | b. 1904 | Bochnia | side w | parents: Simon Korn, Chane Korn
+- `simonkorn` | Simon Korn | dates unknown | Bochnia | side w | married: Chane Korn | has story
+- `taubesk` | Taube Scheindel Korn | b. 1903 | Bochnia | side w | parents: Simon Korn, Chane Korn
+- `jochwet` | Jochwet Kornhauser, née Bibelmann | card: Jochwet Kornhauser | b. August 5, 1888 | Kraków | side w | parents: Noe Bibelmann, Eidel Bibelmann | has story
+- `avikw` | Avi Kwalwasser | living | Pound Ridge, New York | side w | married: Danielle Kwalwasser | has story
+- `daniellekw` | Danielle Kwalwasser | living | Pound Ridge, New York | side w | married: Avi Kwalwasser | has story
+- `jasonkw` | Jason Kwalwasser | living | Pound Ridge, New York | side w | parents: Avi Kwalwasser, Danielle Kwalwasser | has story
+- `sarahl` | Sarah Devorah Laneil, née Friedlander | card: Sarah Devorah Laneil | b. 1909, d. October 23, 1941, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | has story | portrait | 2 pictures/papers
+- `lealn` | Lea Langleben, née Nozik | card: Lea Langleben | dates unknown | Łomża | side w | has story
+- `brakhal` | Brakha Laska, née Danziger | card: Brakha Laska | dates unknown | Łomża | side w | married: Yosef Laska | has story
+- `yosefl` | Yosef Laska | d. 1942, murdered in the Holocaust | Łomża | side w | married: Brakha Laska | has story
+- `mayal` | Maya Lee, née Blau | card: Maya Lee | living | Melbourne | side w | parents: Bela Blau, Magda Blau | has story
+- `n_charley` | Charley Levitsky | b. 2 Mar 1897 | Russia | side n | parents: George Levitsky, Zena Levitsky | aka: Estelle's brother | has story
+- `n_george` | George Levitsky | b. c.1858 | Russia | side n | married: Zena Levitsky | aka: also recorded as Harry | has story
+- `n_louislevitsky` | Louis Levitsky | b. c.1855, d. 2 Apr 1924 | Russia; died Manhattan | side n | aka: probably not a relation | has story | 1 pictures/papers
+- `n_zena` | Zena Levitsky | b. c.1861 | Russia | side n | married: George Levitsky | aka: Ezacher · Ezachier · Czachie · Ezackie · Ezachic | has story | 1 pictures/papers
+- `n_davidlevitt` | David Levitt | b. c.1895 | Russia | side n | parents: George Levitsky, Zena Levitsky | aka: Estelle's brother | has story
+- `etlalib` | Etla Libel, née Szpur | card: Etla Libel | dates unknown | Krasnobród | side w | married: Wolf Libel
+- `wolflib` | Wolf Libel | dates unknown | Krasnobród | side w | married: Etla Libel
+- `azriell` | Azriel Liberman | d. 1881 | Izbica | side w | married: Sarah Liberman | has story
+- `saralib` | Sarah Liberman, née Drexler | card: Sarah Liberman | b. 1817, d. 1882 | Izbica | side w | married: Azriel Liberman
+- `leeu` | Lee Lichter, née Ungerleider | card: Lee Lichter | living | Westlake Village, California | side w | parents: Irving Bernard Ungerleider, Esther Ungerleider
+- `yaakovkop` | Rabbi Yaakov Koppel Likover | b. about 1695, d. 1769 | Łukowa, near Tarnogród | side w | parents: Kalonymus | has story
+- `chayaf` | Chaya Feiga List, née Wajsbort | card: Chaya Feiga List | b. September 1879 | Ostrów Mazowiecka | side w | parents: Yehuda Dov Wajsbort, Lea Wajsbort | has story
+- `sueu` | Sue Love, née Ungerleider | card: Sue Love | living | Dayton, Ohio | side w | parents: Irving Bernard Ungerleider, Esther Ungerleider
+- `n_bessie` | Bessie / Jennie Markoff, née Schneider | card: Bessie / Jennie Markoff | b. c.1882 | 79 Suffolk Street | side n | parents: Jos. Schneider, Lena Schneider | married: Louis Markoff | aka: Gloria's grandmother | has story
+- `n_estelle` | Esther “Estelle” Markoff, née Levitt | card: Esther “Estelle” Markoff | b. c.1903 | 1480 Madison Avenue | side n | parents: George Levitsky, Zena Levitsky | married: Samuel “Bert” Markoff | aka: Levitsky | has story
+- `n_louismarkoff` | Louis Markoff | b. c.1877 | Russia | side n | parents: Philip Markoff, Peppie Markoff | married: Bessie / Jennie Markoff | has story
+- `n_peppie` | Peppie Markoff, née Steinberg | card: Peppie Markoff | dates unknown | Russia | side n | married: Philip Markoff | aka: Louis's mother
+- `n_philipmarkoff` | Philip Markoff | dates unknown | Russia | side n | married: Peppie Markoff | aka: Louis's father | has story
+- `n_sam` | Samuel “Bert” Markoff | b. c.1900 | 100 W 115th Street | side n | parents: Louis Markoff, Bessie / Jennie Markoff | married: Esther “Estelle” Markoff | has story
+- `n_zenabette` | Zena Bette Markoff | b. 23 Dec 1923, d. Aug 1981 | Brooklyn | side n | parents: Samuel “Bert” Markoff, Esther “Estelle” Markoff | aka: Kossack | has story
+- `annam` | Anna Markovits, née Hellinger | card: Anna Markovits | dates unknown | Michalovce area | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger
+- `meirg` | Meir, son of Yehudis | card: Meir | living | Israel | side w | parents: Yehudis Glicksberg
+- `andorm` | Andor Meisels | dates unknown | side w | married: Jolanda Meisels
+- `ervin` | Ervin (Shlomo Zalman) Meisels | card: Ervin Meisels | living | Michalovce | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | married: Jeanette Meisels | has story
+- `jeanettem` | Jeanette Meisels, née Brett | card: Jeanette Meisels | living | side w | married: Ervin Meisels
+- `yolim` | Jolanda (Yoli) Meisels, née Hellinger | card: Jolanda Meisels | dates unknown | side w | parents: Heinrik Hellinger, Rosalia Hellinger | married: Andor Meisels | has story
+- `michellem` | Michelle Meisels | living | side w | parents: Ervin Meisels, Jeanette Meisels
+- `mendels` | Mendel, son of Sarah Pearl | card: Mendel | d. Murdered in the Holocaust, murdered in the Holocaust | side w | parents: Sarah Pearl Neumann
+- `emilm` | Emil Monderer | living | side w | parents: Selda Feldmaus
+- `josefm` | Josef Moskop | b. 1905, d. July 19, 1995 | Tomaszów Lubelski, then Holon | side w | parents: Shabtai Friedlander, Malka Friedlander | married: Leah Miriam Moskop | has story | portrait
+- `leahm` | Leah Miriam Moskop, née Friedlander | card: Leah Miriam Moskop | b. 1917, d. April 22, 1980 | Tomaszów Lubelski, then Holon | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Josef Moskop | has story
+- `meirm` | Meir Moskop | living | side w | parents: Josef Moskop, Leah Miriam Moskop
+- `allenmy` | Allen Myerson | dates unknown | side w | parents: Sam Myerson, Natalie Myerson
+- `merlemy` | Merle Myerson | living | side w | parents: Sam Myerson, Natalie Myerson
+- `nataliemy` | Natalie Myerson | dates unknown | side w | married: Sam Myerson
+- `sammy` | Sam Myerson | dates unknown | side w | married: Natalie Myerson
+- `heniap` | Henia Dacha Nagel, née Joskowicz | card: Henia Dacha Nagel | b. 1897, d. 1991 | Wyszków | side w | married: Yehuda Aryeh Leibush Pshetizki | has story
+- `nattan` | Nattan | dates unknown | Kraków | side w
+- `n_adam` | Adam Nesenoff | living | Long Island | side n | parents: David Nesenoff, Nancy Nesenoff | married: Chana Nesenoff | portrait | 1 pictures/papers
+- `n_bernie` | Bernard “Bernie” Nesenoff | b. c.1938 | New York | side n | parents: Chaim “Herman” Nesenoff, Milly Nesenoff | has story
+- `n_herman` | Chaim “Herman” Nesenoff | b. 1898, d. 26 Dec 1971 | Zviahel, Ukraine | side n | parents: Noach Nesenoff | married: Milly Nesenoff | aka: חיים | has story | 4 pictures/papers
+- `n_chanaengel` | Chana Nesenoff, née Engel | card: Chana Nesenoff | living | side n | married: Adam Nesenoff
+- `n_claranes` | Clara Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
+- `n_david` | Rabbi David Floyd Nesenoff | card: David Nesenoff | living | Stony Brook, Long Island | side n | parents: Norman Nesenoff, Goldie Nesenoff | married: Nancy Nesenoff | aka: Dovid Efraim HaLevi | has story | portrait | 2 pictures/papers
+- `n_debbie` | Debbie Nesenoff | dates unknown | side n | parents: Chaim “Herman” Nesenoff, Milly Nesenoff | has story
+- `n_fanny` | Fanny Nesenoff | dates unknown | side n | parents: Noach Nesenoff | aka: Herman's sister | has story
+- `n_gavines` | Gavi Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
+- `n_goldanes` | Golda Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
+- `n_goldie` | Goldie Nesenoff, née Gotlib | card: Goldie Nesenoff | b. 1 Jan 1934, d. 23 Nov 2023 | the Bronx | side n | parents: Nathan Ikhiel Gotlibowski, Ruth Gotlib | married: Norman Nesenoff | has story | portrait | 1 pictures/papers
+- `n_linda` | Linda Nesenoff | living | New York | side n | parents: Norman Nesenoff, Goldie Nesenoff | aka: David's sister | has story
+- `n_mendelnes` | Mendel Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
+- `n_milly` | Milly Nesenoff, née Gilburg | card: Milly Nesenoff | b. 1900, d. 22 Dec 1988 | Horodnitsa, Ukraine | side n | parents: Zalman Ber Gilburg, Dvosya Gilburg | married: Chaim “Herman” Nesenoff | has story
+- `n_mitchell` | Mitchell Nesenoff | living | New York | side n | parents: Norman Nesenoff, Goldie Nesenoff | aka: David's brother | has story | portrait
+- `n_mussianes` | Mussia Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
+- `n_nancy` | Nancy Nesenoff, née Weiss | card: Nancy Nesenoff | living | Wantagh, Long Island | side n | parents: Ben “Barney” Weiss, Gloria Weiss | married: David Nesenoff | portrait | 1 pictures/papers
+- `n_noach` | Noach Nesenoff | dates unknown | Ukraine | side n | aka: Herman's father | has story
+- `n_norman` | Norman Nesenoff | b. 3 Aug 1932, d. 29 Jul 2001 | New York | side n | parents: Chaim “Herman” Nesenoff, Milly Nesenoff | married: Goldie Nesenoff | has story | 1 pictures/papers
+- `n_perry` | Perry Edwards Nesenoff | card: Perry Nesenoff | living | New York | side n | parents: Norman Nesenoff, Goldie Nesenoff | aka: David's brother | has story | portrait
+- `n_phyllis` | Phyllis Nesenoff | d. 18 Jul 1967 | New York | side n | parents: Chaim “Herman” Nesenoff, Milly Nesenoff | has story
+- `n_shainanes` | Shaina Nesenoff | living | side n | parents: Adam Nesenoff, Chana Nesenoff
+- `areyen` | Areye Neumann | living | side w | parents: Sandy Neumann, Barbara Neumann
+- `arnold` | Arnold Neumann | dates unknown | side w | parents: Shmuel Newman, Bertha Neumann
+- `barbaral` | Barbara Neumann, née Levine | card: Barbara Neumann | living | side w | married: Sandy Neumann
+- `basha` | Basha Neumann | d. Murdered in the Holocaust, murdered in the Holocaust | side w | parents: Herman Neumann, Estera Neumann
+- `bereln` | Berel Neumann | b. about 1920 | Michalovce | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | has story
+- `berthan` | Bertha (Hentsha) Neumann, née Friedman | card: Bertha Neumann | d. Murdered in the Holocaust, murdered in the Holocaust | Michalovce | side w | married: Shmuel Newman
+- `bessie` | Bessie Neumann, née Williams | card: Bessie Neumann | b. June 2, 1908, d. December 29, 1985 | Eagle Pass and Ennis, Texas | side w | married: Nandor Neumann | portrait
+- `hermina` | Chana (Hermina) Neumann, née Baum | card: Chana Neumann | b. May 12, 1894, d. 1942, murdered in the Holocaust | Born in Sátoraljaújhely, lived in Michalovce | side w | parents: Berl Baum, Malka Baum | married: Yitzchok Aharon Neumann | has story | portrait | 3 pictures/papers
+- `hanan` | Chana Neumann, née Schwartz | card: Chana Neumann | b. 1880, d. 1942, murdered in the Holocaust | Prešov | side w | married: Moric Neumann | has story | portrait
+- `emanueln` | Emanuel (Yaakov Menachem) Neumann | card: Emanuel Neumann | b. 1872, d. September 1942, murdered in the Holocaust | Kvakovce, then Veľká Domaša | side w | parents: Herman Neumann, Estera Neumann | married: Rebecca Neumann | has story
+- `estera` | Estera Neumann, née Rosenberg | card: Estera Neumann | dates unknown | Kvakovce | side w | parents: Emanuel Yaakov Schulz, Babette Schulz | married: Herman Neumann | has story
+- `esther` | Esther (Etela) Neumann | card: Esther Neumann | b. April 15, 1928, d. 1942, murdered in the Holocaust | Michalovce | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | has story | 2 pictures/papers
+- `frimeth` | Frimeth Neumann, née Grunbaum | card: Frimeth Neumann | dates unknown | side w | married: Mendel Neumann
+- `hermann` | Herman (Tzvi) Neumann | card: Herman Neumann | b. March 14, 1849 | Kvakovce | side w | parents: Mendel Neumann, Frimeth Neumann | married: Estera Neumann | has story
+- `ignatzn` | Ignatz (Yitzchak) Neumann | card: Ignatz Neumann | b. January 25, 1912, d. 1942, murdered in the Holocaust | Kvakovce, Prešov and Budapest | side w | parents: Moric Neumann, Chana Neumann | has story | portrait
+- `jackien` | Jackie (Yisroel) Neumann | card: Jackie Neumann | living | side w | parents: Eugene Newman, Rose Newman
+- `lilyn` | Lily (Tzivia) Neumann | card: Lily Neumann | b. January 22, 1921, d. Murdered in the Holocaust, murdered in the Holocaust | Kvakovce, then Prešov | side w | parents: Moric Neumann, Chana Neumann | portrait
+- `magdam` | Magda Malka Neumann | b. between 1913 and 1918 | Michalovce | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | has story
+- `marcus0` | Marcus Neumann | dates unknown | side w | parents: Mendel Neumann, Frimeth Neumann
+- `marcusn` | Marcus Neumann | b. April 19, 1916, d. May 21, 1993 | Kvakovce, then Tucson, Arizona | side w | parents: Moric Neumann, Chana Neumann | has story
+- `melissan` | Melissa Neumann | living | side w | parents: Sandy Neumann, Barbara Neumann
+- `mendeln` | Mendel (Eugene Menachem) Neumann | card: Mendel Neumann | b. October 29, 1929, d. 1942, murdered in the Holocaust | Michalovce | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | has story | portrait | 1 pictures/papers
+- `mendel0` | Mendel Neumann | dates unknown | side w | parents: Naftali Neumann | married: Frimeth Neumann | has story
+- `michaeln` | Michael Neumann | living | side w | parents: Nandor Neumann, Bessie Neumann
+- `dovn` | Mono (Dov Emanuel Menachem) Neumann | card: Mono Neumann | b. November 23, 1909, d. September 4, 1993 | Kvakovce, then Brownsville, Texas | side w | parents: Moric Neumann, Chana Neumann | has story | portrait
+- `mordechain` | Mordechai Neumann | d. Murdered in the Holocaust, murdered in the Holocaust | Michalovce | side w | parents: Shmuel Newman, Bertha Neumann
+- `moric` | Moric (Moshe Chaim) Neumann | card: Moric Neumann | b. January 4, 1875, d. October 15, 1942, murdered in the Holocaust | Kvakovce, then Prešov | side w | parents: Herman Neumann, Estera Neumann | married: Chana Neumann | has story | portrait | 1 pictures/papers
+- `naftali0` | Naftali Neumann | dates unknown | side w | has story
+- `nandor` | Nandor (Naftali) Neumann | card: Nandor Neumann | b. February 22, 1903, d. March 10, 1991 | Kvakovce, then Ennis, Texas | side w | parents: Moric Neumann, Chana Neumann | married: Bessie Neumann | has story | portrait
+- `pinchas0` | Pinchas Neumann | dates unknown | side w | parents: Mendel Neumann, Frimeth Neumann
+- `rafin` | Rafi Neumann | living | side w | parents: Sandy Neumann, Barbara Neumann
+- `rebeccan` | Rebecca Neumann | dates unknown | Veľká Domaša | side w | married: Emanuel Neumann
+- `sandyn` | Sandy (Shmuel Avraham) Neumann | card: Sandy Neumann | living | side w | parents: Eugene Newman, Rose Newman | married: Barbara Neumann
+- `serena0` | Sarah Pearl (Serena) Neumann | card: Sarah Pearl Neumann | d. Murdered in the Holocaust, murdered in the Holocaust | side w | parents: Herman Neumann, Estera Neumann | has story
+- `ignac` | Yitzchok Aharon (Ignac) Neumann | card: Yitzchok Aharon Neumann | b. March 1, 1877, d. 1942, murdered in the Holocaust | Born in Kvakovce, lived in Michalovce | side w | parents: Herman Neumann, Estera Neumann | married: Chana Neumann | has story | 2 pictures/papers
+- `yolin` | Yoli Neumann | living | side w | parents: Sandy Neumann, Barbara Neumann
+- `zrachin` | Zrachi Neumann | living | side w | parents: Sandy Neumann, Barbara Neumann
+- `chankel` | Chankel Newman | dates unknown | Michalovce | side w | parents: Shmuel Newman, Bertha Neumann | has story
+- `eugene` | Eugene Newman | dates unknown | Michalovce | side w | parents: Shmuel Newman, Bertha Neumann | married: Rose Newman | has story
+- `ginette` | Gittel (Ginette) Newman, née Klipstein | card: Gittel Newman | b. February 22, 1935, d. December 18, 2019 | Paris, New York and Melbourne | side w | parents: Sinai Klipstein, Rose Klipstein | married: Moshe Tzvi Newman | has story | 1 pictures/papers
+- `eu2` | Jenny Newman | living | Israel | side w | parents: Eugene Newman, Rose Newman | has story
+- `nLinda` | Linda Newman | living | side w | parents: Moshe Tzvi Newman, Gittel Newman | has story
+- `ernie` | Moshe Tzvi (Ernie) Newman | card: Moshe Tzvi Newman | b. July 1, 1924, d. April 25, 2009 | Michalovce, Paris, New York and Melbourne | side w | parents: Yitzchok Aharon Neumann, Chana Neumann | married: Gittel Newman | has story | 1 pictures/papers
+- `eu1` | Rachayl Newman | living | Israel | side w | parents: Eugene Newman, Rose Newman | has story
+- `nRobert` | Robert Newman | living | side w | parents: Moshe Tzvi Newman, Gittel Newman | has story
+- `rosen` | Rose Newman | dates unknown | side w | married: Eugene Newman
+- `shmueln` | Shmuel Newman | d. Murdered in the Holocaust, murdered in the Holocaust | Michalovce | side w | parents: Herman Neumann, Estera Neumann | married: Bertha Neumann | has story
+- `eu0` | Shmuel (Sandy) Newman | card: Shmuel Newman | living | Israel | side w | parents: Eugene Newman, Rose Newman | has story
+- `nStephen` | Stephen Newman | living | side w | parents: Moshe Tzvi Newman, Gittel Newman | has story
+- `nSusan` | Susan Newman | living | side w | parents: Moshe Tzvi Newman, Gittel Newman | has story
+- `eu3` | Yisroel (Jackie) Newman | card: Yisroel Newman | living | Israel | side w | parents: Eugene Newman, Rose Newman | has story
+- `dvoran` | Dvora Nozik | dates unknown | Łomża | side w | has story
+- `yeshayahun` | Yeshayahu Nozik | dates unknown | Łomża | side w | has story
+- `matlae` | Matla Orbuch, née Elbaum | card: Matla Orbuch | b. about 1861 | Krasnobród | side w | parents: Lejzor Elbaum, Pesia Telca Elbaum
+- `batyahh` | Batya Orlofsky, née Hahn | card: Batya Orlofsky | living | side w | parents: Jonathan David Hahn, Betty Hahn | married: Ezra Orlofsky
+- `ezrao` | Ezra Orlofsky | living | side w | married: Batya Orlofsky
+- `zeligp` | Zelig Paltanovitz | dates unknown | Łomża area | side w | has story
+- `zeligpal` | Zelig Paltanovitz | dates unknown | Łomża | side w | has story
+- `claudette` | Claudette Bouton Pate | living | side w | parents: Henri Bouton, Melanie Bouton
+- `estherp` | Esther Peltz, née Pshetizki | card: Esther Peltz | b. February 4, 1926, d. February 11, 2017 | Wyszków, then Mevaseret Zion | side w | parents: Yehuda Aryeh Leibush Pshetizki, Henia Dacha Nagel
+- `n_minniepfeffer` | Minnie Kalisky Pfeffer | d. 15 Apr 1960 | Drobin → New York | side n | aka: the chart's Mindel | has story
+- `barbarap` | Barbara Picker, née Saipe | card: Barbara Picker | living | side w | parents: Louis Saipe, Rose Saipe | has story
+- `lejaw2` | Leja Piętnica, née Wajsbort | card: Leja Piętnica | b. about 1838 | Zaręby Kościelne, then Ostrów Mazowiecka | side w | parents: Szmul Wajsbort of Zaręby, Dysla Wajsbort | married: Zelman Piętnica | has story
+- `zelmanp` | Zelman Piętnica | b. about 1829 | Ostrów Mazowiecka | side w | married: Leja Piętnica | has story
+- `ariep` | Arie Yehuda Pshetizki | living | Israel | side w | parents: Israel Pshetizki, Sarah Devorah Pshetizki
+- `israelp` | Israel Pshetizki (Przetycki) | card: Israel Pshetizki | b. March 15, 1921, d. May 11, 1997 | Wyszków, then Tel Aviv | side w | parents: Yehuda Aryeh Leibush Pshetizki, Henia Dacha Nagel | married: Sarah Devorah Pshetizki | has story
+- `meirap` | Meira Pshetizki | b. February 14, 1963, d. May 10, 2018 | Israel | side w | parents: Israel Pshetizki, Sarah Devorah Pshetizki | has story | portrait
+- `sarahd` | Sarah Devorah Pshetizki, née Friedlander | card: Sarah Devorah Pshetizki | b. December 15, 1927, d. February 14, 1991 | Tomaszów Lubelski, then Tel Aviv | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Israel Pshetizki | has story | portrait | 1 pictures/papers
+- `yehudap` | Yehuda Aryeh Leibush Pshetizki | b. 1893, d. September 13, 1939, murdered in the Holocaust | Wyszków | side w | married: Henia Dacha Nagel | has story
+- `yosefp` | Yosef Avraham Pshetizki | b. February 19, 1930, d. September 3, 2013 | Wyszków, Ramat Gan, buried Tel Aviv | side w | parents: Yehuda Aryeh Leibush Pshetizki, Henia Dacha Nagel | has story
+- `malap` | Mala Putter | dates unknown | Tomaszów Lubelski | side w | married: R’ Sinai Putter | has story
+- `sinaip` | R’ Sinai Putter | dates unknown | Tomaszów Lubelski | side w | married: Mala Putter | has story
+- `shmuelp` | Shmuel Putter | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Yossl Putter | has story
+- `yossl` | Yossl Putter | dates unknown | Tomaszów Lubelski | side w | parents: R’ Sinai Putter, Mala Putter | has story
+- `rachelw` | Rachel | living | New York | side w | parents: Shmuel Wajsbort | has story
+- `cRivki` | Rivki Rashi | living | Israel | side w | parents: Bentzi Kaplan, Rae Kaplan
+- `beiler` | Beile Reich | dates unknown | Bochnia | side w | married: Lipman Reich | has story
+- `lipmanr` | Lipman Reich | dates unknown | Bochnia | side w | married: Beile Reich | has story
+- `ziporap` | Zipora (Zipi) Reitzfeld, née Pshetizki | card: Zipora Reitzfeld | living | Israel | side w | parents: Israel Pshetizki, Sarah Devorah Pshetizki
+- `n_maxreshotko` | Max Reshotko | b. 10 Dec 1905, d. 23 Feb 1991 | New Jersey | side n | married: Sarah Reshotko | aka: מרדכי בר מאיר הלוי · Sarah's husband | has story | 1 pictures/papers
+- `n_meyerreshotko` | Meyer Reshotko | b. 7 Sep 1941, d. 11 Nov 2018 | Cleveland Heights, Ohio | side n | parents: Max Reshotko, Sarah Reshotko | aka: the man who drew the charts | has story
+- `n_sarahkal` | Sarah Reshotko, née Kalisky | card: Sarah Reshotko | b. 11 Apr 1900, d. 5 Feb 1987 | Drobin → New Jersey | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Max Reshotko | aka: née Kalisky · Ruth's sister | has story | 2 pictures/papers
+- `baruchr` | Ben (Baruch) Rickel | card: Ben Rickel | b. May 24, 1897 | Kraków, then New York | side w | parents: Wolf Rickel, Liebe Keile Rickel | married: Bessie Rickel
+- `bessr` | Bessie (Basha) Rickel, née Griefer | card: Bessie Rickel | dates unknown | side w | married: Ben Rickel
+- `chaskelr` | Chaskel Rickel | b. November 1, 1899, d. May 15, 1900 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel
+- `chielr` | Chiel Rickel | b. May 5, 1901 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel
+- `hirschr` | Hirsch Rickel | b. November 8, 1898, d. December 16, 1898 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel
+- `julia` | Julia Rickel | b. January 30, 1891, d. March 3, 1891 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel
+- `liebe` | Liebe Keile (Caroline) Rickel, née Brenner | card: Liebe Keile Rickel | b. September 19, 1865, d. Murdered in the Holocaust, murdered in the Holocaust | Kraków | side w | parents: Fischel Brenner, Marya Rachel Brenner | married: Wolf Rickel | has story
+- `malkar` | Malka Rickel | b. December 26, 1891 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel | has story
+- `szymonr` | Szymon Rickel | b. September 10, 1896 | Kraków | side w | parents: Wolf Rickel, Liebe Keile Rickel
+- `wolfr` | Wolf Rickel | b. about 1863, d. 1939 | Czchów, then Kraków | side w | married: Liebe Keile Rickel | has story
+- `dinar` | Dina Rosenbaum, née Wajsbort | card: Dina Rosenbaum | living | Melbourne | side w | parents: Yankel Wajsbort, Devorah Wajsbort | married: Rabbi Levi Rosenbaum | has story | portrait | 1 pictures/papers
+- `levir` | Rabbi Levi Rosenbaum | living | Melbourne | side w | married: Dina Rosenbaum | portrait | 1 pictures/papers
+- `tzilap` | Tzila Rosenberg, née Pshetizki | card: Tzila Rosenberg | b. 1923 | Wyszków | side w | parents: Yehuda Aryeh Leibush Pshetizki, Henia Dacha Nagel
+- `n_rosenfeld` | Rabbi Yosef Chaim HaKohen Rosenfeld | b. 1933 | Brownsville, New York | side n | aka: Drobin cousin | has story
+- `estherei` | Esther Rosenzweig, née Eisenberg | card: Esther Rosenzweig | b. 1778, d. February 19, 1838 | Kraków | side w | parents: Marcus Isaac Eisenberg
+- `eyalr` | Eyal Rotlewi | living | Israel | side w | parents: Michael Rotlewi, Rachel Lea Rotlewi
+- `helena` | Helena (Ella) Rotlewi, née Klipstein | card: Helena Rotlewi | b. September 21, 1901, d. July 31, 1943, murdered in the Holocaust | Bochnia, then Paris | side w | parents: Lazar Klipstein, Rosa Klipstein | married: Schmerl Rotlewi | has story
+- `hillar` | Hilla Rotlewi | living | Israel | side w | parents: Michael Rotlewi, Rachel Lea Rotlewi
+- `itair` | Itai Rotlewi | living | Israel | side w | parents: Tsafrir Rotlewi, Nurit Tova Rotlewi
+- `michaelr` | Michael (Micky) Rotlewi | card: Michael Rotlewi | living | Paris, then Israel | side w | parents: Schmerl Rotlewi, Helena Rotlewi | married: Rachel Lea Rotlewi | has story
+- `netar` | Neta Rotlewi | living | Israel | side w | parents: Tsafrir Rotlewi, Nurit Tova Rotlewi
+- `nuritw` | Nurit Tova Rotlewi, née Wecsler | card: Nurit Tova Rotlewi | living | Israel | side w | parents: Shlomo Wecsler, Irene Wecsler | married: Tsafrir Rotlewi
+- `rachelr` | Rachel Lea Rotlewi, née Machooro | card: Rachel Lea Rotlewi | living | Israel | side w | married: Michael Rotlewi
+- `schmerl` | Schmerl (Shmuel) Rotlewi | card: Schmerl Rotlewi | b. October 25, 1907, d. Murdered in the Holocaust, murdered in the Holocaust | Paris | side w | married: Helena Rotlewi
+- `tsafrir` | Tsafrir Rotlewi | living | Israel | side w | parents: Michael Rotlewi, Rachel Lea Rotlewi | married: Nurit Tova Rotlewi | has story
+- `menuchar` | Menucha Rozenbaum | dates unknown | Białystok | side w | has story
+- `rakhelr` | Rakhel Rozenbaum | d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Yerachmiel Rozenbaum, Menucha Rozenbaum | has story
+- `yerachr` | Yerachmiel Rozenbaum | dates unknown | Białystok | side w | has story
+- `miriamr` | Miriam Rozenblum, née Wajsbort | card: Miriam Rozenblum | b. 1903, d. Murdered in the Holocaust, murdered in the Holocaust | Ostrołęka, then Łomża | side w | has story
+- `n_natanfeffer` | Natan Feffer & Brucha Rzezak | dates unknown | Drobin, Poland | side n | aka: a second Feffer household | has story
+- `davidsai` | David Saipe | dates unknown | side w | parents: Louis Saipe, Rose Saipe
+- `louiss` | Louis Saipe | dates unknown | side w | married: Rose Saipe
+- `rosebak` | Rose Saipe, née Baker | card: Rose Saipe | dates unknown | side w | married: Louis Saipe
+- `cRikki` | Rikki Salem | living | Israel | side w | parents: Moshe Salomon, Betty Salomon
+- `betty` | Betty Salomon, née Wajsbort | card: Betty Salomon | living | Jerusalem | side w | parents: Rabbi Moshe Yehuda Wajsbort, Mala Mindel Wajsbort | married: Moshe Salomon | has story
+- `cLior` | Lior Salomon | living | Israel | side w | parents: Moshe Salomon, Betty Salomon | married: Tzila Salomon
+- `moshes` | Moshe Salomon | living | Jerusalem | side w | married: Betty Salomon
+- `nesyas` | Nesya Salomon | living | Israel | side w | parents: Lior Salomon, Tzila Salomon
+- `cTammy` | Tammy Salomon | living | Israel | side w | parents: Moshe Salomon, Betty Salomon
+- `tzilad` | Tzila Salomon, née Daum | card: Tzila Salomon | living | Israel | side w | married: Lior Salomon
+- `cYoni` | Yoni Salomon | living | Israel | side w | parents: Moshe Salomon, Betty Salomon
+- `sarahw2` | Sarah | living | Deerfield Beach, Florida | side w | has story
+- `n_harrysarna` | Harry & Shoshana Sarna | d. 2018 and 2006 | New York | side n | aka: a second Sarna couple | has story
+- `n_miriamkal` | Miriam Sarna, née Kalisky | card: Miriam Sarna | d. 28 Aug 2008 | Drobin → New York | side n | parents: Menakhem Mendel Kalisky, Dvora Kalisky | married: Morris Sarna | aka: née Kalisky · Ruth's sister | has story
+- `n_morrissarna` | Morris Sarna | d. 22 Jun 1999 | New York | side n | married: Miriam Sarna | aka: Miriam's husband | has story
+- `sarar` | Sara Rivka Schamroth, née Hirschberg | card: Sara Rivka Schamroth | b. about 1778, d. 1857 | Kraków | side w | parents: Jakob Hirschberg, Rebeka Hirschberg
+- `n_josschneider` | Jos. Schneider | dates unknown | Poland | side n | married: Lena Schneider | aka: Bessie's father | has story
+- `n_lena` | Lena Schneider, née Molanbrand | card: Lena Schneider | dates unknown | Poland | side n | married: Jos. Schneider | aka: Bessie's mother
+- `chaja` | Chaja Doba Schonker, née Schwartz | card: Chaja Doba Schonker | b. about 1806, d. December 4, 1871 | Kraków | side w | parents: Leibl Schwartz, Sory Schwartz | married: Cyna Schonker
+- `cyna` | Cyna Schonker | b. 1808, d. April 17, 1853 | Kraków | side w | parents: Dawid Schonker, Hendli Schonker | married: Chaja Doba Schonker | has story
+- `dawids` | Dawid Schonker | dates unknown | Kraków | side w | married: Hendli Schonker
+- `hendli` | Hendli Schonker | dates unknown | Kraków | side w | married: Dawid Schonker
+- `babette` | Babette (Bluma) Schulz, née Wilhelm | card: Babette Schulz | b. about 1805, d. December 28, 1886 | Oblasov, Trencsén County, Hungary | side w | parents: Israel Wilhelm, Rachel Wilhelm | married: Emanuel Yaakov Schulz | has story
+- `emanuelsc` | Emanuel (Mendel) Yaakov Schulz | card: Emanuel Yaakov Schulz | b. about 1792 | Nagy Bittse, Trencsén County, Hungary | side w | married: Babette Schulz
+- `esthers` | Esther Schwarcz, née Hellinger | card: Esther Schwarcz | b. 1894, d. 1944, murdered in the Holocaust | Michalovce, then Myslava | side w | parents: Yaakov Dov Hellinger, Pesl Hellinger | has story | 1 pictures/papers
+- `leibl` | Leibl Schwartz | b. about 1783 | Kraków | side w | married: Sory Schwartz
+- `sory` | Sory Schwartz | b. about 1783 | Kraków | side w | married: Leibl Schwartz
+- `viviennem` | Vivienne Schwartz, née Meisels | card: Vivienne Schwartz | living | side w | parents: Ervin Meisels, Jeanette Meisels
+- `rakhelsh` | Rakhel Shaft, née Wajsbort | card: Rakhel Shaft | dates unknown | Łomża | side w | has story
+- `n_gilburgsibs` | The Gilburg siblings | dates unknown | Ukraine | side n | aka: Milly's brothers and sisters | has story
+- `dorak` | Dora (Devorah) Sichel, née Klipstein | card: Dora Sichel | b. 1905, d. Murdered in the Holocaust, murdered in the Holocaust | Bochnia | side w | parents: Lazar Klipstein, Rosa Klipstein | married: Yechezkel Sichel | has story
+- `yehezkels` | Yechezkel Sichel | d. Murdered in the Holocaust, murdered in the Holocaust | side w | married: Dora Sichel
+- `leahsi` | Leah Silberstein, née Hirschberg | card: Leah Silberstein | b. 1783, d. 1842 | Kraków | side w | parents: Jakob Hirschberg, Rebeka Hirschberg
+- `doba` | Doba (Debora) Spira, née Hirschberg | card: Doba Spira | b. May 21, 1880, d. November 1942, murdered in the Holocaust | Kraków and Sosnowiec | side w | parents: Wolf Hirsch Hirschberg, Hudessa Hirschberg | has story
+- `bernards` | Bernard Stone, born Klipstein | card: Bernard Stone | dates unknown | Germany, then New York | side w | has story
+- `sarat` | Sara Taubenfeld, née Hirschberg | card: Sara Taubenfeld | b. January 13, 1890, d. 1970 | Kraków and Neve Eitan | side w | parents: Mozes Israel Isser Hirschberg, Elka Rywka Hirschberg | has story
+- `davidt` | David Tyerstein | dates unknown | Tomaszów Lubelski | side w | married: Frieda Yehudit Tyerstein
+- `frieda` | Frieda Yehudit Tyerstein, née Friedlander | card: Frieda Yehudit Tyerstein | b. 1899, d. October 13, 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: Shabtai Friedlander, Malka Friedlander | married: David Tyerstein | has story | 1 pictures/papers
+- `rezlt` | Rezl Alte Tyerstein | d. Murdered in the Holocaust, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: David Tyerstein, Frieda Yehudit Tyerstein | has story
+- `shlomot` | Shlomo Elazar Tyerstein | b. 1935, d. 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: David Tyerstein, Frieda Yehudit Tyerstein | has story
+- `zlatat` | Zlata Tyerstein | b. 1938, d. 1942, murdered in the Holocaust | Tomaszów Lubelski | side w | parents: David Tyerstein, Frieda Yehudit Tyerstein | has story
+- `maharal` | Rabbi Aryeh Leib Zuenz, the Maharal Tzintz | b. about 1768, d. 3 Iyar 5593, April 22, 1833 | Pińczów, Płock and Warsaw | side w | parents: Rabbi Moshe Eibeshitz | has story
+- `esthergr` | Esther Ungerleider, née Greene | card: Esther Ungerleider | b. May 7, 1913, d. May 23, 1994 | Chicago, then Woodland Hills, California | side w | married: Irving Bernard Ungerleider | has story | portrait
+- `harveyu` | Harvey Ungerleider | living | Chicago | side w | parents: Irving Bernard Ungerleider, Esther Ungerleider
+- `howard` | Howard Ungerleider | living | Chicago | side w | parents: Isadore Ungerleider, Rose Ungerleider
+- `irving` | Irving Bernard Ungerleider | b. February 14, 1910, d. October 1996 | Chicago, then Woodland Hills, California | side w | parents: Isadore Ungerleider, Rose Ungerleider | married: Esther Ungerleider | has story | portrait
+- `isadore` | Isadore Ungerleider | b. July 27, 1884, d. November 21, 1957 | Hungary, then Chicago | side w | parents: Jacob Ungerleider, Sadie Ungerleider | married: Rose Ungerleider | has story
+- `jacobu` | Jacob Ungerleider | b. 1844, d. January 10, 1913 | Hungary, then Chicago | side w | married: Sadie Ungerleider | has story
+- `jerome` | Jerome Ungerleider | b. July 6, 1916, d. May 1, 1984 | Chicago, then Los Angeles | side w | parents: Isadore Ungerleider, Rose Ungerleider | portrait
+- `roseu` | Rose Ungerleider, née Neumann | card: Rose Ungerleider | b. about 1886, d. May 20, 1967 | Chicago | side w | parents: Herman Neumann, Estera Neumann | married: Isadore Ungerleider | has story | portrait
+- `sadieu` | Sadie Ungerleider, née Rosenthal | card: Sadie Ungerleider | b. 1851, d. October 18, 1929 | Hungary, then Chicago | side w | married: Jacob Ungerleider
+- `uzitg` | Uzit, daughter of Yehudis | card: Uzit | living | Israel | side w | parents: Yehudis Glicksberg
+- `shlomov` | Shlomo Veisbord | b. 1936 | Łomża, then Israel | side w | has story
+- `veredg` | Vered, daughter of Yehudis | card: Vered | living | Israel | side w | parents: Yehudis Glicksberg
+- `saras` | Sara (Sala) Vogler, née Hirschberg | card: Sara Vogler | b. July 3, 1878, d. 1942, murdered in the Holocaust | Kraków | side w | parents: Wolf Hirsch Hirschberg, Hudessa Hirschberg | has story
+- `berekw` | Berek Wajsbord | b. about 1826, d. 30 July 1851 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord | married: Chaja Wajsbord | has story | 3 pictures/papers
+- `chajam` | Chaja Wajsbord | dates unknown | Zaręby Kościelne | side w | married: Berek Wajsbord | has story | 1 pictures/papers
+- `jankielw` | Jankiel Wajsbord | dates unknown | Zaręby Kościelne | side w | married: Dyszka Wajsbort | has story
+- `ari` | Ari Wajsbort | living | Florida | side w | parents: Yankel Wajsbort, Devorah Wajsbort | has story | portrait
+- `ay` | Avraham Yaakov Wajsbort | b. 1889, d. 1942, murdered in the Holocaust | Zaręby Kościelne, then Łomża | side w | parents: Yehuda Dov Wajsbort, Lea Wajsbort | married: Rochel Wajsbort | has story
+- `berel` | Berel Wajsbort | b. January 10, 1919, d. 1991 | Brooklyn | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | has story
+- `berri` | Dovber (Berri) Wajsbort | card: Berri Wajsbort | living | Melbourne | side w | parents: Yankel Wajsbort, Devorah Wajsbort | married: Pessy Wajsbort | has story | portrait
+- `chaiae` | Chaya Esther Wajsbort, née Rozenbaum | card: Chaya Esther Wajsbort | b. 1881, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Yerachmiel Rozenbaum, Menucha Rozenbaum | married: Eliyahu Meir Wajsbort | has story | 1 pictures/papers
+- `devorah` | Devorah Wajsbort, née Newman | card: Devorah Wajsbort | living | Melbourne | side w | parents: Moshe Tzvi Newman, Gittel Newman | married: Yankel Wajsbort | has story
+- `dyslaw` | Dysla Wajsbort | dates unknown | Zaręby Kościelne | side w | married: Szmul Wajsbort of Zaręby | has story
+- `dyszkaw` | Dyszka Wajsbort | dates unknown | Zaręby Kościelne | side w | married: Jankiel Wajsbord | has story
+- `eli` | Eli Wajsbort | living | Florida | side w | parents: Yankel Wajsbort, Devorah Wajsbort | married: Shira Wajsbort | portrait
+- `lazer` | Eliezer Yitzchak (Lazer) Wajsbort | card: Eliezer Yitzchak Wajsbort | b. May 7, 1917, d. 1981 | Melbourne | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | married: Fania Wajsbort | has story | 1 pictures/papers
+- `eliahum` | Eliyahu Meir Wajsbort | b. March 3, 1877, d. October 20, 1935 | Łomża | side w | parents: Yehuda Dov Wajsbort, Lea Wajsbort | married: Chaya Esther Wajsbort | has story
+- `fania` | Fania Wajsbort | b. 1915 | Melbourne | side w | married: Eliezer Yitzchak Wajsbort | has story | 1 pictures/papers
+- `freda` | Freda Wajsbort | b. February 15, 1921, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | has story
+- `genia` | Genia Wajsbort | d. 1996 | Melbourne | side w | married: Zelig Wajsbort | has story
+- `gitlaw` | Gitla Wajsbort | b. 1841 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord, Dyszka Wajsbort | has story
+- `x_gittelw` | Gittel Wajsbort | living | Florida | side w+n | parents: Eli Wajsbort, Shira Wajsbort
+- `x_goldiew` | Goldie Wajsbort | living | Florida | side w+n | parents: Eli Wajsbort, Shira Wajsbort
+- `helenw` | Helen (Chaya Rochel) Wajsbort | card: Helen Wajsbort | b. 1948, d. 1996 | Melbourne | side w | parents: Zelig Wajsbort, Genia Wajsbort | has story
+- `khaim` | Khaim Volf Ze’ev Wajsbort | b. September 13, 1889, d. Murdered in the Holocaust, murdered in the Holocaust | Zaręby, then Łomża | side w | parents: Yehuda Dov Wajsbort, Lea Wajsbort | married: Zlata Wajsbort | has story
+- `leaw` | Lea Wajsbort | b. March 1927, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | has story
+- `leav` | Lea Wajsbort, née Węgierka | card: Lea Wajsbort | b. about 1857, d. 1925 | Zambrów and Zaręby Kościelne | side w | parents: Zelman Węgierko, Cyna Węgierko | married: Yehuda Dov Wajsbort | has story | 2 pictures/papers
+- `leakv` | Lea Wajsbort | b. May 11, 1930, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Khaim Volf Ze’ev Wajsbort, Zlata Wajsbort | has story
+- `leiaw41` | Leia Wajsbort | b. 1841 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord, Dyszka Wajsbort | has story
+- `boba` | Mala Mindel Wajsbort, née Friedlander | card: Mala Mindel Wajsbort | b. Chanukah 5685, December 1924, d. 1 Adar II 5760, March 8, 2000 | Tomaszów Lubelski, then Melbourne | side w | parents: Meir Friedlander, Rivka Esther Friedlander | married: Rabbi Moshe Yehuda Wajsbort | has story | portrait | 3 pictures/papers
+- `x_maliw` | Mali Wajsbort | living | Florida | side w+n | parents: Eli Wajsbort, Shira Wajsbort
+- `mendelw` | Menachem Mendel Wajsbort | b. January 22, 1924, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | has story
+- `mendelw43` | Mendel Wajsbort | b. 1843 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord, Dyszka Wajsbort | has story
+- `mindy` | Mindy Wajsbort | living | Melbourne | side w | parents: Yankel Wajsbort, Devorah Wajsbort | has story | portrait
+- `moshev` | Moshe Wajsbort | b. January 31, 1913, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Eliyahu Meir Wajsbort, Chaya Esther Wajsbort | has story | 1 pictures/papers
+- `moshew` | Moshe Wajsbort | living | Florida | side w | parents: Yankel Wajsbort, Devorah Wajsbort | has story | portrait
+- `x_mushkaw` | Mushka Wajsbort | living | Florida | side w+n | parents: Eli Wajsbort, Shira Wajsbort
+- `noakhv` | Noach Wajsbort | b. October 8, 1926, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Khaim Volf Ze’ev Wajsbort, Zlata Wajsbort
+- `pessy` | Pessy Wajsbort, née Bacher | card: Pessy Wajsbort | living | Melbourne | side w | married: Berri Wajsbort
+- `zaide` | Rabbi Moshe Yehuda Wajsbort | b. Chanukah 5673, December 1912, d. 24 Tammuz 5760, July 2000 | Łomża, then Melbourne | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | married: Mala Mindel Wajsbort | has story | portrait | 3 pictures/papers
+- `rivkav` | Rivka Wajsbort | b. August 2, 1924, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Khaim Volf Ze’ev Wajsbort, Zlata Wajsbort
+- `rochel` | Rochel Wajsbort, née Paltanovitz | card: Rochel Wajsbort | b. 1894, d. 1942, murdered in the Holocaust | Łomża | side w | parents: Zelig Paltanovitz | married: Avraham Yaakov Wajsbort | has story
+- `rochlaw` | Rochla Wajsbort | b. 1845 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord, Dyszka Wajsbort | has story
+- `x_rosiew` | Rosie Wajsbort | living | Florida | side w+n | parents: Eli Wajsbort, Shira Wajsbort
+- `shira` | Shira Wajsbort, née Nesenoff | card: Shira Wajsbort | living | Florida | side w+n | parents: David Nesenoff, Nancy Nesenoff | married: Eli Wajsbort | aka: Also known as Ashley Hope | has story | portrait | 1 pictures/papers
+- `shmuelw` | Shmuel Wajsbort | living | Brooklyn | side w | parents: Berel Wajsbort | has story
+- `tutty` | Avraham Yaakov (Yankel) Wajsbort | card: Yankel Wajsbort | living | Melbourne | side w | parents: Rabbi Moshe Yehuda Wajsbort, Mala Mindel Wajsbort | married: Devorah Wajsbort | has story | portrait
+- `yd` | Yehuda Dov Wajsbort | b. 1856 | Zambrów and Zaręby Kościelne | side w | parents: Moszko Wajzbord, Tauba Rachel Wajzbord | married: Lea Wajsbort | has story | 3 pictures/papers
+- `yehzvi` | Yehuda Zvi Dov Wajsbort | dates unknown | Łomża | side w | parents: Eliyahu Meir Wajsbort, Chaya Esther Wajsbort | has story
+- `zelig` | Zelig Wajsbort | d. 1986 | Melbourne | side w | parents: Avraham Yaakov Wajsbort, Rochel Wajsbort | married: Genia Wajsbort | has story
+- `zipfej` | Zipora Fejga Wajsbort | dates unknown | Łomża | side w | parents: Eliyahu Meir Wajsbort, Chaya Esther Wajsbort | has story
+- `zlata` | Zlata Wajsbort, née Ismach | card: Zlata Wajsbort | d. Murdered in the Holocaust, murdered in the Holocaust | Ostrołęka, then Łomża | side w | parents: Leib Ismach, Rivki Ismach | married: Khaim Volf Ze’ev Wajsbort | has story
+- `moszkow` | Moszko (Moshe) Wajzbord | card: Moszko Wajzbord | b. about 1832 | Zaręby Kościelne | side w | parents: Jankiel Wajsbord | married: Tauba Rachel Wajzbord | has story
+- `taubar` | Tauba Rachel Wajzbord | b. about 1833 | Zaręby Kościelne | side w | married: Moszko Wajzbord | has story
+- `moshewa` | Moshe Weisbord of Warsaw | b. 1915, d. 1941, murdered in the Holocaust | Brok, then Warsaw | side w | has story
+- `irenew` | Irene Wecsler | dates unknown | Israel | side w | married: Shlomo Wecsler
+- `shlomow` | Shlomo Wecsler | dates unknown | Israel | side w | married: Irene Wecsler
+- `n_chayaweich` | Chaya Weichenberg | dates unknown | Poland | side n | married: Nathan Weichenberg | aka: Dvora's mother | has story
+- `n_eliasweich` | Elias Weichenberg | d. 1 Nov 1964 | Drobin → New York | side n | married: Hinda Weichenberg | aka: the chart's Elias | has story
+- `n_hindaweich` | Hinda Weichenberg | d. 1 Nov 1958 | New York | side n | married: Elias Weichenberg | aka: Elias's wife | has story
+- `n_nathanweich` | Nathan Weichenberg | dates unknown | Poland | side n | married: Chaya Weichenberg | aka: Dvora's father | has story
+- `eliasw` | Eliyahu Mordechai Weinberger | dates unknown | Kravany, Slovakia | side w | married: Malka Weinberger
+- `malkaw` | Malka Weinberger, née Jakubovics | card: Malka Weinberger | dates unknown | Kravany, Slovakia | side w | married: Eliyahu Mordechai Weinberger
+- `brachap` | Bracha Weisbrot, née Pshetizki | card: Bracha Weisbrot | living | Israel | side w | parents: Israel Pshetizki, Sarah Devorah Pshetizki
+- `n_ben` | Ben “Barney” Weiss | b. 7 Nov 1929, d. 5 Feb 2018 | Brooklyn | side n | parents: Nicholas Weiss, Hermine Weiss | married: Gloria Weiss | aka: ברוך — Baruch ben Michael | has story | 2 pictures/papers
+- `n_gloria` | Gloria (Gevurah) Weiss, née Markoff | card: Gloria Weiss | living | New York | side n | parents: Samuel “Bert” Markoff, Esther “Estelle” Markoff | married: Ben “Barney” Weiss | aka: Weiss | has story
+- `n_hermin` | Blumenfeld Hermin — Hermine Weiss | card: Hermine Weiss | b. 19 Jun 1899 | Dolný Moštenec | side n | parents: Samuel Blumenfeld, Regina Blumenfeld | married: Nicholas Weiss | aka: Blumfield | has story | 6 pictures/papers
+- `mindln` | Mindl (Marta) Weiss, née Neumann | card: Mindl Weiss | b. January 14, 1914, d. April 23, 1942, murdered in the Holocaust | Kvakovce, then Prešov | side w | parents: Moric Neumann, Chana Neumann | has story
+- `n_miklos` | Weisz Miklós — Nicholas Weiss | card: Nicholas Weiss | b. 22 Oct 1893 | Rákospalota, Budapest | side n | parents: Bernát Weisz, Lina Weisz | married: Hermine Weiss | aka: מיכאל, Michael | has story | 4 pictures/papers
+- `n_bernat` | Bernát Weisz | dates unknown | Hungary | side n | married: Lina Weisz | aka: Ben's paternal grandfather | has story
+- `n_lina` | Lina Weisz, née Rosinger | card: Lina Weisz | dates unknown | Hungary | side n | married: Bernát Weisz | aka: Ben's paternal grandmother | has story
+- `n_laszlo` | László “Louis” Weisz | b. 25 Dec 1918, d. 6 Mar 1987 | Rákospalota, Budapest | side n | parents: Nicholas Weiss, Hermine Weiss | aka: Ben's elder brother | has story | 3 pictures/papers
+- `israelwi` | Israel Wilhelm | b. about 1782, d. about 1828 | Thurna, then Zavodie, Trencsén County | side w | married: Rachel Wilhelm
+- `rachelpo` | Rachel Wilhelm, née Popper | card: Rachel Wilhelm | b. about 1783, d. June 16, 1866 | Zavodie, then Nimnicz, Trencsén County | side w | married: Israel Wilhelm | has story
+- `chanewi` | Chane Reisel Wimmer, née Klipstein | card: Chane Reisel Wimmer | b. about 1850 | Bochnia | side w | parents: Efroim Klipstein, Hinde Klipstein | has story
+- `scheindelk` | Scheindel Wohlmuth, née Klipstein | card: Scheindel Wohlmuth | dates unknown | Łapczyca, near Bochnia | side w | has story
+- `cynaw` | Cyna Węgierko | dates unknown | Zaręby Kościelne | side w | married: Zelman Węgierko | has story
+- `zelmanw2` | Zelman Węgierko | dates unknown | Zaręby Kościelne | side w | married: Cyna Węgierko | has story
+- `rivkan` | Rivka (Rivi) Yakubovitz, née Nozik | card: Rivka Yakubovitz | b. 1901, d. Murdered in the Holocaust, murdered in the Holocaust | Łomża | side w | parents: Yeshayahu Nozik, Dvora Nozik | married: Yehoshua Jakubowitz | has story
+- `dawidz` | Dawid Wajsbord of Zambrów | dates unknown | Zambrów | side w | has story
+- `szmulw` | Szmul Wajsbort of Zaręby | dates unknown | Zaręby Kościelne | side w | married: Dysla Wajsbort | has story
+- `ilaz` | Ila Zausner, née Hellinger | card: Ila Zausner | dates unknown | side w | parents: Heinrik Hellinger, Rosalia Hellinger
