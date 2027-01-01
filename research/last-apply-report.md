@@ -13,7 +13,7 @@ There were five files in `research/changes/`, not four. All five are now in
 | `2027-01-01-sarna-split-and-pfeffer-link.json` | Applied in full |
 | `2027-01-02-kalisky-chart-names.json` | Applied in full: 17 people added |
 | `2027-01-01-album-captions.json` | Applied: 43 titles and captions |
-| `2027-01-01-israeli-graves-date-corrections.json` | **Held: all three date changes.** Notes read, nothing applied |
+| `2027-01-01-israeli-graves-date-corrections.json` | **Not applied: the owner chose to keep the family dates.** Notes read |
 | `2027-01-01-unplaced-names-and-album-captions.json` | Notes only. Both proposals were carried out by the two files above |
 
 ## Your three questions
@@ -44,7 +44,7 @@ grave 26 in the Drobiner plot". Your appended line carries both graves.
 
 ## Conflicts with the site
 
-**The three Israeli death dates are held for the owner.** For all three, the
+**The three Israeli death dates were not applied.** For all three, the
 site's own story already discusses the stone's date and keeps the family's
 date on purpose:
 
@@ -57,10 +57,7 @@ date on purpose:
   21 September and calls it "the ordinary gap between dying and being
   buried".
 
-Replacing the date field would contradict those paragraphs. The owner has
-been asked which date the field should carry. If he chooses the stone, the
-story paragraphs will need rewording in the same change. Your caveat about
-the two records without a BillionGraves number was passed on to him.
+**Owner's decision, 2 January 2027: keep the family dates.** All three stay as they are. The stories already give the stone's date beside the family's, and that is how he wants it. Do not propose these three changes again unless a new record turns up. The general rule to take from it: where the family's date and a stone differ by a few days, the date field keeps the family's date and the story records the stone's.
 
 **No other conflicts.** Every id in the files existed, and no new id clashed.
 
