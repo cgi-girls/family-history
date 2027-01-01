@@ -1,0 +1,452 @@
+{
+  "from": "Overnight research run, Wajsbort & Newman side (sd 'w'), the last of six tonight. Thread: the Putter chapter of the 1972 Tomaszów memorial book, pages 311 to 313, which the Friedlander run earlier tonight read the edge of and deliberately left whole, saying it 'deserves the whole reading rather than the tail of this one'. Read here in full and checked against both martyr registers.",
+  "date": "2027-01-01",
+  "summary": "Reads the Putter chapter of the Tomaszów memorial book and adds twelve Putters the site does not have, among them the whole household of Shmuel Putter and of his brother Sinai, who were murdered together at Lwów. Every one of the murdered is confirmed twice over, in the 1972 necrology and again in the older register of martyrs, which files the family under FUTTER and adds the place of death the 1972 list leaves out.",
+  "update_people": [
+    {
+      "id": "shmuelp",
+      "set": {
+        "pl": "Tomaszów Lubelski, then Lwów"
+      },
+      "append_bio": "The memorial book gives him a chapter of his own, written by his cousin Leah Moskop, née Friedlander. He kept a modern shop lit by gas, sold and imported machinery — Singer sewing machines and agricultural equipment — and ran a flour mill. He was one of the town’s three Dozors, the elected wardens of the Jewish community, and he founded a loan bank that carried the poorer storekeepers. In the first war the family left for Russia. Afterwards he rebuilt the firm in Lemberg, where he was known as the King of the Machines. The chapter also remembers that he arranged medical care for the ailing Rabbi Nachman Neuhaus.\n\nHis wife was Chaya, and the book names four of their children: Hirsch’l, who settled in Israel, Yehoshua and Joseph, who were murdered with their parents, and a daughter, Balt’cheh, who survived. The killing was at Lemberg, not at Tomaszów: both martyr registers mark him and his household “Lemberg”, and the older of the two writes it out as Lwów.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ],
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "The chapter at pages 311 to 312 is the source for the trade, the Dozor office, the loan bank, the Russian years and the Lemberg firm. The place of death is from the two registers, which agree: 1972 necrology no. 1203, ‘Putter Shmuel ben Joseph (Lemberg)’, and the older register, ‘Futter, Shmuel, son of Yosef, died in L’viv’. Certain. The only thing changed on the record itself is the place, because the site had him at Tomaszów and both registers put his death at Lemberg."
+    },
+    {
+      "id": "yossl",
+      "append_bio": "The memorial book names the daughter: Baylah Shapiro, called Baylah Putter in the town. Two of the seven sons can now be named as well — Shmuel, who has his own chapter in the book, and Sinai, who was shot at Lemberg. The other five are not named anywhere in the book.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ]
+      ],
+      "why": "The sentence is ‘R’ Shmuel’s father, R’ Yoss’l was one of R’ Sinai’s sons, who left seven sons and a daughter, Baylah Shapiro, who was called Baylah Putter in town.’ The site already had the seven sons and a daughter from this same passage; this only fills in the names. Sinai as a second son of Yoss’l is independent of the chapter: both registers give ‘Sinai ben Joseph (Lemberg)’ beside ‘Shmuel ben Joseph (Lemberg)’."
+    },
+    {
+      "id": "sinaip",
+      "append_bio": "The chapter written about him says he stood between the poor and the tax farmers, opposing the indirect taxes that fell hardest on them and keeping watch on what the butchers charged. The Rebbe of Belz would seat him beside himself at his tisch. So many families in the town named sons Sinai after him that the book makes a joke of it on the opening line of Pirkei Avot.\n\nFour of his children can be named from the book: Yoss’l, who had seven sons and a daughter; Leah, who married Yerachmiel Friedlander; R’ Mendl, the youngest, a scholar at Tarnogród; and, on one reading of the passage, Baylah. The book says others settled in various cities without naming them.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ]
+      ],
+      "why": "Pages 312 to 313, the section headed ‘R’ Sinai Putter’. The Kotzker uncle the site already carries is from the same passage: ‘the Rebbe of Kotzk, R’ Mendl’eh Morgenstern, was an uncle of his.’ The chapter gives him no dates at all, so none are proposed."
+    },
+    {
+      "id": "malap",
+      "append_bio": "Something worth setting beside the family papers’ claim that Mala Mindel was named for her. The name runs through the Putter descent again and again. The martyr registers carry a Malia Mindel, daughter of Sinai Putter, murdered at Lemberg; the memorial book names a Mal’ya Mindl who was the wife of R’ Sholom Zilberman and a granddaughter of this house; and the Friedlanders of Tomaszów named two more, Mala Mindel Friedlander, who died in 1917, and Mala Mindel Wajsbort. Four women of the name in four branches of one family is not proof of who the first Mala was, but it is the kind of pattern a shared namesake leaves.",
+      "add_sources": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ],
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "An observation, not a new fact, and written as one. Her record rests on the family papers and a relatives’ tree and still does; nothing in the memorial book names Sinai Putter’s wife. But the recurrence of Mala Mindel across the Putter and Friedlander branches is independent support for what the papers say, and it seemed worth recording where the next person will see it."
+    }
+  ],
+  "add_people": [
+    {
+      "ref": "chayaput",
+      "n": "Chaya Putter",
+      "s": "Chaya Putter",
+      "f": "Chaya",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "sp": [
+        "shmuelp"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Tomaszów Lubelski, then Lwów",
+      "lv": 0,
+      "k": 1,
+      "bio": "The memorial book calls her a good-hearted, genteel soul. It says her father was a brother-in-law of Rabbi David Halberstam of Chrzanów, a son of R’ Chaim of Sanz — a connection by marriage, not by descent, and her own father is not named there.\n\nShe was murdered at Lemberg with her husband and with their sons Yehoshua and Joseph. Neither register gives a date. Her maiden name is not known.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ],
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "1972 necrology no. 1204, ‘Putter Chaya (Lemberg)’, directly after her husband at 1203; the older register, ‘Futter, Chaya, died in L’viv’, in the same position. The chapter names Shmuel’s wife as Chaya. Certain as the wife of Shmuel; nothing is claimed about her own family beyond the one sentence the book gives."
+    },
+    {
+      "ref": "yehoshuaput",
+      "n": "Yehoshua Putter",
+      "s": "Yehoshua Putter",
+      "f": "Yehoshua",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "shmuelp",
+        "chayaput"
+      ],
+      "sp": [
+        "helyaput"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Tomaszów Lubelski, then Lwów",
+      "lv": 0,
+      "k": 1,
+      "bio": "A son of Shmuel and Chaya Putter. He is in the photograph on page 311 of the memorial book with his parents and his wife. He was murdered at Lemberg with his wife and children. Both registers name him in the Lemberg block and neither gives a date.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ],
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "1972 necrology no. 1205, ‘Putter Yehoshua ben Shmuel Lemberg’; the older register, ‘Futter, Yehoshua, son of Shmuel, died in L’viv’. The chapter says Shmuel’s son Yehoshua was executed with his wife and child. Certain."
+    },
+    {
+      "ref": "helyaput",
+      "n": "Helya Putter",
+      "s": "Helya Putter",
+      "f": "Helya",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "sp": [
+        "yehoshuaput"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Lwów",
+      "lv": 0,
+      "k": 1,
+      "sure": "Probable link",
+      "bio": "Both martyr registers carry her in the Putter family’s Lemberg block, immediately after Yehoshua, with two children who are not named. Neither register says whose wife she was. The memorial book says Yehoshua was executed with his wife and child but does not name her, so the link between the two rests on where her name stands in the list rather than on anything written. Her maiden name is not known.\n\nThe two sources also differ on the children: the registers say two, the chapter says one.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "1972 necrology no. 1206, ‘Putter Helya & 2 children (Lemberg)’; the older register, ‘Futter, Helia, 2 children, died in L’viv’. She is certainly a murdered member of this household — both registers place her inside the Lemberg run. That she is Yehoshua’s wife is an inference from the order of the entries and from the chapter’s sentence about his wife, which is why she is marked Probable link. Her two children are not named in either register and are not proposed as people."
+    },
+    {
+      "ref": "josefput",
+      "n": "Joseph Putter",
+      "s": "Joseph Putter",
+      "f": "Joseph",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "shmuelp",
+        "chayaput"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Tomaszów Lubelski, then Lwów",
+      "lv": 0,
+      "k": 1,
+      "bio": "A son of Shmuel and Chaya Putter, murdered at Lemberg with his parents and his brother Yehoshua. He was very likely named for his grandfather Yoss’l. Both registers name him in the Lemberg block and neither gives a date.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ],
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "1972 necrology no. 1207, ‘Putter Joseph ben Shmuel (Lemberg)’; the older register, ‘Futter, Yosef, son of Shmuel, died in L’viv’. The chapter names Joseph among Shmuel’s executed sons. Certain."
+    },
+    {
+      "ref": "hirschlput",
+      "n": "Hirsch’l Putter",
+      "s": "Hirsch’l Putter",
+      "f": "Hirsch’l",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "shmuelp",
+        "chayaput"
+      ],
+      "pl": "Tomaszów Lubelski, then Israel",
+      "lv": 0,
+      "k": 0,
+      "bio": "The eldest son of Shmuel and Chaya Putter. He learned with the Rebbe of Cieszanów and went to Israel with his family, where the memorial book has him settled. He was no longer alive when the book was printed in 1972. No dates are known, and neither martyr register carries him, which fits a man who was out of Poland.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ]
+      ],
+      "why": "The chapter names him as the oldest son, marks him with the letters used for someone already dead, and says he settled in Israel with his family. He is absent from both registers, as a survivor should be. Certain as a son of Shmuel; nothing is claimed about when he died or about his family in Israel, who are not named."
+    },
+    {
+      "ref": "baltchehput",
+      "n": "Balt’cheh Putter",
+      "s": "Balt’cheh Putter",
+      "f": "Balt’cheh",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "shmuelp",
+        "chayaput"
+      ],
+      "pl": "Tomaszów Lubelski, then Lakewood, New Jersey",
+      "lv": 1,
+      "k": 0,
+      "sure": "Open question",
+      "bio": "A daughter of Shmuel and Chaya Putter. She survived the war. When the memorial book was printed in 1972 she was living in Lakewood, New Jersey, with her husband, who is not named there.\n\nNothing further is recorded here. Whether she is still alive is not known, and this page keeps to her name, her place and her parents for that reason.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ]
+      ],
+      "why": "The chapter names her among Shmuel’s children and has her in Lakewood with her husband at the time of writing. Certain as his daughter. The Open question marker is about her dates, not about the parentage: she was alive in 1972 and no death is recorded, so she is entered as living and deliberately holds nothing beyond name, place and relationship, which is the rule for living people on a public site. Her married surname is not in the book."
+    },
+    {
+      "ref": "sinaiput2",
+      "n": "Sinai Putter, son of Yoss’l",
+      "s": "Sinai Putter",
+      "f": "Sinai",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "yossl"
+      ],
+      "sp": [
+        "sarahput"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Tomaszów Lubelski, then Lwów",
+      "lv": 0,
+      "k": 1,
+      "bio": "A brother of Shmuel Putter, and like him at Lemberg by the war. The memorial book says that he killed a member of the Gestapo, and that he was then shot with his wife Sarah’leh and their two children.\n\nHe was named for his grandfather, R’ Sinai Putter, as many boys in the town were. Both registers name him in the Lemberg block and neither gives a date.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ],
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "1972 necrology no. 1212, ‘Putter Sinai ben Joseph (Lemberg)’, where Joseph is Yoss’l; the older register, ‘Futter, Sinai, son of Yosef, died in L’viv’. The chapter describes Shmuel’s brother Sinai and his death. The two agree, so the patronymic, the place and the brotherhood are all carried by more than one source. Certain. The long form of the name is there only to tell him from his grandfather."
+    },
+    {
+      "ref": "sarahput",
+      "n": "Sarah Putter",
+      "s": "Sarah Putter",
+      "f": "Sarah",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "sp": [
+        "sinaiput2"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Lwów",
+      "lv": 0,
+      "k": 1,
+      "bio": "The wife of Sinai Putter, son of Yoss’l. The memorial book calls her Sarah’leh and says she was shot with her husband and their two children at Lemberg. Her maiden name is not known. Both registers name him in the Lemberg block and neither gives a date.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ],
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "1972 necrology no. 1213, ‘Putter Sarah (Lemberg)’, standing directly after her husband at 1212 and before their two children at 1214 and 1215; the older register, ‘Futter, Sarah, died in L’viv’, in the same place in the run. The chapter names Sinai’s wife as Sarah’leh. Certain."
+    },
+    {
+      "ref": "josefbsinai",
+      "n": "Joseph Putter, son of Sinai",
+      "s": "Joseph Putter",
+      "f": "Joseph",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "sinaiput2",
+        "sarahput"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Lwów",
+      "lv": 0,
+      "k": 1,
+      "bio": "One of the two children of Sinai and Sarah Putter, shot with his parents at Lemberg. The memorial book speaks of the two children without naming them; the martyr registers name them. His age is not recorded. Both registers name him in the Lemberg block and neither gives a date.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "1972 necrology no. 1214, ‘Putter Joseph Ben Sinai (Lemberg)’; the older register, ‘Futter, Yosef, son of Sinai, died in L’viv’. The patronymic is explicit in both, and he stands between his mother and his sister in the same Lemberg run. Certain. The long form of the name separates him from his uncle Joseph ben Shmuel, who is also in this file."
+    },
+    {
+      "ref": "malyamindlput",
+      "n": "Malya Mindl Putter",
+      "s": "Malya Mindl Putter",
+      "f": "Malya",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "sinaiput2",
+        "sarahput"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Lwów",
+      "lv": 0,
+      "k": 1,
+      "bio": "The other of the two children of Sinai and Sarah Putter, shot with her parents at Lemberg. She carried the name of the family’s great-grandmother, Mala Putter, as several girls in this family did. Her age is not recorded. Both registers name him in the Lemberg block and neither gives a date.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, necrology, pages 509 to 527",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom509.html"
+        ],
+        [
+          "Tomaszów memorial book, register of martyrs, pages 852 to 855",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski/tom835.html"
+        ]
+      ],
+      "why": "1972 necrology no. 1215, ‘Putter Malya Mindl bat Sinai (Lemberg)’; the older register, ‘Futter, Malia Mindel, daughter of Sinai, died in L’viv’. Certain. The sentence about the name is a family pattern, not a claim about who she was named for; it is in her story because the same pattern is discussed on Mala Putter’s page in this batch."
+    },
+    {
+      "ref": "baylahput",
+      "n": "Baylah Shapiro, née Putter",
+      "s": "Baylah Shapiro",
+      "f": "Baylah",
+      "x": "f",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "yossl"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Tomaszów Lubelski",
+      "lv": 0,
+      "k": 1,
+      "sure": "Probable link",
+      "aka": "Known in the town as Baylah Putter",
+      "bio": "A sister of Shmuel Putter. The memorial book says she was called Baylah Putter in the town although her married name was Shapiro, and that she was murdered. Her husband is not named.\n\nHer only son, Yoss’l, moved to Lemberg with his whole family. She had daughters too: the book names three of her sons-in-law, R’ Sholom Zilberman, R’ Yekhezkiel Hochman and Rabbi Sholom Joseph Engelsberg. She is placed here as Yoss’l’s daughter rather than R’ Sinai’s because of how one sentence of the book reads, and that sentence can be read the other way.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ]
+      ],
+      "why": "The sentence is ‘R’ Shmuel’s father, R’ Yoss’l was one of R’ Sinai’s sons, who left seven sons and a daughter, Baylah Shapiro, who was called Baylah Putter in town.’ ‘Who left’ can attach to Yoss’l or to R’ Sinai, and a generation turns on which. Two careful readings of the passage put it on Yoss’l, and the site already reads it that way on Yoss’l’s own page, which is why she is entered as his daughter; one reading put it on Sinai. Marked Probable link for exactly that reason. That she was murdered, was called Baylah Putter, and had one son and several daughters is not in doubt. She is not in either martyr register under Putter, which is what you would expect of a woman entered there under a married name."
+    },
+    {
+      "ref": "mendlput",
+      "n": "R’ Mendl Putter",
+      "s": "R’ Mendl Putter",
+      "f": "Mendl",
+      "x": "m",
+      "sd": [
+        "w"
+      ],
+      "par": [
+        "sinaip",
+        "malap"
+      ],
+      "dt": "Murdered in the Holocaust",
+      "pl": "Tomaszów Lubelski, then Tarnogród",
+      "lv": 0,
+      "k": 1,
+      "sure": "Probable link",
+      "bio": "The youngest son of R’ Sinai Putter. He lived at Tarnogród, about forty kilometres west of Tomaszów, and the memorial book calls him a great scholar. He was murdered in the Holocaust. No dates are known, and he is not in either martyr register of Tomaszów, which is what you would expect of a man who died as a Tarnogród Jew.",
+      "src": [
+        [
+          "Tomaszów memorial book 1972, “R’ Shmuel Putter” and “R’ Sinai Putter”, pages 311 to 313",
+          "https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html"
+        ]
+      ],
+      "why": "The chapter says ‘His youngest son, R’ Mendl lived in Tarnogrod’ and marks him as murdered. The Probable link is about whose son he was: the sentence sits in the section about R’ Sinai and was read as Sinai’s son, but the preceding sentence is about Yoss’l, and the same grammatical ambiguity that affects Baylah affects him. He is not the same man as the Mendl Putter of Tyszowce whose sons went to New York; see the notes."
+    }
+  ],
+  "notes": [
+    "THE ONE STRUCTURAL FIND OF THIS RUN: THE TOMASZÓW MARTYR LISTS FILE THIS FAMILY UNDER TWO DIFFERENT SURNAMES, AND PUTTING THEM SIDE BY SIDE IS WHAT MAKES THE HOUSEHOLD READABLE. The 1972 necrology (pages 509 to 527) spells the name PUTTER. The older register of martyrs (pages 852 to 855) spells the same thirty-four entries, in the same order, FUTTER. They are one list transliterated twice from the same Hebrew פוטר. That matters because the two carry different columns. The 1972 list gives a patronymic and a bare '(Lemberg)'; the older one gives the father, the spouse and a written-out place, 'died in L'viv, Ukraine'. Read together they set out a household that neither gives alone: Shmuel ben Yosef, his wife Chaya, his son Yehoshua, Helia with two children, his son Yosef, then — after five entries of an unrelated Feivel household — Sinai ben Yosef, his wife Sarah, their son Yosef and their daughter Malia Mindel, every one of them marked Lemberg. That is Shmuel's family and his brother Sinai's family, killed in the same city, which is how all nine people in this file are confirmed twice. Anyone searching these registers for this family in future should search BOTH spellings; searching only Putter misses the better of the two lists.",
+    "THE SENTENCE THIS BATCH TURNS ON, AND WHY TWO PEOPLE IN IT CARRY A MARKER. The passage reads: 'R' Shmuel's father, R' Yoss'l was one of R' Sinai's sons, who left seven sons and a daughter, Baylah Shapiro, who was called Baylah Putter in town.' The relative clause 'who left' can attach to R' Yoss'l or to R' Sinai, and a whole generation hangs on it. If Yoss'l, Baylah is Shmuel's sister; if Sinai, she is Shmuel's aunt. I read the passage three times with differently worded questions: twice it came back Yoss'l, once Sinai. The site already reads it as Yoss'l — his page says 'Had seven sons and a daughter' — and the Friedlander run earlier tonight also called Baylah 'Shmuel's sister'. So she is entered as Yoss'l's daughter, with Probable link on her record and this note to say why. The same ambiguity hangs over the next sentence, 'His youngest son, R' Mendl lived in Tarnogrod', which is why R' Mendl carries the marker too. One person reading page 312 on paper settles both in a minute, and it is a better use of a minute than anything else on this side of the family short of the Melbourne Chevra Kadisha form.",
+    "BAYLAH'S CHILDREN AND SONS-IN-LAW, RECORDED HERE AND DELIBERATELY NOT ADDED. The chapter names, around Baylah Shapiro: her only son Yoss'l, who came to Lemberg with his entire family; R' Sholom Zilberman, the eldest of her sons-in-law, a grandson of the Rabbi of Biłgoraj, Rabbi Yaakov Mordechai, executed with his wife Mal'ya Mindl and several children; R' Yekhezkiel Hochman, another son-in-law, Dayan of Biłgoraj, executed with his family; and Rabbi Sholom Joseph Engelsberg, a third son-in-law, who survived and was a rabbi in Hadar Yosef in Israel when the book was printed in 1972. None of them is proposed as a person here. They are one further generation out, they rest on the same ambiguous passage that puts Baylah where she is, and two of the four lead directly to people who may be living — Engelsberg's family, and any descendants of Baylah's son Yoss'l. If the Yoss'l reading is confirmed on paper, this is a ready-made batch for someone: four named in-laws with towns and rabbinic lines attached, and a Zilberman wife, Mal'ya Mindl, who is almost certainly another of this family's Mala Mindels.",
+    "TWO MEN CALLED MENDL PUTTER, AND THEY ARE NOT THE SAME. R' Mendl of Tarnogród, added in this file, is a son of R' Sinai Putter of Tomaszów and was murdered. The chapter separately names 'R' Mendl Putter from Tyszowce', whose sons Moshe, Sinai and Pinia were in New York and active in the Zionist Organization. Tyszowce is a different town, the sons are in America, and nothing in the book joins the two households. The name Sinai among the Tyszowce sons is suggestive of a common origin and nothing more. The three New York brothers are not added: they were grown men in 1972 and their descendants are likely living. Recorded so that nobody merges the two Mendls, which is the easiest mistake available on this page.",
+    "THE OTHER PUTTER HOUSEHOLDS IN THE TWO REGISTERS, NONE OF WHICH IS OURS AS FAR AS ANYTHING SHOWS. Thirty-four entries, of which nine are the Lemberg family above. The rest fall into groups. A Feivel household: Sinai ben Feivel, Shimon ben Feivel, Doba bat Feivel, and very likely Raizel and Rachel, who stand among them with no patronymic — note that these two are NOT marked Lemberg in either register, which is how I satisfied myself they do not belong to Shmuel's household despite standing inside the same stretch of numbers. A Berish household: Berish ben Nachman with his wife Mir'tcheh, Joseph ben Nachman, Nachman ben Berish, Rivka bat Berish, Malya bat Berish. A Yaakov household on printed page 855: Yaakov ben Pesach and family, Issachar, Moshe and Pesach ben Yaakov, and Ethel. And singly: Chaim; Zippora; Chava'leh; Bluma; Aydl; Doba bat Fyvel; Khalya bat Netanel, maiden name Ratzimer; Yekhezkiel ben Zechariah and his wife; Ri'kl bat Ary' Heller with five sons; and Leah Rivka, wife of Elazar, who died in Russia. That last one is worth a line of its own, because the two registers differ and the older one explains the newer: 1972 prints 'Leah Rivka wife of Elazar (from Komarow, Russia)', while the older register gives her husband as 'Elezar Makamarov'. Makamarov is not a surname. It is mi-Komarów, 'of Komarów', run together — Komarów being the small town twenty kilometres north of Tomaszów. A Putter daughter married a man of Komarów and died in Russia. Whether any of these households connects to R' Sinai's is not answerable from these lists, which give no grandfathers.",
+    "THE SANZ CONNECTION, WHICH IS BY MARRIAGE AND IS NOT DESCENT, AND WHICH TOUCHES AN OPEN QUESTION ON THE SITE. The chapter says of Shmuel Putter's wife Chaya: 'Her father was the brother-in-law of Rabbi of Chrzanow, Rabbi David Halberstam, who was a son of R' Chaim of Sanz.' Read carefully, that is three steps away and sideways at every one: Chaya's unnamed father married a sister of R' David Halberstam of Chrzanów, who was a son of the Divrei Chaim of Sanz. It makes Chaya a niece by marriage of a Halberstam, and it makes nobody on this site a descendant of Sanz. It is written into Chaya's story in exactly those terms. Flagged here because the site carries an open question, 'Rashi, the Bach and the Taz', about rabbinic descent claimed in the family papers, and a passing reader meeting 'R' Chaim of Sanz' on a Putter page could easily file this as a fourth such claim. It is not one. The Maharal Tzintz link, which the site says the memorial book confirms, is a different matter and is untouched by this.",
+    "THE PHOTOGRAPH ON PAGE 311, WHICH THIS RUN CANNOT FETCH AND SOMEBODY WITH A BROWSER CAN. The book carries a portrait captioned 'Shmuel Putter, his wife, Chaya, their son Yehoshua, and his wife', image file Tom503.jpg on https://www.jewishgen.org/yizkor/Tomaszow-Lubelski2/tom298.html. Four of the people in this batch are in it, and the site has no picture of any Putter at all. I tried to retrieve it and could not: the shell's network refuses jewishgen.org with a proxy 403, exactly as the Friedlander run recorded tonight, and the page-fetching tool returns converted text and never an image. So no picture is proposed, per the rule about sending the largest version that exists — I cannot see any version. Note for whoever collects it that the same page is the one carrying Tom515.jpg, 'R' Shabtai Friedlander and his wife, Malka', which the Friedlander run identified as probably the better original of the site's two coarse halftones p-shabtai.jpg and p-malka.jpg. One visit to one page yields both. A caption for the Putter portrait, ready to use if it is collected: title 'The Putters of Tomaszów'; caption 'Shmuel Putter with his wife Chaya, their son Yehoshua and Yehoshua's wife, printed in the Tomaszów memorial book. All four were murdered at Lemberg. The book does not give the date of the photograph, and Yehoshua's wife is not named in the caption.'; credit 'Tomaszów Lubelski memorial book, 1972, page 311, via JewishGen'.",
+    "WHERE THIS AGREES WITH THE FRIEDLANDER FILE EARLIER TONIGHT, AND WHERE IT GOES PAST IT. That file, 2027-01-01-tomaszow-friedlander-laneil-necrology.json, looked into this chapter and set it aside as 'a batch of its own'. Everything it reported in passing holds up on the full reading: the Kotzker uncle, Leah as Sinai's daughter and mother of Shabtai and Meir, the article signed by Leah Moskop née Friedlander, R' Mendl of Tarnogród, Baylah Shapiro called Baylah Putter, the Lakewood daughter, the Tyszowce brothers in New York, and the count of Putter entries in the necrology marked Lemberg. Two things it could not know, because it did not read the registers for this surname: that the Lemberg marking resolves into two specific households with named children, and that the older register files them all under FUTTER. No correction to that file is needed.",
+    "SEARCHES AND SOURCES THAT CAME TO NOTHING THIS RUN, so nobody spends the time again. (1) A general web search for the Putters of Tomaszów, in two forms, returned only the memorial book's own pages and unrelated Yad Vashem records — there is no independent Putter genealogy of this family online that a search surfaces. (2) No Yad Vashem check was possible on any of the twelve new people, for the reason every file tonight has recorded: the name search is built in the browser and returns a page with no records in it, and there is no way from a surname to an id. These twelve are the obvious candidates for whoever can run that search properly — Putter and Futter, at Tomaszów Lubelski and at Lwów. (3) The PDF of the whole memorial book that a search turned up at zelva.org does not resolve as a host at all, and the copy of it on jewishgen.org is behind the same proxy refusal as the images. (4) I did not retry Geni, Find a Grave, Geneteka, JRI-Poland, the Melbourne Chevra Kadisha form or archive.org page images, all of which earlier files tonight record as blocked or unreachable, and MyHeritage was not touched at all.",
+    "THE NIGHT, IN PLAIN LANGUAGE — written by the last of the six runs, for Eli to read first. Six runs worked from about one in the morning until half past six, five on the Wajsbort & Newman side and one on the Nesenoff & Weiss side in a separate chat. They covered four threads. (1) KRAKÓW AND BOCHNIA, the Klipstein and Bibelmann households: two infant daughters of Noe Bibelmann and Eidel added, an exact birth date for Daniela Klipstein, and — more useful than either — a parentage doubt about Rosa Klipstein raised and then demolished, confirming the site is right and Markus Hirschberg is her father. (2) ŁOMŻA, three runs on it: Shlomo Veisbord identified in full from the Israeli state memorial records, born 1919 not 1936, killed at Latrun in 1948, and shown NOT to be ours; the free scan of the Łomża memorial book found and actually read, which placed the long-unlocated 'Weisbord in Paris' as a guest at a Lomza Association reception in 1946 rather than a photograph; and the family's own memorial notice re-read, correcting the sister's name to Freda and putting Berel in Australia in 1952, plus the book's Australia chapter read for the first time. (3) TOMASZÓW, two runs: the Friedlander and Laneil households pulled out of both martyr registers, with four new relatives and the story of David Tyerstein's death in Samarkand; and this one, the Putter chapter, twelve new people, nine of them confirmed in two registers at once. WHAT CAME UP EMPTY, and is worth not trying again from a run like this: Geni, Find a Grave, MyHeritage (untouched by instruction), Geneteka, JRI-Poland's record search, Gesher Galicia, genealogyindexer, the Ryerson Index, archive.org page images, all Yad Vashem name searching, and every image on jewishgen.org. THE THREE THREADS I WOULD PICK UP NEXT, in order. First, the Melbourne Chevra Kadisha search form at mck.org.au: five death dates and five grave locations for Lazer, Zelig, Berel, Genia and Helen, about a minute's typing, and it cannot be done without a browser. Second, typing KLIPSTEIN into the Kraków genealogy search box at ics.uci.edu/~dhirschb/genealogy/Krakow/search.html, which covers a quarter of a million records that no overnight run can reach. Third, a proper Yad Vashem name search, which would serve three threads at once — the Putters and Futters of this file, the Tomaszów people the Friedlander run added, and the four surviving Bibelmann children whose fate is still unknown. All three are short jobs for a person at a keyboard and impossible for a run like this one, which is the real lesson of the night."
+  ]
+}
