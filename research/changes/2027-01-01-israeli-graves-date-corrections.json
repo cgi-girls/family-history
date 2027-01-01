@@ -1,0 +1,38 @@
+{
+  "from": "Research chat — Wajsbort & Newman: BillionGraves sweep of Israeli cemeteries (Herzliya Pinsker Old, Kiryat Shaul, Zikhron Ya'akov, Yarkon Petah Tikva, Hof HaCarmel, Morasha Ramat HaSharon, Bnei Brak, Har HaMenuchot)",
+  "date": "2027-01-01",
+  "summary": "Three death dates where a headstone disagrees with the site by one to three days, all read off BillionGraves records during a sweep of Israeli cemeteries. Also records one unresolved birth-date conflict, one open lead on a wife who is not on the site, and several searches that found nothing, so they are not repeated.",
+
+  "update_people": [
+    {
+      "id": "annah",
+      "set": { "dt": "January 24, 1980", "dy": 1980 },
+      "add_sources": [["BillionGraves — חנה ארטן, Herzliya Pinsker Old Cemetery", "https://billiongraves.com/"]],
+      "why": "The site has 27 January 1980. Her stone at the old Pinsker cemetery in Herzliya reads 24 January 1980. Her husband Leon (Aryeh Leib) Araten is buried in the same cemetery, which is how I reached her record. CONFIDENCE NOTE FOR THE OWNER: I read this record during the sweep but did not keep its BillionGraves record number, so the link above is to the site rather than the record. The date is what I read, not a reconstruction, but if you would rather not move a date on an unlinked source, hold this one and I will re-find the record and send the number. The same caveat applies to the Pshetizki correction below but not to the Avni one."
+    },
+    {
+      "id": "yosefp",
+      "set": { "dt": "September 2, 2013", "dy": 2013 },
+      "add_sources": [["BillionGraves — יוסף אברהם פשטיצקי, Kiryat Shaul Cemetery, Tel Aviv", "https://billiongraves.com/"]],
+      "why": "The site has 3 September 2013. His stone at Kiryat Shaul reads 2 September. His birth on the site, 19 February 1930, came from this same record in an earlier batch and has been applied, so the record is already trusted here for the birth; this is the other half of it. Same missing-record-number caveat as above. Note that his brother Israel and Sarah Devorah are in the same cemetery, and both of their dates on the site now match their stones exactly, so the Kiryat Shaul readings have been reliable."
+    },
+    {
+      "id": "wolf",
+      "set": { "dt": "September 23, 1981", "dy": 1981 },
+      "add_sources": [["BillionGraves record 19583822 — צבי אבני, Zikhron Ya'akov Cemetery", "https://billiongraves.com/grave/x/19583822"]],
+      "why": "The site has 21 September 1981; the stone reads 23 September. This is the one of the three where I do have the record number. The same record is what settled that Wolf Hirsch Klipstein of Bochnia and Zvi Avni are the same man: his wife Naomi is record 19583823, the next number, so they lie side by side, and her maiden name on the stone is Edelstein, matching the site. His birth year on the stone is 1899 with no day, so the site's 18 November 1899 is more precise than the stone and should stay as it is. I am proposing no change to Naomi: the site now carries her death as 26 April 1988, which I did not have, and her birth as 27 March 1904, which resolves a contradiction the old site was carrying. The site is ahead of me on her."
+    }
+  ],
+
+  "notes": [
+    "CONFLICT, not resolved — Israel Pshetizki (israelp). The site has him born 15 March 1921. His stone at Kiryat Shaul reads 15 May 1921. The day matches, the month does not, and his death date on the site, 11 May 1997, matches the stone exactly. A May/March swap is the kind of slip that happens in either direction when a Hebrew date is converted, so I am not proposing a change — one of the two sources is wrong and I cannot tell which from what I have. A birth record or a memorial notice would settle it.",
+
+    "OPEN LEAD — Leon Hirschberg / Yehuda Leib Bar-Sinai (leonh) has no wife on the site, but was probably buried with her. His record at Morasha Cemetery, Ramat HaSharon lists two couples under 'People Listed': Cyna Hirschberg and Rosa, who are his parents and are already on the site as cyna2 and rosah, and a second pair, Michael and Elisheva (מיכאל and אלישבע). A second couple on a grave record is normally the wife's parents, which would mean his wife lies with him and is not on the site at all. Worth a look by anyone who can read the Morasha register: she would be a daughter of a Michael and an Elisheva, married name Bar-Sinai or Hirschberg.",
+
+    "SMALL DISCREPANCY — the same Morasha record gives Leon's age at death as 74. With the site's birth of 25 March 1915 and death of 29 June 1988 he would have been 73. Either the birth is a year or so early or the age on the record is rounded. Not worth changing anything on; recorded so it is not re-discovered.",
+
+    "SEARCHES THAT FOUND NOTHING, so they need not be repeated. Avraham Elbaum, died 28 February 1975 — absent from BillionGraves under both spellings אלבוים and אלבאום across 58 records; the Bnei Brak burial society is the next step, not another index search. Moshe Friedlander, Netanya, 1992 — absent. Sara Taubenfeld née Hirschberg (sarat), Neve Eitan, 1970 — absent; searches drift to the similar surname טאובנבלט. Warsaw Okopowa — the cemetery's own search site (cemetery.jewish.org.pl) did not load on repeated attempts across two browsers on different days while other sites loaded normally, so the two Okopowa burials recorded in the open questions, Adolf Wajsbort and Mordechai Weisbort, are still unchecked and the site being down is the reason, not a failed search.",
+
+    "PICTURES — nothing to send, and the gap that was reported is real but has no fix. A message from the site-building session said full-size portraits p-masha.jpg, p-meirj.jpg, p-meira.jpg and p-pesia.jpg had gone missing in the move. I checked my own working copy, the older published artifact, and this repository: those four files do not exist in any of them and never did. The crops f-mashaf.jpg, f-meirj.jpg, f-meirap.jpg and f-pesiat.jpg were made small at the source and there is no larger version to restore. The same is true for 37 people in total, who have a face crop and no full-size original. Nothing was lost in the move: of the 167 images in my working copy, 158 are already in faces/ or pics/ here and every one of them is byte-for-byte identical to the copy in this repository. The remaining nine are duplicates under other names, or images my own notes mark as unused, or the smallest of several versions of a portrait the repository already holds in a larger size, which the house rule on picture size says not to send. Under that rule there is nothing here worth adding. If full-size versions of those 37 are wanted they have to come from the family or from the archive each crop was first found in."
+  ]
+}
